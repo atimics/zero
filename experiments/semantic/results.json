@@ -1,0 +1,1776 @@
+{
+  "filters": {
+    "test_raw": 192,
+    "test_conflict": 11,
+    "test_unsupported": 78,
+    "test_duplicate": 55,
+    "train_raw": 216,
+    "train_duplicate": 56,
+    "train_unsupported": 92,
+    "train_conflict": 11,
+    "test_seen_text": 22
+  },
+  "scores": {
+    "simulator_exact": [
+      48,
+      48
+    ],
+    "unseen_exact": [
+      26,
+      26
+    ],
+    "authored_exact": [
+      104,
+      104
+    ],
+    "role_reversal": [
+      36,
+      36
+    ],
+    "masked_outcome": [
+      12,
+      12
+    ],
+    "question_focus": [
+      8,
+      8
+    ]
+  },
+  "training_rows": 1981,
+  "training_observations": 57,
+  "train_worlds": [
+    1201,
+    1202,
+    1203,
+    1204,
+    1401,
+    1601,
+    1602
+  ],
+  "evaluation_worlds": [
+    1801,
+    1802,
+    1901,
+    1902
+  ],
+  "ranker": "ZERO 301-0",
+  "observed_examples": [
+    {
+      "world": 1901,
+      "day": 1,
+      "source": "648518346341351475",
+      "text": "Silverwick has 34 food in store. Its reserve target is 78.",
+      "action": "reserve",
+      "slots": {
+        "place": "Silverwick",
+        "food": "34",
+        "target": "78"
+      },
+      "narration": "Silverwick has 34 food in store against a target of 78.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "stored_food",
+            "Silverwick"
+          ],
+          "previous": null,
+          "value": 34
+        },
+        {
+          "key": [
+            "reserve_gap",
+            "Silverwick"
+          ],
+          "previous": null,
+          "value": 44
+        }
+      ]
+    },
+    {
+      "world": 1901,
+      "day": 14,
+      "source": "648518346341351658",
+      "text": "Hollowbarrow has 7 food in store. Its reserve target is 62.",
+      "action": "reserve",
+      "slots": {
+        "place": "Hollowbarrow",
+        "food": "7",
+        "target": "62"
+      },
+      "narration": "Hollowbarrow has 7 food in store against a target of 62.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "stored_food",
+            "Hollowbarrow"
+          ],
+          "previous": null,
+          "value": 7
+        },
+        {
+          "key": [
+            "reserve_gap",
+            "Hollowbarrow"
+          ],
+          "previous": null,
+          "value": 55
+        }
+      ]
+    },
+    {
+      "world": 1901,
+      "day": 61,
+      "source": "648518346341351880",
+      "text": "Rodric Tallyman joins The Unpaid Company after 5 days seeking food at Silverwick.",
+      "action": "join",
+      "slots": {
+        "actor": "Rodric Tallyman",
+        "recipient": "The Unpaid Company",
+        "days": "5",
+        "place": "Silverwick"
+      },
+      "narration": "After seeking food at Silverwick, Rodric Tallyman joined The Unpaid Company.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "joined",
+            "Rodric Tallyman",
+            "The Unpaid Company"
+          ],
+          "previous": null,
+          "value": true
+        }
+      ]
+    },
+    {
+      "world": 1901,
+      "day": 84,
+      "source": "648518346341351998",
+      "text": "Star Oath moves 28 crowns into Hollowbarrow's market to buy real grain shipments.",
+      "action": "fund",
+      "slots": {
+        "actor": "Star Oath",
+        "crowns": "28",
+        "place": "Hollowbarrow"
+      },
+      "narration": "Money from Star Oath went into the market at Hollowbarrow to buy grain shipments.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "market_funding",
+            "Hollowbarrow",
+            "Star Oath"
+          ],
+          "previous": null,
+          "value": 28
+        }
+      ]
+    },
+    {
+      "world": 1901,
+      "day": 100,
+      "source": "648518346341352119",
+      "text": "Foryn Underwheel joins The Unpaid Company after 4 days seeking food at Gloamgate.",
+      "action": "join",
+      "slots": {
+        "actor": "Foryn Underwheel",
+        "recipient": "The Unpaid Company",
+        "days": "4",
+        "place": "Gloamgate"
+      },
+      "narration": "Foryn Underwheel joined The Unpaid Company after seeking food at Gloamgate.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "joined",
+            "Foryn Underwheel",
+            "The Unpaid Company"
+          ],
+          "previous": null,
+          "value": true
+        }
+      ]
+    }
+  ],
+  "company_history": [
+    [
+      61,
+      "Rodric Tallyman"
+    ],
+    [
+      100,
+      "Foryn Underwheel"
+    ]
+  ],
+  "focus": {
+    "Who joined?": "Rodric Tallyman",
+    "Who did they join?": "The Unpaid Company",
+    "Where did they look for food?": "Silverwick",
+    "How many days did they wait?": "5",
+    "Which band did they join?": "The Unpaid Company",
+    "What company did they join?": "The Unpaid Company",
+    "Who joined the company?": null,
+    "Where were they looking?": "Silverwick"
+  },
+  "hypothetical": [
+    {
+      "world": "hypothetical",
+      "day": 1,
+      "source": "0",
+      "text": "Silver Covenant's courier reaches Star Oath: war now binds the two courts.",
+      "action": "war",
+      "slots": {
+        "actor": "Silver Covenant",
+        "recipient": "Star Oath"
+      },
+      "narration": "The courts of Silver Covenant and Star Oath went to war.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "relation",
+            "Silver Covenant",
+            "Star Oath"
+          ],
+          "previous": null,
+          "value": "war"
+        }
+      ]
+    },
+    {
+      "world": "hypothetical",
+      "day": 2,
+      "source": "1",
+      "text": "Star Oath's courier reaches Silver Covenant: peace now binds the two courts.",
+      "action": "peace",
+      "slots": {
+        "actor": "Star Oath",
+        "recipient": "Silver Covenant"
+      },
+      "narration": "The courts of Star Oath and Silver Covenant made peace.",
+      "predicted_tail": null,
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "relation",
+            "Silver Covenant",
+            "Star Oath"
+          ],
+          "previous": "war",
+          "value": "peace"
+        }
+      ]
+    },
+    {
+      "world": "hypothetical",
+      "day": 3,
+      "source": "2",
+      "text": "Mara Venn anoints Tomas Rill of The Silver Court; the crown becomes lawful.",
+      "action": "anoint",
+      "slots": {
+        "actor": "Mara Venn",
+        "recipient": "Tomas Rill",
+        "realm": "The Silver Court"
+      },
+      "narration": "Mara Venn anointed Tomas Rill of The Silver Court, making the crown lawful.",
+      "predicted_tail": "; the crown becomes lawful.",
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "lawful_crown",
+            "The Silver Court"
+          ],
+          "previous": null,
+          "value": "Tomas Rill"
+        }
+      ]
+    },
+    {
+      "world": "hypothetical",
+      "day": 4,
+      "source": "3",
+      "text": "Tomas Rill anoints Mara Venn of The Silver Court; the crown becomes lawful.",
+      "action": "anoint",
+      "slots": {
+        "actor": "Tomas Rill",
+        "recipient": "Mara Venn",
+        "realm": "The Silver Court"
+      },
+      "narration": "Tomas Rill anointed Mara Venn of The Silver Court, making the crown lawful.",
+      "predicted_tail": "; the crown becomes lawful.",
+      "inferred": false,
+      "effects": [
+        {
+          "key": [
+            "lawful_crown",
+            "The Silver Court"
+          ],
+          "previous": "Tomas Rill",
+          "value": "Mara Venn"
+        }
+      ]
+    }
+  ],
+  "contrast_probes": [
+    {
+      "question": "Where was the notice posted?",
+      "source": "Yorororholt Kelumeth posts a notice at Yororormere: Yorilashfell Cup.",
+      "expected": "Yororormere",
+      "actual": "Yororormere"
+    },
+    {
+      "question": "Where did they look for food?",
+      "source": "Kelumilwick Yorethas joins Kelashorgate Kelenas after 115 days seeking food at Yorashenfell.",
+      "expected": "Yorashenfell",
+      "actual": "Yorashenfell"
+    },
+    {
+      "question": "Who took over as ruler?",
+      "source": "Yorumaford Yorumumwi succeeds Kelaowmoor Yorumormo as ruler of The Yororethwick Cou.",
+      "expected": "Yorumaford Yorumumwi",
+      "actual": "Yorumaford Yorumumwi"
+    },
+    {
+      "question": "Where was it made?",
+      "source": "Kelowaholt finishes Kelumenford Book from 190 Raw Gold, 6 Gems, and 108 weeks of work.",
+      "expected": "Kelowaholt",
+      "actual": "Kelowaholt"
+    },
+    {
+      "question": "Where did the harvest fail?",
+      "source": "Kelilowden's drought harvest cannot supply the Yorashormere.",
+      "expected": "Kelilowden",
+      "actual": "Kelilowden"
+    },
+    {
+      "question": "Who funded the dragon host?",
+      "source": "Yoraawick Yorethashf funds the dragon host and names Yorililfell Kelaenwi as its champion.",
+      "expected": "Yoraawick Yorethashf",
+      "actual": "Yoraawick Yorethashf"
+    },
+    {
+      "question": "Where was the stable?",
+      "source": "Kelowowmoor stable breeds Yorenethholt Kelethi with Kelilashden Kelashow; foal due in 330 days.",
+      "expected": "Kelowowmoor",
+      "actual": "Kelowowmoor"
+    },
+    {
+      "question": "What did the company deliver?",
+      "source": "The company delivers Yorenenmoor Book to Yorumowholt. The council hears the warning of three courts and a champion.",
+      "expected": "Yorenenmoor Book",
+      "actual": "Yorenenmoor Book"
+    }
+  ],
+  "masked": [
+    {
+      "prompt": "Yorenumfell Kelorend anoints Kelilorwick Yorenorg of The Kelilowmoor Cour.",
+      "result": "; the crown becomes lawful.",
+      "correct": true
+    },
+    {
+      "prompt": "Yorilowmoor Kelaethh anoints Kelilorwick Yorenorg of The Kelilowmoor Cour.",
+      "result": "; the crown becomes lawful.",
+      "correct": true
+    },
+    {
+      "prompt": "The company delivers Yorenenmoor Book to Yorumowholt.",
+      "result": " The council hears the warning of three courts and a champion.",
+      "correct": true
+    },
+    {
+      "prompt": "The company delivers Kelilumgate Cup to Yorumowholt.",
+      "result": " The council hears the warning of three courts and a champion.",
+      "correct": true
+    },
+    {
+      "prompt": "Yorashilgate closes the treaty bridge.",
+      "result": " and delays the relief convoy.",
+      "correct": true
+    },
+    {
+      "prompt": "Yororawick closes the treaty bridge.",
+      "result": " and delays the relief convoy.",
+      "correct": true
+    },
+    {
+      "prompt": "Kelumowford Kelumorg slays Kelethashwick Yorowo.",
+      "result": ": the dragon falls.",
+      "correct": true
+    },
+    {
+      "prompt": "Kelumowford Kelumorg slays Yorilowden Yorashilf.",
+      "result": ": the dragon falls.",
+      "correct": true
+    },
+    {
+      "prompt": "Yorumorgate Yoretham anoints Yorowashford Yoraash of The Yorethethfell Co.",
+      "result": "; the crown becomes lawful.",
+      "correct": true
+    },
+    {
+      "prompt": "Yorumorgate Yoretham anoints Yorowashford Yoraash of The Kelethaford Cour.",
+      "result": "; the crown becomes lawful.",
+      "correct": true
+    },
+    {
+      "prompt": "The company delivers Yorailholt Cup to Kelilormoor.",
+      "result": " The council hears the warning of three courts and a champion.",
+      "correct": true
+    },
+    {
+      "prompt": "The company delivers Yorailholt Cup to Kelililfell.",
+      "result": " The council hears the warning of three courts and a champion.",
+      "correct": true
+    }
+  ],
+  "observed_replay": {
+    "1801": [
+      {
+        "world": 1801,
+        "day": 1,
+        "source": "648518346341351471",
+        "text": "Thornford's drought harvest cannot supply the eastern settlements.",
+        "action": "fail",
+        "slots": {
+          "place": "Thornford",
+          "recipient": "eastern settlements"
+        },
+        "narration": "The drought harvest in Thornford fell short of supplies for the eastern settlements.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "harvest_supply",
+              "Thornford",
+              "eastern settlements"
+            ],
+            "previous": null,
+            "value": "insufficient"
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 1,
+        "source": "648518346341351472",
+        "text": "Alderwatch closes the treaty bridge and delays the relief convoy.",
+        "action": "close",
+        "slots": {
+          "place": "Alderwatch"
+        },
+        "narration": "Alderwatch closed the treaty bridge, delaying the relief convoy.",
+        "predicted_tail": " and delays the relief convoy.",
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bridge",
+              "Alderwatch"
+            ],
+            "previous": null,
+            "value": "closed"
+          },
+          {
+            "key": [
+              "relief_convoy",
+              "Alderwatch"
+            ],
+            "previous": null,
+            "value": "delayed"
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 1,
+        "source": "648518346341351473",
+        "text": "Displaced workers reinforce The Broken Pennants on the old road.",
+        "action": "reinforce",
+        "slots": {
+          "actor": "Displaced workers",
+          "recipient": "The Broken Pennants"
+        },
+        "narration": "On the old road, Displaced workers gave support to The Broken Pennants.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "reinforced",
+              "The Broken Pennants",
+              "Displaced workers"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 21,
+        "source": "648518346341351710",
+        "text": "Rosespire finishes Rosespire Saintless Torc from 1 Raw Gold, 1 Gems, and 3 weeks of work.",
+        "action": "craft",
+        "slots": {
+          "place": "Rosespire",
+          "item": "Rosespire Saintless Torc",
+          "gold": "1",
+          "gems": "1",
+          "weeks": "3"
+        },
+        "narration": "Rosespire Saintless Torc was completed in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "crafted_at",
+              "Rosespire Saintless Torc"
+            ],
+            "previous": null,
+            "value": "Rosespire"
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 28,
+        "source": "648518346341351754",
+        "text": "Silverwick's quarry cuts 12 Stone for roads and public works.",
+        "action": "quarry",
+        "slots": {
+          "place": "Silverwick",
+          "stone": "12"
+        },
+        "narration": "Silverwick quarried stone for roads and public works.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Silverwick",
+              "stone",
+              "quarry"
+            ],
+            "previous": null,
+            "value": 12
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 49,
+        "source": "648518346341351849",
+        "text": "Rosespire's mill uses 1 Wood to make 4 Paper.",
+        "action": "mill",
+        "slots": {
+          "place": "Rosespire",
+          "input": "1",
+          "material": "Wood",
+          "paper": "4"
+        },
+        "narration": "Rosespire made paper from Wood.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "mill_flow",
+              "Rosespire"
+            ],
+            "previous": null,
+            "value": {
+              "Wood": -1,
+              "Paper": 4
+            }
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 84,
+        "source": "648518346341352110",
+        "text": "Gloamgate's bakery mills 16 Wheat into 16 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Gloamgate",
+          "wheat": "16",
+          "bread": "16"
+        },
+        "narration": "Bread was made from wheat in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -16,
+              "bread": 16
+            }
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 84,
+        "source": "648518346341352133",
+        "text": "Indigo March moves 28 crowns into Hollowbarrow's market to buy real grain shipments.",
+        "action": "fund",
+        "slots": {
+          "actor": "Indigo March",
+          "crowns": "28",
+          "place": "Hollowbarrow"
+        },
+        "narration": "Money from Indigo March went into the market at Hollowbarrow to buy grain shipments.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "market_funding",
+              "Hollowbarrow",
+              "Indigo March"
+            ],
+            "previous": null,
+            "value": 28
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 91,
+        "source": "648518346341352188",
+        "text": "Thornford shears the spring flock and stores 10 Wool.",
+        "action": "shear",
+        "slots": {
+          "place": "Thornford",
+          "wool": "10"
+        },
+        "narration": "Wool was stored after the spring shearing in Thornford.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Thornford",
+              "wool",
+              "shear"
+            ],
+            "previous": null,
+            "value": 10
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 91,
+        "source": "648518346341352190",
+        "text": "Alderwatch shears the spring flock and stores 6 Wool.",
+        "action": "shear",
+        "slots": {
+          "place": "Alderwatch",
+          "wool": "6"
+        },
+        "narration": "Wool was stored after the spring shearing in Alderwatch.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Alderwatch",
+              "wool",
+              "shear"
+            ],
+            "previous": null,
+            "value": 6
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 91,
+        "source": "648518346341352197",
+        "text": "Rosespire shears the spring flock and stores 7 Wool.",
+        "action": "shear",
+        "slots": {
+          "place": "Rosespire",
+          "wool": "7"
+        },
+        "narration": "Wool was stored after the spring shearing in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Rosespire",
+              "wool",
+              "shear"
+            ],
+            "previous": null,
+            "value": 7
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 112,
+        "source": "648518346341352378",
+        "text": "Alderwatch's masons use 2 Stone to repair public buildings.",
+        "action": "repair",
+        "slots": {
+          "place": "Alderwatch",
+          "stone": "2"
+        },
+        "narration": "Masons in Alderwatch used stone to repair public buildings.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Alderwatch",
+              "stone",
+              "repair"
+            ],
+            "previous": null,
+            "value": -2
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 112,
+        "source": "648518346341352381",
+        "text": "Silverwick's masons use 2 Stone to repair public buildings.",
+        "action": "repair",
+        "slots": {
+          "place": "Silverwick",
+          "stone": "2"
+        },
+        "narration": "Masons in Silverwick used stone to repair public buildings.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Silverwick",
+              "stone",
+              "repair"
+            ],
+            "previous": null,
+            "value": -2
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 112,
+        "source": "648518346341352385",
+        "text": "Rosespire's masons use 3 Stone to repair public buildings.",
+        "action": "repair",
+        "slots": {
+          "place": "Rosespire",
+          "stone": "3"
+        },
+        "narration": "Masons in Rosespire used stone to repair public buildings.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Rosespire",
+              "stone",
+              "repair"
+            ],
+            "previous": null,
+            "value": -3
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 126,
+        "source": "648518346341352506",
+        "text": "Hollowbarrow has 0 weeks of food; hunger reaches pressure level 3.",
+        "action": "hunger",
+        "slots": {
+          "place": "Hollowbarrow",
+          "weeks": "0",
+          "pressure": "3"
+        },
+        "narration": "There was hunger in Hollowbarrow.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "hunger_pressure",
+              "Hollowbarrow"
+            ],
+            "previous": null,
+            "value": 3
+          },
+          {
+            "key": [
+              "food_weeks",
+              "Hollowbarrow"
+            ],
+            "previous": null,
+            "value": 0
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 137,
+        "source": "648518346341352589",
+        "text": "The Cinder Tithe raids Thornford: 20 Wheat, 16 crowns.",
+        "action": "raid",
+        "slots": {
+          "actor": "The Cinder Tithe",
+          "place": "Thornford",
+          "food": "20",
+          "crowns": "16"
+        },
+        "narration": "Thornford was raided by The Cinder Tithe.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "raid_losses",
+              "Thornford",
+              "The Cinder Tithe"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": 20,
+              "crowns": 16
+            }
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 140,
+        "source": "648518346341352597",
+        "text": "Rosespire's bakery mills 35 Wheat into 35 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Rosespire",
+          "wheat": "35",
+          "bread": "35"
+        },
+        "narration": "Bread was made from wheat in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Rosespire"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -35,
+              "bread": 35
+            }
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 224,
+        "source": "648518346341353058",
+        "text": "Gloamgate's mill uses 1 Wood to make 3 Paper.",
+        "action": "mill",
+        "slots": {
+          "place": "Gloamgate",
+          "input": "1",
+          "material": "Wood",
+          "paper": "3"
+        },
+        "narration": "Paper was made from Wood in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "mill_flow",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": {
+              "Wood": -1,
+              "Paper": 3
+            }
+          }
+        ]
+      },
+      {
+        "world": 1801,
+        "day": 326,
+        "source": "648518346341353666",
+        "text": "Belva Faircopy died at age 65 after a life in Rosespire.",
+        "action": "death",
+        "slots": {
+          "actor": "Belva Faircopy",
+          "age": "65",
+          "place": "Rosespire"
+        },
+        "narration": "After living in Rosespire, Belva Faircopy died.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "alive",
+              "Belva Faircopy"
+            ],
+            "previous": null,
+            "value": false
+          }
+        ]
+      }
+    ],
+    "1802": [
+      {
+        "world": 1802,
+        "day": 1,
+        "source": "648518346341351473",
+        "text": "Displaced workers reinforce The Ditch Parliament on the old road.",
+        "action": "reinforce",
+        "slots": {
+          "actor": "Displaced workers",
+          "recipient": "The Ditch Parliament"
+        },
+        "narration": "On the old road, Displaced workers gave support to The Ditch Parliament.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "reinforced",
+              "The Ditch Parliament",
+              "Displaced workers"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 1,
+        "source": "648518346341351475",
+        "text": "Silverwick has 26 food in store. Its reserve target is 78.",
+        "action": "reserve",
+        "slots": {
+          "place": "Silverwick",
+          "food": "26",
+          "target": "78"
+        },
+        "narration": "Silverwick has 26 food in store against a target of 78.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "stored_food",
+              "Silverwick"
+            ],
+            "previous": null,
+            "value": 26
+          },
+          {
+            "key": [
+              "reserve_gap",
+              "Silverwick"
+            ],
+            "previous": null,
+            "value": 52
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 49,
+        "source": "648518346341351819",
+        "text": "Gloamgate has 0 food in store. Its reserve target is 75.",
+        "action": "reserve",
+        "slots": {
+          "place": "Gloamgate",
+          "food": "0",
+          "target": "75"
+        },
+        "narration": "Gloamgate has 0 food in store against a target of 75.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "stored_food",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": 0
+          },
+          {
+            "key": [
+              "reserve_gap",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": 75
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 53,
+        "source": "648518346341351839",
+        "text": "Alda Fordward joins The Ditch Parliament after 3 days seeking food at Gloamgate.",
+        "action": "join",
+        "slots": {
+          "actor": "Alda Fordward",
+          "recipient": "The Ditch Parliament",
+          "days": "3",
+          "place": "Gloamgate"
+        },
+        "narration": "Alda Fordward joined The Ditch Parliament after seeking food at Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "joined",
+              "Alda Fordward",
+              "The Ditch Parliament"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 56,
+        "source": "648518346341351844",
+        "text": "Gloamgate's bakery mills 33 Wheat into 33 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Gloamgate",
+          "wheat": "33",
+          "bread": "33"
+        },
+        "narration": "Bread was made from wheat in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -33,
+              "bread": 33
+            }
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 84,
+        "source": "648518346341352047",
+        "text": "Silver Covenant moves 28 crowns into Hollowbarrow's market to buy real grain shipments.",
+        "action": "fund",
+        "slots": {
+          "actor": "Silver Covenant",
+          "crowns": "28",
+          "place": "Hollowbarrow"
+        },
+        "narration": "Money from Silver Covenant went into the market at Hollowbarrow to buy grain shipments.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "market_funding",
+              "Hollowbarrow",
+              "Silver Covenant"
+            ],
+            "previous": null,
+            "value": 28
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 196,
+        "source": "648518346341352767",
+        "text": "Gloamgate's bakery mills 35 Wheat into 35 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Gloamgate",
+          "wheat": "35",
+          "bread": "35"
+        },
+        "narration": "Bread was made from wheat in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Gloamgate"
+            ],
+            "previous": {
+              "wheat": -33,
+              "bread": 33
+            },
+            "value": {
+              "wheat": -35,
+              "bread": 35
+            }
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 252,
+        "source": "648518346341353065",
+        "text": "Alderwatch's hand crews cut 1 Wood without working tools.",
+        "action": "handcut",
+        "slots": {
+          "place": "Alderwatch",
+          "wood": "1"
+        },
+        "narration": "Alderwatch cut wood by hand without working tools.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Alderwatch",
+              "wood",
+              "handcut"
+            ],
+            "previous": null,
+            "value": 1
+          }
+        ]
+      },
+      {
+        "world": 1802,
+        "day": 326,
+        "source": "648518346341353503",
+        "text": "Holla Wayfinder died at age 65 after a life in Hollowbarrow.",
+        "action": "death",
+        "slots": {
+          "actor": "Holla Wayfinder",
+          "age": "65",
+          "place": "Hollowbarrow"
+        },
+        "narration": "Holla Wayfinder died after a life in Hollowbarrow.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "alive",
+              "Holla Wayfinder"
+            ],
+            "previous": null,
+            "value": false
+          }
+        ]
+      }
+    ],
+    "1901": [
+      {
+        "world": 1901,
+        "day": 1,
+        "source": "648518346341351475",
+        "text": "Silverwick has 34 food in store. Its reserve target is 78.",
+        "action": "reserve",
+        "slots": {
+          "place": "Silverwick",
+          "food": "34",
+          "target": "78"
+        },
+        "narration": "Silverwick has 34 food in store against a target of 78.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "stored_food",
+              "Silverwick"
+            ],
+            "previous": null,
+            "value": 34
+          },
+          {
+            "key": [
+              "reserve_gap",
+              "Silverwick"
+            ],
+            "previous": null,
+            "value": 44
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 14,
+        "source": "648518346341351658",
+        "text": "Hollowbarrow has 7 food in store. Its reserve target is 62.",
+        "action": "reserve",
+        "slots": {
+          "place": "Hollowbarrow",
+          "food": "7",
+          "target": "62"
+        },
+        "narration": "Hollowbarrow has 7 food in store against a target of 62.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "stored_food",
+              "Hollowbarrow"
+            ],
+            "previous": null,
+            "value": 7
+          },
+          {
+            "key": [
+              "reserve_gap",
+              "Hollowbarrow"
+            ],
+            "previous": null,
+            "value": 55
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 21,
+        "source": "648518346341351698",
+        "text": "Rosespire finishes Rosespire Moon Cup from 1 Raw Gold, 1 Gems, and 3 weeks of work.",
+        "action": "craft",
+        "slots": {
+          "place": "Rosespire",
+          "item": "Rosespire Moon Cup",
+          "gold": "1",
+          "gems": "1",
+          "weeks": "3"
+        },
+        "narration": "Rosespire Moon Cup was completed in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "crafted_at",
+              "Rosespire Moon Cup"
+            ],
+            "previous": null,
+            "value": "Rosespire"
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 28,
+        "source": "648518346341351736",
+        "text": "Rosespire's bakery mills 25 Wheat into 25 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Rosespire",
+          "wheat": "25",
+          "bread": "25"
+        },
+        "narration": "Bread was made from wheat in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Rosespire"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -25,
+              "bread": 25
+            }
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 61,
+        "source": "648518346341351880",
+        "text": "Rodric Tallyman joins The Unpaid Company after 5 days seeking food at Silverwick.",
+        "action": "join",
+        "slots": {
+          "actor": "Rodric Tallyman",
+          "recipient": "The Unpaid Company",
+          "days": "5",
+          "place": "Silverwick"
+        },
+        "narration": "After seeking food at Silverwick, Rodric Tallyman joined The Unpaid Company.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "joined",
+              "Rodric Tallyman",
+              "The Unpaid Company"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 84,
+        "source": "648518346341351998",
+        "text": "Star Oath moves 28 crowns into Hollowbarrow's market to buy real grain shipments.",
+        "action": "fund",
+        "slots": {
+          "actor": "Star Oath",
+          "crowns": "28",
+          "place": "Hollowbarrow"
+        },
+        "narration": "Money from Star Oath went into the market at Hollowbarrow to buy grain shipments.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "market_funding",
+              "Hollowbarrow",
+              "Star Oath"
+            ],
+            "previous": null,
+            "value": 28
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 91,
+        "source": "648518346341352031",
+        "text": "Silverwick shears the spring flock and stores 3 Wool.",
+        "action": "shear",
+        "slots": {
+          "place": "Silverwick",
+          "wool": "3"
+        },
+        "narration": "Wool was stored after the spring shearing in Silverwick.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Silverwick",
+              "wool",
+              "shear"
+            ],
+            "previous": null,
+            "value": 3
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 100,
+        "source": "648518346341352119",
+        "text": "Foryn Underwheel joins The Unpaid Company after 4 days seeking food at Gloamgate.",
+        "action": "join",
+        "slots": {
+          "actor": "Foryn Underwheel",
+          "recipient": "The Unpaid Company",
+          "days": "4",
+          "place": "Gloamgate"
+        },
+        "narration": "Foryn Underwheel joined The Unpaid Company after seeking food at Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "joined",
+              "Foryn Underwheel",
+              "The Unpaid Company"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 112,
+        "source": "648518346341352231",
+        "text": "Thornford's masons use 1 Stone to repair public buildings.",
+        "action": "repair",
+        "slots": {
+          "place": "Thornford",
+          "stone": "1"
+        },
+        "narration": "Masons in Thornford used stone to repair public buildings.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Thornford",
+              "stone",
+              "repair"
+            ],
+            "previous": null,
+            "value": -1
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 112,
+        "source": "648518346341352248",
+        "text": "Hollowbarrow's masons use 1 Stone to repair public buildings.",
+        "action": "repair",
+        "slots": {
+          "place": "Hollowbarrow",
+          "stone": "1"
+        },
+        "narration": "Hollowbarrow repaired public buildings with stone.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "flow",
+              "Hollowbarrow",
+              "stone",
+              "repair"
+            ],
+            "previous": null,
+            "value": -1
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 168,
+        "source": "648518346341352594",
+        "text": "Gloamgate's bakery mills 34 Wheat into 34 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Gloamgate",
+          "wheat": "34",
+          "bread": "34"
+        },
+        "narration": "Bread was made from wheat in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -34,
+              "bread": 34
+            }
+          }
+        ]
+      },
+      {
+        "world": 1901,
+        "day": 192,
+        "source": "648518346341352727",
+        "text": "Quillen Stonehewer died at age 65 after a life in Silverwick.",
+        "action": "death",
+        "slots": {
+          "actor": "Quillen Stonehewer",
+          "age": "65",
+          "place": "Silverwick"
+        },
+        "narration": "Quillen Stonehewer died after a life in Silverwick.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "alive",
+              "Quillen Stonehewer"
+            ],
+            "previous": null,
+            "value": false
+          }
+        ]
+      }
+    ],
+    "1902": [
+      {
+        "world": 1902,
+        "day": 21,
+        "source": "648518346341351699",
+        "text": "Rosespire finishes Rosespire Ash Crown from 1 Raw Gold, 1 Gems, and 3 weeks of work.",
+        "action": "craft",
+        "slots": {
+          "place": "Rosespire",
+          "item": "Rosespire Ash Crown",
+          "gold": "1",
+          "gems": "1",
+          "weeks": "3"
+        },
+        "narration": "Rosespire Ash Crown was completed in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "crafted_at",
+              "Rosespire Ash Crown"
+            ],
+            "previous": null,
+            "value": "Rosespire"
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 21,
+        "source": "648518346341351702",
+        "text": "Gloamgate has 10 food in store. Its reserve target is 75.",
+        "action": "reserve",
+        "slots": {
+          "place": "Gloamgate",
+          "food": "10",
+          "target": "75"
+        },
+        "narration": "Gloamgate has 10 food in store against a target of 75.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "stored_food",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": 10
+          },
+          {
+            "key": [
+              "reserve_gap",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": 65
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 52,
+        "source": "648518346341351862",
+        "text": "Forra Bellows joins The Tallow Knives after 3 days seeking food at Silverwick.",
+        "action": "join",
+        "slots": {
+          "actor": "Forra Bellows",
+          "recipient": "The Tallow Knives",
+          "days": "3",
+          "place": "Silverwick"
+        },
+        "narration": "Forra Bellows joined The Tallow Knives after seeking food at Silverwick.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "joined",
+              "Forra Bellows",
+              "The Tallow Knives"
+            ],
+            "previous": null,
+            "value": true
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 56,
+        "source": "648518346341351884",
+        "text": "Rosespire's bakery mills 27 Wheat into 27 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Rosespire",
+          "wheat": "27",
+          "bread": "27"
+        },
+        "narration": "Bread was made from wheat in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Rosespire"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -27,
+              "bread": 27
+            }
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 112,
+        "source": "648518346341352272",
+        "text": "Gloamgate's bakery mills 21 Wheat into 21 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Gloamgate",
+          "wheat": "21",
+          "bread": "21"
+        },
+        "narration": "Bread was made from wheat in Gloamgate.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": {
+              "wheat": -21,
+              "bread": 21
+            }
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 192,
+        "source": "648518346341352785",
+        "text": "Cinda Orehauler died at age 65 after a life in Silverwick.",
+        "action": "death",
+        "slots": {
+          "actor": "Cinda Orehauler",
+          "age": "65",
+          "place": "Silverwick"
+        },
+        "narration": "After living in Silverwick, Cinda Orehauler died.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "alive",
+              "Cinda Orehauler"
+            ],
+            "previous": null,
+            "value": false
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 336,
+        "source": "648518346341353579",
+        "text": "Gloamgate defers public masonry repairs for want of 2 Stone.",
+        "action": "defer",
+        "slots": {
+          "place": "Gloamgate",
+          "stone": "2"
+        },
+        "narration": "Gloamgate delayed public repairs for lack of stone.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "repairs",
+              "Gloamgate"
+            ],
+            "previous": null,
+            "value": "deferred"
+          }
+        ]
+      },
+      {
+        "world": 1902,
+        "day": 336,
+        "source": "648518346341353593",
+        "text": "Rosespire's bakery mills 22 Wheat into 22 Bread.",
+        "action": "bake",
+        "slots": {
+          "place": "Rosespire",
+          "wheat": "22",
+          "bread": "22"
+        },
+        "narration": "Bread was made from wheat in Rosespire.",
+        "predicted_tail": null,
+        "inferred": false,
+        "effects": [
+          {
+            "key": [
+              "bakery_flow",
+              "Rosespire"
+            ],
+            "previous": {
+              "wheat": -27,
+              "bread": 27
+            },
+            "value": {
+              "wheat": -22,
+              "bread": 22
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
