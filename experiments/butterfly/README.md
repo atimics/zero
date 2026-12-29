@@ -130,3 +130,55 @@ down by two. Its learned retention may subsequently change. Connectivity
 and parameter count stayed fixed. No speed claim follows from these timings.
 Keep future selection on validation data and reserve a new text for the
 next independent check. Generation two is proposed only.
+
+## Generation two
+
+[Search and confirmation](generation2.json) · [One-gene reversions](ablations2.json)
+
+Build the current bench as above. From the repository root run
+
+```sh
+python3 -B experiments/butterfly/generation2.py /tmp/zero-fly /tmp/two.json
+python3 -B experiments/butterfly/ablate2.py /tmp/zero-fly /tmp/reversions.json
+```
+
+The second command uses the committed generation-two winner. The original
+evolve.py still reproduces the four-gene experiment. generation2.py reads
+the saved elites and proposed offspring, then crosses them with two independent
+breeding seeds (19, 20). Each population keeps the founder and three elites,
+adding 12 offspring with balanced activation, horizon and edge-count coverage.
+The three appended genes specify an optional second linear neighbour stride
+(0 disables it), activation (0 tanh, 1 softsign, 2 clamp to [-1,1]) and
+state reset interval in bytes. Each 128-target update averages gradients
+across 4, 2 or 1 contiguous sequences before clipping. Context and gradient
+history reset together. Scores below are comparable within this experiment.
+
+Shakespeare and Crowley each select three finalists. Both controls advance
+automatically. Rank the union by mean validation BPB across both texts plus
+0.002 per heuristic cost unit. The primary gated edge costs 2, linear 1,
+second edge 1 if present, and tanh, softsign and clamp cost 4, 2 and 1
+respectively. These weights are assumptions about relative work. They
+do not estimate joules. The winner also minimized unpenalized loss among
+finalists. The 28 distinct genomes used 114 search fits (750 updates each,
+seeds 301–303), reusing identical evaluations. After locking the winner,
+15 fresh fits on Blake used 1,500 updates each, seeds 411–415. The same
+4,096 held-out targets were scored per seed. Blake appeared in earlier
+smoke checks, but played no role in this generation's ranking.
+
+| Model | Parameters | Validation BPB | Blake test BPB |
+|---|---:|---:|---:|
+| Founder | 16,671 | 4.00524 | 3.69654 |
+| Generation one | 16,671 | 3.88374 | 3.61567 |
+| Generation two | 16,703 | 3.79223 | 3.56261 |
+
+The selected genome [12,0,0,-2,3,2,128] won all five paired Blake runs.
+It retains leaky state while removing the separate self-feedback term.
+The second neighbour has 32 additional learned weights. The test covers
+a single text. It cannot establish scaling, energy savings or long-range recall.
+
+After selection, 30 more validation fits reverted one gene at a time to
+its generation-one value. The raw scores use Shakespeare then Crowley,
+ascending seed order. Removing the second edge cost 0.03576 BPB, restoring
+tanh cost 0.03245, restoring feedback cost 0.02100 and reducing the horizon
+to 32 cost just 0.00325. Reverting stride 12 to 1 improved validation by
+0.01656 BPB. That variant remains unconfirmed. No reversion affected selection.
