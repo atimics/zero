@@ -7,6 +7,9 @@ def changes(frame):
     s = frame['slots']
     a = frame['action']
     actor, target, place = (s.get(k) for k in ('actor','recipient','place'))
+    if a=='breed':
+        yield ('foal_due_days',place,actor,target),330
+        return
     if a in ('war','peace','alliance'):
         yield ('relation',*sorted((actor,target))), a
     elif a=='join':
@@ -86,10 +89,12 @@ class Memory:
         if not frame:
             return None
         ending = completion(self.model,text)
-        inferred = bool(ending and shortened(text)==text)
+        inferred = frame['action'] in self.model['partial'] and shortened(text)==text
+        if inferred and not ending:
+            return None
         candidates = render(self.model,frame)
         story = max(candidates,key=self.rank) if self.rank else candidates[0]
-        writes = list(changes(frame))
+        writes = [] if inferred else list(changes(frame))
         entry = dict(world=world,day=day,source=source,text=text,**frame,
                      narration=story, predicted_tail=ending, inferred=inferred,
                      effects=[dict(key=list(key),previous=self.state.get(key),value=v)
@@ -121,7 +126,7 @@ def ranker(directory,checkpoint):
     def score(text):
         neural.reset()
         value=0.
-        for token in codec.encode(text):
+        for token in codec.encode(text.encode()):
             value += np.log(neural.distribution()[token])
             neural.consume(token)
         return value / len(text.encode())

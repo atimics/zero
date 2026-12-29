@@ -9,6 +9,7 @@ DATA = ROOT/'full-event-rehearsal/input'
 # Semantic annotation vocabulary. Fields are indexed by the source annotations,
 # not by their order in the sentence. Different raids can be indistinguishable.
 SCHEMA = {
+    'horse_bred_0': 'breed place actor recipient',
     'bandit_pressure_1': 'join actor recipient days place',
     'bandit_pressure_0': 'reinforce actor recipient',
     'kingdom_action_0': 'fund actor crowns place',

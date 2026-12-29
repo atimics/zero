@@ -72,6 +72,7 @@ def pattern(text, spans):
 
 def train(rows):
     events, tags, endings = {}, {}, {}
+    partial = set()
     accepted, speech = defaultdict(set), defaultdict(Counter)
     for r in rows:
         action = r['action']
@@ -81,6 +82,8 @@ def train(rows):
         # Include a null target so that an order need not imply a delivery.
         short = shortened(r['text'])
         tail = next((t for t in CUTS if r['text'].endswith(t)), '')
+        if tail:
+            partial.add(action)
         endings[tuple(cues(vector(short)))] = tail
         for text in dict.fromkeys([r['text'],shortened(r['text'])]):
             spans = [s for s in r['spans'] if s[1]<=len(text.encode())]
@@ -91,7 +94,7 @@ def train(rows):
                 pos = len(text[:m.start()].encode())
                 key = next((k for a,b,k in spans if a<=pos<b),'_')
                 tags[tuple(local(words,i,action))] = key
-    return dict(endings=fit(endings.items()), events=fit(events.items()), tags=fit(tags.items()),
+    return dict(partial=sorted(partial), questions=train_questions(), endings=fit(endings.items()), events=fit(events.items()), tags=fit(tags.items()),
                 accepted={k:sorted(v) for k,v in accepted.items()}, speech=dict(speech))
 
 
@@ -122,7 +125,7 @@ def parse(model,text):
     if len(slots)!=len(spans):
         return None
     for key,val in slots.items():
-        if key in NUMBERS and not (val.isdecimal() or val in ('one','two')):
+        if key in NUMBERS and not (val.isdecimal() or key=='tools' and val in ('one','two')):
             return None
     if action=='slay' and slots.get('detail','the dragon falls')!='the dragon falls':
         return None
@@ -132,7 +135,8 @@ def parse(model,text):
 def completion(model,text):
     """Predict a supported result clause from just the antecedent."""
     short=shortened(text)
-    if not parse(model,short):
+    frame = parse(model,short)
+    if not frame or frame['action'] not in model['partial']:
         return None
     return predict(model['endings'],cues(vector(short))) or None
 
@@ -144,6 +148,69 @@ def render(model,frame):
         return [f"{s['place']} has {s['food']} food in store against a target of {s['target']}."]
     return [plan.format(**s) for plan in sorted(model['speech'][a],
             key=lambda k:(-model['speech'][a][k],k))]
+
+
+def question_features(action, question):
+    terms = re.findall(r"\w+",question.lower())
+    feats = ['ask:'+terms[0],action+':ask:'+terms[0]]
+    for token in terms[1:]:
+        if token not in ('is','was','did','the','a','they','it','of','as'):
+            feats.extend([token, action+':'+token])
+    return feats
+
+
+def train_questions():
+    from corpus import ROOT, SCHEMA
+    bank = json.loads((ROOT/'grounded-dialogue/input/dialogue-bank-v2.json').read_text())
+    pairs = []
+    for rule, exchanges in bank['exchanges'].items():
+        if rule not in SCHEMA:
+            continue
+        action, *roles = SCHEMA[rule].split()
+        for question, answer, _ in exchanges:
+            slots = re.findall(r'\{(\d+)\}', answer)
+            if len(slots)==1:
+                pairs.append((question_features(action,question), roles[int(slots[0])]))
+    # Extra focus contrasts absent from the historical bank.
+    for action, questions in {
+        'join': [('What band took them in?', 'recipient'), ('Which company did they join?', 'recipient'),
+                 ('Who joined?', 'actor'), ('Who joined the band?', 'actor'),
+                 ('How many days did they wait?', 'days')],
+        'slay': [('Who slew the dragon?', 'actor'), ('Who was slain?', 'recipient')],
+        'anoint': [('Who performed the anointing?', 'actor'), ('Who was anointed?', 'recipient')],
+        'raid': [('What place was raided?', 'place'), ('How many crowns were taken?', 'crowns')],
+    }.items():
+        for q,k in questions:
+            pairs.append((question_features(action,q),k))
+    # Keep local lexical evidence alongside the global role model.
+    anchors = defaultdict(lambda: defaultdict(set))
+    for features,key in pairs:
+        action = features[1].split(':')[0]
+        for token in features[2::2]:
+            anchors[action][token].add(key)
+    unique = {a:{t:next(iter(v)) for t,v in d.items() if len(v)==1}
+              for a,d in anchors.items()}
+    return dict(global_weights=fit(pairs,30),anchors=unique)
+
+
+def answer(model,frame,question):
+    if not re.search(r'\w',question):
+        return None
+    action,slots = frame['action'],frame['slots']
+    features = question_features(action,question)
+    selector = model['questions']
+    anchors = selector['anchors'].get(action,{})
+    keys = {anchors[t] for t in features[2::2] if t in anchors} & set(slots)
+    if len(keys)==1:
+        return slots[keys.pop()]
+    if len(keys)>1:
+        return None
+    key = predict(selector['global_weights'],features)
+    if features[0]=='ask:where' and 'place' in slots:
+        key = 'place'
+    if features[0]=='ask:who' and key not in ('actor','recipient'):
+        return None
+    return slots.get(key)
 
 
 if __name__ == '__main__':
