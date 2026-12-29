@@ -1,0 +1,230 @@
+[
+  {
+    "gen": 1,
+    "case": 400,
+    "arm": 1,
+    "events": [
+      [
+        "faith",
+        3,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        4,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        29,
+        "Sera Rillbank"
+      ],
+      [
+        "secret",
+        36,
+        "Sera Rillbank"
+      ],
+      [
+        "blood",
+        61,
+        "Rose Rillbank"
+      ],
+      [
+        "secret",
+        63,
+        "Rose Rillbank"
+      ],
+      [
+        "legacy",
+        76,
+        "Mera Rillbank"
+      ],
+      [
+        "faith",
+        78,
+        "Maud Longreckon"
+      ]
+    ],
+    "lines": [
+      "You know my lord I think and pray.",
+      "I know not but that she is gone.",
+      "How sweet is the way to be gone?",
+      "What will you do I speak the truth?",
+      "What hath this day out of my blood?",
+      "Who once a day my lord best know?",
+      "Why sir I know thou art my child?",
+      "You must not know I am but grace."
+    ]
+  },
+  {
+    "gen": 10,
+    "case": 400,
+    "arm": 1,
+    "events": [
+      [
+        "faith",
+        3,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        4,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        29,
+        "Sera Rillbank"
+      ],
+      [
+        "secret",
+        36,
+        "Sera Rillbank"
+      ],
+      [
+        "blood",
+        61,
+        "Rose Rillbank"
+      ],
+      [
+        "secret",
+        63,
+        "Rose Rillbank"
+      ],
+      [
+        "legacy",
+        76,
+        "Mera Rillbank"
+      ],
+      [
+        "faith",
+        78,
+        "Maud Longreckon"
+      ]
+    ],
+    "lines": [
+      "You know my lord I think and pray.",
+      "I know him for he is himself alone.",
+      "Why how know you what tis trash farewell?",
+      "I pray you will give me to know.",
+      "Why know you not a man whose blood?",
+      "My heart is not that I interpret false.",
+      "I love not to me with your crown.",
+      "You must not know I am but grace."
+    ]
+  },
+  {
+    "gen": 50,
+    "case": 400,
+    "arm": 1,
+    "events": [
+      [
+        "faith",
+        3,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        4,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        29,
+        "Sera Rillbank"
+      ],
+      [
+        "secret",
+        36,
+        "Sera Rillbank"
+      ],
+      [
+        "blood",
+        61,
+        "Rose Rillbank"
+      ],
+      [
+        "secret",
+        63,
+        "Rose Rillbank"
+      ],
+      [
+        "legacy",
+        76,
+        "Mera Rillbank"
+      ],
+      [
+        "faith",
+        78,
+        "Maud Longreckon"
+      ]
+    ],
+    "lines": [
+      "You know my lord I think and pray.",
+      "I know him for he is himself alone.",
+      "We made each other pride alone.",
+      "I pray you will give me to know.",
+      "You shall not know I am near slain.",
+      "I speak no more my lord best know.",
+      "Why sir I know thou art my child?",
+      "You must not know I am but grace."
+    ]
+  },
+  {
+    "gen": 100,
+    "case": 400,
+    "arm": 1,
+    "events": [
+      [
+        "faith",
+        3,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        4,
+        "Simon Longreckon"
+      ],
+      [
+        "exile",
+        29,
+        "Sera Rillbank"
+      ],
+      [
+        "secret",
+        36,
+        "Sera Rillbank"
+      ],
+      [
+        "blood",
+        61,
+        "Rose Rillbank"
+      ],
+      [
+        "secret",
+        63,
+        "Rose Rillbank"
+      ],
+      [
+        "legacy",
+        76,
+        "Mera Rillbank"
+      ],
+      [
+        "faith",
+        78,
+        "Maud Longreckon"
+      ]
+    ],
+    "lines": [
+      "Come go with us and that word grace.",
+      "You lie in faith it is should go.",
+      "I know she is but if you go.",
+      "I pray you will give me to know.",
+      "You know my lord I am in blood.",
+      "You are come to know your daring tongue.",
+      "Why sir I know thou art my child?",
+      "You must not know I am but grace."
+    ]
+  }
+]

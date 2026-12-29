@@ -1,0 +1,34 @@
+{
+  "1": {
+    "endings": 142,
+    "top": 7,
+    "distinct": 705,
+    "matched": 1600,
+    "shuffled": 696,
+    "copied": 0
+  },
+  "10": {
+    "endings": 143,
+    "top": 6,
+    "distinct": 661,
+    "matched": 1600,
+    "shuffled": 699,
+    "copied": 0
+  },
+  "50": {
+    "endings": 147,
+    "top": 6,
+    "distinct": 661,
+    "matched": 1600,
+    "shuffled": 700,
+    "copied": 0
+  },
+  "100": {
+    "endings": 139,
+    "top": 7,
+    "distinct": 591,
+    "matched": 1600,
+    "shuffled": 687,
+    "copied": 0
+  }
+}
