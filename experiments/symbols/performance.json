@@ -1,0 +1,2408 @@
+{
+  "events": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "lines": [
+        {
+          "text": "I loved you.",
+          "fact": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 32,
+          "year": 51,
+          "kind": "legacy",
+          "domain": "legacy",
+          "owner": "Willem Gannet",
+          "word": "faith",
+          "strength": 0.9287861273369009
+        },
+        "patient": {
+          "id": 36,
+          "year": 52,
+          "kind": "love",
+          "domain": "love",
+          "owner": "Rose Rillbank",
+          "word": "lady",
+          "strength": 0.8767485797939385
+        },
+        "verb": "said",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "said",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "lady",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "Your faith said my lady.",
+        "score": 6.881268
+      }
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "lines": [
+        {
+          "text": "I followed the Hearth.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "You followed the River.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 36,
+          "year": 52,
+          "kind": "love",
+          "domain": "love",
+          "owner": "Rose Rillbank",
+          "word": "property",
+          "strength": 0.8357551251875055
+        },
+        "patient": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "river",
+          "owner": "Willem Gannet",
+          "word": "rank",
+          "strength": 0.9178055161970592
+        },
+        "verb": "pressed",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "pressed",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "property",
+            "order": [
+              "det",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+              2
+            ]
+          },
+          {
+            "pos": "DT",
+            "head": "the",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+              14
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "rank",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "The property pressed your rank.",
+        "score": 5.674121
+      }
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "lines": [
+        {
+          "text": "I fled.",
+          "fact": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "hearth",
+          "owner": "Rose Rillbank",
+          "word": "daughter",
+          "strength": 0.8715402861698047
+        },
+        "patient": {
+          "id": 39,
+          "year": 54,
+          "kind": "exile",
+          "domain": "exile",
+          "owner": "Rose Rillbank",
+          "word": "breeding",
+          "strength": 1.0
+        },
+        "verb": "loved",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "loved",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "daughter",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent37_01-0088",
+              35
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "breeding",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My daughter loved my breeding.",
+        "score": 5.223261
+      }
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "lines": [
+        {
+          "text": "You sent me a letter.",
+          "fact": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                11
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "I thought you had broken your promise.",
+          "fact": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0004",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "email-enronsent07_01-0005",
+                4
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "hearth",
+          "owner": "Rose Rillbank",
+          "word": "daughter",
+          "strength": 0.8715402861698047
+        },
+        "patient": {
+          "id": 41,
+          "year": 56,
+          "kind": "letter",
+          "domain": "letter",
+          "owner": "Willem Gannet",
+          "word": "madam",
+          "strength": 1.0
+        },
+        "verb": "called",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "called",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "daughter",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent37_01-0088",
+              35
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "madam",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "My daughter called your madam.",
+        "score": 4.771538
+      }
+    },
+    {
+      "id": 43,
+      "year": 61,
+      "kind": "blood",
+      "lines": [
+        {
+          "text": "I punished you.",
+          "fact": {
+            "predicate": "punished",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "punished",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 43,
+          "year": 61,
+          "kind": "blood",
+          "domain": "blood",
+          "owner": "Rose Rillbank",
+          "word": "youth",
+          "strength": 0.5276343477512233
+        },
+        "patient": {
+          "id": 41,
+          "year": 56,
+          "kind": "letter",
+          "domain": "letter",
+          "owner": "Willem Gannet",
+          "word": "friend",
+          "strength": 0.7883557290694633
+        },
+        "verb": "got",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "got",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "youth",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "friend",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent34_01-0056",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "My youth got your friend.",
+        "score": 4.684545
+      }
+    },
+    {
+      "id": 45,
+      "year": 63,
+      "kind": "secret",
+      "lines": [
+        {
+          "text": "I learned that you had kept your promise.",
+          "fact": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 44,
+          "year": 63,
+          "kind": "war",
+          "domain": "war",
+          "owner": "Rose Rillbank",
+          "word": "chance",
+          "strength": 1.0
+        },
+        "patient": {
+          "id": 45,
+          "year": 63,
+          "kind": "secret",
+          "domain": "secret",
+          "owner": "Rose Rillbank",
+          "word": "search",
+          "strength": 1.0
+        },
+        "verb": "went",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "went",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "chance",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "search",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My chance went my search.",
+        "score": 4.608092
+      }
+    },
+    {
+      "id": 46,
+      "year": 63,
+      "kind": "mercy",
+      "lines": [
+        {
+          "text": "I forgave you.",
+          "fact": {
+            "predicate": "forgave",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "forgave",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 45,
+          "year": 63,
+          "kind": "secret",
+          "domain": "secret",
+          "owner": "Rose Rillbank",
+          "word": "history",
+          "strength": 0.5860457888083781
+        },
+        "patient": {
+          "id": 46,
+          "year": 63,
+          "kind": "mercy",
+          "domain": "mercy",
+          "owner": "Rose Rillbank",
+          "word": "vice",
+          "strength": 1.0
+        },
+        "verb": "added",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "added",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "history",
+            "order": [
+              "det",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+              2
+            ]
+          },
+          {
+            "pos": "DT",
+            "head": "the",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+              14
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "vice",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "The history added my vice.",
+        "score": 5.765044
+      }
+    },
+    {
+      "id": 51,
+      "year": 74,
+      "kind": "loss",
+      "lines": [
+        {
+          "text": "You died.",
+          "fact": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 46,
+          "year": 63,
+          "kind": "mercy",
+          "domain": "mercy",
+          "owner": "Rose Rillbank",
+          "word": "soul",
+          "strength": 0.75995668136436
+        },
+        "patient": {
+          "id": 51,
+          "year": 74,
+          "kind": "loss",
+          "domain": "loss",
+          "owner": "Willem Gannet",
+          "word": "time",
+          "strength": 0.7139173377329073
+        },
+        "verb": "did",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "did",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "soul",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "time",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent08_02-0033",
+              19
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "My soul did your time.",
+        "score": 4.836585
+      }
+    }
+  ],
+  "early_discovery": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "lines": [
+        {
+          "text": "I loved you.",
+          "fact": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 32,
+          "year": 51,
+          "kind": "legacy",
+          "domain": "legacy",
+          "owner": "Willem Gannet",
+          "word": "faith",
+          "strength": 0.9287861273369009
+        },
+        "patient": {
+          "id": 36,
+          "year": 52,
+          "kind": "love",
+          "domain": "love",
+          "owner": "Rose Rillbank",
+          "word": "lady",
+          "strength": 0.8767485797939385
+        },
+        "verb": "said",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "said",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "lady",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "Your faith said my lady.",
+        "score": 6.881268
+      }
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "lines": [
+        {
+          "text": "I followed the Hearth.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "You followed the River.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 36,
+          "year": 52,
+          "kind": "love",
+          "domain": "love",
+          "owner": "Rose Rillbank",
+          "word": "property",
+          "strength": 0.8357551251875055
+        },
+        "patient": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "river",
+          "owner": "Willem Gannet",
+          "word": "rank",
+          "strength": 0.9178055161970592
+        },
+        "verb": "pressed",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "pressed",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "property",
+            "order": [
+              "det",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+              2
+            ]
+          },
+          {
+            "pos": "DT",
+            "head": "the",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+              14
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "rank",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "The property pressed your rank.",
+        "score": 5.674121
+      }
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "lines": [
+        {
+          "text": "I fled.",
+          "fact": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "hearth",
+          "owner": "Rose Rillbank",
+          "word": "daughter",
+          "strength": 0.8715402861698047
+        },
+        "patient": {
+          "id": 39,
+          "year": 54,
+          "kind": "exile",
+          "domain": "exile",
+          "owner": "Rose Rillbank",
+          "word": "breeding",
+          "strength": 1.0
+        },
+        "verb": "loved",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "loved",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "daughter",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent37_01-0088",
+              35
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "breeding",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My daughter loved my breeding.",
+        "score": 5.223261
+      }
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "lines": [
+        {
+          "text": "You sent me a letter.",
+          "fact": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                11
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "I thought you had broken your promise.",
+          "fact": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0004",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "email-enronsent07_01-0005",
+                4
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 37,
+          "year": 53,
+          "kind": "faith",
+          "domain": "hearth",
+          "owner": "Rose Rillbank",
+          "word": "daughter",
+          "strength": 0.8715402861698047
+        },
+        "patient": {
+          "id": 41,
+          "year": 56,
+          "kind": "letter",
+          "domain": "letter",
+          "owner": "Willem Gannet",
+          "word": "madam",
+          "strength": 1.0
+        },
+        "verb": "called",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "called",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "daughter",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "email-enronsent37_01-0088",
+              35
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "madam",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          }
+        ],
+        "text": "My daughter called your madam.",
+        "score": 4.771538
+      }
+    },
+    {
+      "id": 43,
+      "year": 58,
+      "kind": "secret",
+      "lines": [
+        {
+          "text": "I learned that you had kept your promise.",
+          "fact": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 41,
+          "year": 56,
+          "kind": "letter",
+          "domain": "letter",
+          "owner": "Willem Gannet",
+          "word": "friend",
+          "strength": 0.7883557290694633
+        },
+        "patient": {
+          "id": 43,
+          "year": 58,
+          "kind": "secret",
+          "domain": "secret",
+          "owner": "Rose Rillbank",
+          "word": "search",
+          "strength": 1.0
+        },
+        "verb": "went",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "went",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "friend",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "newsgroup-groups.google.com_alt.animals.cat_01ff709c4bf2c60c_ENG_20040418_040100-0056",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "your",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+              8
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "search",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "Your friend went my search.",
+        "score": 5.31221
+      }
+    },
+    {
+      "id": 47,
+      "year": 74,
+      "kind": "loss",
+      "lines": [
+        {
+          "text": "You died.",
+          "fact": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "image": {
+        "agent": {
+          "id": 47,
+          "year": 74,
+          "kind": "loss",
+          "domain": "loss",
+          "owner": "Willem Gannet",
+          "word": "time",
+          "strength": 0.7139173377329073
+        },
+        "patient": {
+          "id": 43,
+          "year": 58,
+          "kind": "secret",
+          "domain": "secret",
+          "owner": "Rose Rillbank",
+          "word": "book",
+          "strength": 0.7787091714990789
+        },
+        "verb": "made",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "made",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "time",
+            "order": [
+              "det",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0106",
+              7
+            ]
+          },
+          {
+            "pos": "DT",
+            "head": "the",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+              14
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "book",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+              10
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "The time made my book.",
+        "score": 4.119995
+      }
+    }
+  ]
+}
