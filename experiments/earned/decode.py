@@ -61,7 +61,7 @@ def image(m,current,past,state):
                         score+=3*m['relations'].get(' '.join([role,verb,w]),0)
                         score+=2*engine.affinity(poet,[verb],[w])-.48*used[w]
                     tree=('VBD',verb,{'obj':noun(b),'nsubj':noun(a)})
-                    words,trace=engine.syntax.linearize(m['syntax'],tree)
+                    words,trace=engine.syntax.linearize(m['syntax'],tree,surface=not m.get('archival_replay'))
                     if not m['banned'].isdisjoint(engine.five(state['tail']+words)): continue
                     score+=.23*engine.lexical(poet,words)-1.25*used[verb]
                     score-=.09*abs(sum(map(engine.syllables,words))-7)
