@@ -1,0 +1,143 @@
+width=486 params=250059 lr=0.003
+step=100 seconds=0.46 valid_bpb=3.902981
+step=1000 seconds=4.38 valid_bpb=3.802808
+step=2000 seconds=8.25 valid_bpb=3.166267
+step=3000 seconds=11.37 valid_bpb=2.981656
+step=4000 seconds=14.32 valid_bpb=2.904589
+step=5000 seconds=16.60 valid_bpb=2.889081
+step=6000 seconds=19.42 valid_bpb=2.839472
+step=7000 seconds=22.63 valid_bpb=2.793424
+step=8000 seconds=26.21 valid_bpb=2.778380
+step=9000 seconds=29.91 valid_bpb=2.744032
+step=10000 seconds=32.25 valid_bpb=2.776667
+step=11000 seconds=35.11 valid_bpb=2.759166
+step=12000 seconds=38.55 valid_bpb=2.742450
+step=13000 seconds=41.73 valid_bpb=2.716795
+step=14000 seconds=44.92 valid_bpb=2.716049
+step=15000 seconds=48.14 valid_bpb=2.754681
+test_bpb=2.657771
+
+[To be, or not to be]lse hath
+speafe sent fit but steed the jogef to reps ent doteme,
+Comoise that are pright.
+
+ENET.
+A mitice?
+
+Eny you fight sall no you are the agares,
+Thou see my hath how
+In this c
+
+[My lord, ]as ir it.
+
+PORABELLE.
+Mand her ant that, like, andly did nose down.
+
+[_Exeunt beared.
+
+[_To gentled theirth perced at my: fore and amorry.
+
+SENCARIER.
+No sland fight.
+
+SECOLIA.
+Rom
+
+[The moon ]forking wind hy madingly were th\xe2\x80\x99 pallame
+The dowe forst doth ents me is never and the pain
+own, and this father, than whop to you daum.
+Thy whath that say you atter:
+Adtave lift
+width=1945 params=999985 lr=0.00149961
+step=100 seconds=2.04 valid_bpb=3.943732
+step=1000 seconds=14.53 valid_bpb=3.950444
+step=2000 seconds=28.50 valid_bpb=3.562954
+step=3000 seconds=42.08 valid_bpb=3.039435
+step=4000 seconds=53.99 valid_bpb=2.932514
+step=5000 seconds=64.70 valid_bpb=2.929112
+step=6000 seconds=75.23 valid_bpb=2.838137
+step=7000 seconds=86.52 valid_bpb=2.783689
+step=8000 seconds=97.11 valid_bpb=2.773546
+step=9000 seconds=107.54 valid_bpb=2.718218
+step=10000 seconds=121.11 valid_bpb=2.748350
+step=11000 seconds=131.88 valid_bpb=2.735308
+step=12000 seconds=142.34 valid_bpb=2.683154
+step=13000 seconds=153.54 valid_bpb=2.673093
+step=14000 seconds=163.78 valid_bpb=2.644889
+step=15000 seconds=174.91 valid_bpb=2.698170
+test_bpb=2.625959
+
+[To be, or not to be]long the
+such beight for the prece their Fobland.
+
+QUEEN ENTESEN.
+O, is that thee sulf
+These as farmition?
+
+EARINCE.
+In that mane you are rated man?
+The and for that shousaled more
+
+[My lord, ]neake houself an of to blesent disideat.
+
+Ento allow not lost dise.
+
+[_Exeunt agave no you. Genergelsed!
+That with awspersence and amotes. The dare brood up.
+
+SERDES.
+Aton ansed Vo
+
+[The moon ]forcalt thou hure down.
+
+SERONATOR.
+Pedom, we lade be not to the are man
+Arown that esserpabout my daught;
+thereds as parts prolding fiend.
+
+PROSPER.
+She kinds what thy caterms of
+width=9727 params=4999933 lr=0.000670579
+step=100 seconds=9.46 valid_bpb=4.071434
+step=1000 seconds=70.48 valid_bpb=4.030621
+step=2000 seconds=130.19 valid_bpb=3.963277
+step=3000 seconds=189.47 valid_bpb=3.817314
+step=4000 seconds=260.03 valid_bpb=3.260448
+step=5000 seconds=327.66 valid_bpb=3.200007
+step=6000 seconds=401.94 valid_bpb=3.052781
+step=7000 seconds=484.10 valid_bpb=2.977194
+step=8000 seconds=560.52 valid_bpb=2.958788
+step=9000 seconds=632.81 valid_bpb=2.884422
+step=10000 seconds=705.11 valid_bpb=2.937858
+step=11000 seconds=773.20 valid_bpb=2.918811
+step=12000 seconds=848.22 valid_bpb=2.807417
+step=13000 seconds=915.75 valid_bpb=2.790525
+step=14000 seconds=986.91 valid_bpb=2.772778
+step=15000 seconds=1055.26 valid_bpb=2.802932
+test_bpb=2.713424
+
+[To be, or not to be]lse hath the false
+To a better defore him
+of both preast doteon, comonst that are pright._]
+
+Enter King cyment. You finds them no you are vance must
+The and for that shouldend more
+
+[My lord, ]nealt in a poing of to blather ant that,
+Fort, andown it nother. Lord.
+
+EOPEY.
+Gave no you and grade; but is not darry,
+Rome more you wat. The braight?
+Let here and state.
+
+PRINCE.
+
+[The moon ]faulack. Befory moffore,
+With theriend me her fore wiffore dother as man.
+
+KATHOPHOST.
+A pain our bearty streedone, than whost not.
+
+Entingurs the eother saw you atter;
+Ant wit is
