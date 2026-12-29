@@ -53,12 +53,17 @@ static void report(Model *m, Sequence seq, const Corpus *data, const char *label
     printf("%s test_bpb=%.6f score_s=%.6f\n", label, test, seconds);
 }
 
-static void check_gradients(void)
+static void check_gradients(int linear)
 {
     Token x[WINDOW + 1];
     for (int i = 0; i <= WINDOW; ++i) x[i] = (i * 71) % 256;
     Butterfly b;
     init_fly(&b, LEVELS, 1, 42);
+    if (linear) {
+        b.linear = 1;
+        b.stride = 7;
+        b.feedback = .75f;
+    }
     fly_sequence(&b.adam, x, 1);
     for (int i = 0; i < GROUPS; ++i) {
         Parameter *p = b.group + i;
@@ -83,7 +88,31 @@ static void check_gradients(void)
 int main(int argc, char **argv)
 {
     if (argc == 2 && !strcmp(argv[1], "--check")) {
-        check_gradients();
+        check_gradients(0);
+        check_gradients(1);
+        return 0;
+    }
+    if (argc == 9 && (!strcmp(argv[1], "--fit") || !strcmp(argv[1], "--confirm"))) {
+        long steps = parse_long(argv[3], "steps"), seed = parse_long(argv[4], "seed");
+        long stride = parse_long(argv[5], "stride"), linear = parse_long(argv[6], "linear");
+        long feedback = parse_long(argv[7], "feedback"), shift = parse_long(argv[8], "shift");
+        if (steps < 1 || steps > 10000000 || seed < 0 || stride < 1 || stride >= WIDTH ||
+            linear < 0 || linear > 1 || feedback < 0 || feedback > 4 || shift < -2 || shift > 2)
+            fail("invalid genome or budget");
+        Corpus data = {0};
+        corpus_add_file(&data, argv[2], 1);
+        if (data.length <= 2 * HOLD + WINDOW) fail("corpus too short");
+        Butterfly b;
+        init_fly(&b, 0, 0, seed);
+        b.stride = (int)stride;
+        b.linear = (int)linear;
+        b.feedback = feedback * .25f;
+        for (int i = 0; i < WIDTH; ++i) b.group[RATE].w[i] += shift;
+        run(&b.adam, fly_sequence, &data, steps, seed);
+        if (!strcmp(argv[1], "--confirm")) report(&b.adam, fly_sequence, &data, "fixed");
+        else puts("");
+        free_fly(&b);
+        corpus_destroy(&data);
         return 0;
     }
     if (argc != 4 && argc != 5) fail("bench CORPUS STEPS SEED [ID]");

@@ -82,3 +82,51 @@ on a quiet host with a readable package counter. Compare held-out BPB at a
 fixed energy budget. Peak RSS includes the corpus. Package energy includes
 startup, scoring and unrelated package activity. Sampling assumes less than
 one counter wrap per interval. No energy counter was available for the pilot.
+
+## Evolving sparse recurrence
+
+From the repository root, build /tmp/zero-fly as above, then run
+
+```sh
+python3 experiments/butterfly/evolve.py /tmp/zero-fly corpus/shakespeare.txt /tmp/gen1.json --confirm corpus/crowley.txt
+```
+
+Add `--generations 2` to replay generation one and train the next population.
+Use a new output path. The JSON is overwritten after each generation.
+Python 3.10+ and the standard library suffice. The seed (default 17) governs
+breeding. Models train from scratch using identical sampled windows within
+each seed. No weights are inherited.
+
+Each genome specifies neighbour stride (1–31 modulo 32), edge type (0 for
+the positive-gated product, 1 for a weighted neighbour state), self feedback
+in quarters (0–4), then an integer offset to initial retention logits
+(−2 through 2). All 1,550 combinations have 16,671 trainable parameters,
+32 recurrent floats and the same binary head. The founder [1,0,2,0] is
+the original no-rotation model.
+
+Generation one retains the founder plus 11 unique mutants. Subsequent
+generations retain three elites, draw pairs uniformly with replacement,
+cross genes independently and mutate one or two distinct genes to new
+values. Duplicates within a population are rejected. Selection minimizes
+mean validation BPB with lexicographic tie breaks. Timing is recorded
+separately. This run measures short-window prediction. It does not select
+for energy, speed or long-range recall.
+
+### Generation one
+
+[Raw rankings, parents, confirmation and proposed offspring](generation1.json)
+
+| Phase | Founder | Winner [1,0,1,-2] | Paired wins |
+|---|---:|---:|---:|
+| Shakespeare validation, 2,000 updates | 4.00106 | 3.90346 | 3 of 3 |
+| Crowley test, 4,000 updates | 3.46176 | 3.42476 | 5 of 5 |
+
+Search used seeds 101–103 and never scored the Shakespeare test slice.
+After selection, both architectures trained anew on Crowley with seeds
+211–215. Each seed scores the same 4,096 held-out targets. These are five
+training repetitions on one text, not five independent test sets.
+The winner halves self feedback to 0.25 and shifts initial retention logits
+down by two. Its learned retention may subsequently change. Connectivity
+and parameter count stayed fixed. No speed claim follows from these timings.
+Keep future selection on validation data and reserve a new text for the
+next independent check. Generation two is proposed only.
