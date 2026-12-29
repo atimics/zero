@@ -52,3 +52,7 @@ for trial in result["trials"]:
     assert all(("test_bpb" in r) == (trial["corpus"] == "blake") for r in trial["runs"])
 assert result["finalists"][0]["genome"] in [r["genome"] for r in result["confirmation"]]
 PY
+
+"$tmp/bench" --sample ../../corpus/blake.txt 2 301 12 0 0 -2 3 2 128 'My lord, ' > "$tmp/sample"
+grep -Fq '[My lord, ]' "$tmp/sample"
+if "$tmp/bench" --sample ../../corpus/blake.txt 2 301 12 0 0 -2 3 2 128 ''; then exit 1; fi

@@ -1,0 +1,65 @@
+1_0_2_0_0_0_32
+params=16671 train_s=5.898769 valid_bpb=3.126747
+
+[To be, or not to be]lse hat Lese and FARTHA, But seece seen.
+
+LCENOTHA.
+Glow douginio forat is praire prigh nou lou fark. I cumede. You vathn ther Of you dor wit agismt,
+Thians for morde how
+In, Ther
+
+[My lord, ]a mor im ast san not flanesisp, it that, lour, alde?
+Fot nothet so cow agise, best and you coenestelsse!
+That the sart, sweloosak thel to coue.
+
+POGERVOLA.
+I wililin.\xe2\x80\x9d\xe2\x80\x99 is fot,
+
+[The moon ]weth at wand hy thernet a this whrin bele,
+We not he forret that abe the I mathou of the palorntith cow,
+Shat foet broube por of you dath witt the a thalt as thurce thare tawn lour
+1_0_1_-2_0_0_32
+params=16671 train_s=6.146913 valid_bpb=3.091036
+
+[To be, or not to be]mseser bess han sele be bernesteed seel me be not sue kn dot me, comome are walferst,
+I nou los faron I cy
+And. You vand hat mand you do sthe adlunt, be ans fom mind shour hour,
+Si
+
+[My lord, ]busind.
+
+Cront benche thof his ant that, lour, alde?
+Nou noside.
+Nord.
+
+EMIES.
+Fare no you anere feluse!
+Yor, the sartitrtet my jithel to fure.
+Shour wot up the shat tere.
+
+MAEGN
+O
+
+[The moon ]with at wand hy ther, my tirigsthrighed ther be dore forret this abe the I have the my aspabountixe contesrreere ther sad sor of you ght.
+
+Stust the thalt asay what thare tarme a t
+12_0_0_-2_3_2_128
+params=16703 train_s=5.629225 valid_bpb=3.091675
+
+[To be, or not to be]msend beter if life that sther fadese him
+mbotou chat kn doteme, counce are waire prion, we lou faron I would noy fedall have and you do stase dowitht a ang fomphing shous hour,
+Si
+
+[My lord, ]are venlours sabench fo meshey ant.
+
+ANINO.
+A, alde?
+Not noshed yoush.
+
+ENSE.
+But chor you coerest drine that sheard.
+Yor\xe2\x80\x99now Jlleme to cuse.
+Shougt not the we my stere this foul
+
+[The moon ]with at wand hy meest my werle why, panot he be dore forret that abe the I have the a warsall nest andere the fomun thake plprove, you the whe the a thald asardstidrth sads wit,
+Tr

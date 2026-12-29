@@ -182,3 +182,19 @@ ascending seed order. Removing the second edge cost 0.03576 BPB, restoring
 tanh cost 0.03245, restoring feedback cost 0.02100 and reducing the horizon
 to 32 cost just 0.00325. Reverting stride 12 to 1 improved validation by
 0.01656 BPB. That variant remains unconfirmed. No reversion affected selection.
+
+## Sample continuations
+
+With the updated bench, run from the repository root in Bash.
+
+```bash
+for genes in '1 0 2 0 0 0 32' '1 0 1 -2 0 0 32' '12 0 0 -2 3 2 128'; do
+    /tmp/zero-fly --sample corpus/shakespeare.txt 15000 301 $genes 'To be, or not to be' 'My lord, ' 'The moon '
+done
+```
+
+Each model trains from scratch. Brackets mark the supplied prompt.
+For each continuation the sampler draws 180 bytes from the binary tree
+at per-bit temperature 0.8, using RNG seeds 12, 13, 14 in prompt order.
+The model receives the most recent 32 or 128 bytes including its own output.
+Non-ASCII bytes and control characters except newline print as hex escapes.
