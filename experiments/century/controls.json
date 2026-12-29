@@ -1,0 +1,28 @@
+{
+  "peace": {
+    "joint_decisions": 37306,
+    "changed_action": 1681,
+    "different_training_pair": 2521,
+    "different_vow_state": 1557,
+    "histories_with_error": 61,
+    "histories_with_changed_action": 28
+  },
+  "war": {
+    "joint_decisions": 37458,
+    "changed_action": 2464,
+    "different_training_pair": 3265,
+    "different_vow_state": 2248,
+    "histories_with_error": 61,
+    "histories_with_changed_action": 27
+  },
+  "ordinary_changed_examples": {
+    "n": 1707,
+    "baseline": 1442,
+    "augmented": 1443
+  },
+  "faithful_changed_examples": {
+    "n": 1707,
+    "baseline": 1473,
+    "augmented": 1478
+  }
+}

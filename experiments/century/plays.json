@@ -1,0 +1,1186 @@
+[
+  {
+    "seed": 51064,
+    "title": "Rillbank & Longreckon",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 28 · Thoren Rillbank",
+        "lines": [
+          "The river at Alderwatch keeps your name.",
+          "I read your vow beneath the floorboards of the house.",
+          "They told me you gave your word, Aldren.",
+          "The paper says you gave your word."
+        ]
+      },
+      {
+        "heading": "War opening · Year 28 · Thoren Rillbank",
+        "lines": [
+          "At Alderwatch they counted the sails for steel.",
+          "I weighed your cinder in my open hand.",
+          "Aldren, they swore you chose the flame.",
+          "The ink swears you burned the letter."
+        ]
+      },
+      {
+        "heading": "Century’s end · Aldwyn Rillbank",
+        "lines": [
+          "I wear the name of Rillbank like a wound.",
+          "Who taught my blood to repeat that cinder?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Alda Rillbank",
+        "author": "Aldren Longreckon",
+        "inherited_day": 3368,
+        "source_day": 183,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a vow",
+        "correction": 1,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Thoris Rillbank",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Alda Rillbank",
+        "author": "Aldren Longreckon",
+        "inherited_day": 3368,
+        "source_day": 456,
+        "original": "a rejection",
+        "handed_down": "a vow",
+        "adult_account": "a rejection",
+        "correction": 1,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Aldwyn Rillbank",
+        "final_generation": 2,
+        "final_account": "a rejection"
+      }
+    ]
+  },
+  {
+    "seed": 51065,
+    "title": "Shaftward & Roadward",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 34 · Embren Shaftward",
+        "lines": [
+          "The orchard at Silverwick keeps your name.",
+          "I read your secret in the floorboards of the house.",
+          "They swore that you named your love, Reidel.",
+          "I laid my hands in wine to reply."
+        ]
+      },
+      {
+        "heading": "War opening · Year 34 · Embren Shaftward",
+        "lines": [
+          "The troops came home by night at Silverwick.",
+          "I weighed your fire in my open hand.",
+          "Reidel, they said you burned the letter.",
+          "The earth is yet in debt for that one night."
+        ]
+      },
+      {
+        "heading": "Century’s end · Embren Shaftward",
+        "lines": [
+          "I bear the name of Shaftward like a wound.",
+          "Who bade my heart to keep this ash?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Silven Shaftward",
+        "author": "Reidel Roadward",
+        "inherited_day": 5552,
+        "source_day": 729,
+        "original": "a confession",
+        "handed_down": "a confession",
+        "adult_account": "a confession",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Embren Shaftward",
+        "final_generation": 1,
+        "final_account": "a rejection"
+      },
+      {
+        "arm": 1,
+        "founder": "Silven Shaftward",
+        "author": "Reidel Roadward",
+        "inherited_day": 5552,
+        "source_day": 4369,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Embren Shaftward",
+        "final_generation": 1,
+        "final_account": "a rejection"
+      }
+    ]
+  },
+  {
+    "seed": 51066,
+    "title": "Rill & Bridgeward",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 37 · Skellen Rill",
+        "lines": [
+          "At Gloamgate the river bears your name.",
+          "I read your cinder in the floorboards of the house.",
+          "They told me you chose the flame, Skellen.",
+          "I laid my hands in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 37 · Skellen Rill",
+        "lines": [
+          "At Gloamgate they weighed the ploughs for iron.",
+          "I weighed your ash in my empty hand.",
+          "Skellen, they said you burned the letter.",
+          "I laid my hands in the river to reply."
+        ]
+      },
+      {
+        "heading": "Century’s end · Gatwin Rill",
+        "lines": [
+          "I wear the name of Rill like a wound.",
+          "Who taught my heart to repeat that promise?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Tomas Rill",
+        "author": "Skellen Bridgeward",
+        "inherited_day": 6553,
+        "source_day": 911,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Ingel Rill",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Tomas Rill",
+        "author": "Skellen Bridgeward",
+        "inherited_day": 6553,
+        "source_day": 1275,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Gatwin Rill",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51067,
+    "title": "Bookbinder & Bannerward",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 36 · Bellen Bookbinder",
+        "lines": [
+          "At Gloamgate the river bears your name.",
+          "I found your ash in the floorboards of the house.",
+          "They swore that you burned the letter, Aldis.",
+          "I laid my hands in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 36 · Bellen Bookbinder",
+        "lines": [
+          "The drums came home by dawn at Gloamgate.",
+          "A stranger brought me your last vow.",
+          "They swore that you swore your faith, Aldis.",
+          "The field is yet in debt for a word."
+        ]
+      },
+      {
+        "heading": "Century’s end · Reidwen Bookbinder",
+        "lines": [
+          "They gave me a grave and called me Bookbinder.",
+          "Who gave me the vow inside my bones?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Rillen Bookbinder",
+        "author": "Aldis Bannerward",
+        "inherited_day": 6371,
+        "source_day": 274,
+        "original": "a confession",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Bellen Bookbinder",
+        "final_generation": 1,
+        "final_account": "a rejection"
+      },
+      {
+        "arm": 1,
+        "founder": "Rillen Bookbinder",
+        "author": "Aldis Bannerward",
+        "inherited_day": 6371,
+        "source_day": 456,
+        "original": "a rejection",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Reidwen Bookbinder",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51068,
+    "title": "Venn & Emberwright",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 28 · Harthild Venn",
+        "lines": [
+          "The river at Thornford knows your name.",
+          "I found your vow in the cover of a book.",
+          "Emberis, they swore you pledged your hand.",
+          "The paper says you gave your word."
+        ]
+      },
+      {
+        "heading": "War opening · Year 28 · Harthild Venn",
+        "lines": [
+          "At Thornford they sold the ploughs for guns.",
+          "I held your fire in my open hand.",
+          "They swore that you fed the fire, Emberis.",
+          "The paper says you burned the letter."
+        ]
+      },
+      {
+        "heading": "Century’s end · Grenel Venn",
+        "lines": [
+          "I bear the name of Venn like a coat.",
+          "Who taught my blood to keep that confession?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Mara Venn",
+        "author": "Emberis Emberwright",
+        "inherited_day": 3550,
+        "source_day": 365,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a vow",
+        "correction": 1,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Reida Venn",
+        "final_generation": 2,
+        "final_account": "a rejection"
+      },
+      {
+        "arm": 1,
+        "founder": "Mara Venn",
+        "author": "Emberis Emberwright",
+        "inherited_day": 3550,
+        "source_day": 456,
+        "original": "a rejection",
+        "handed_down": "a vow",
+        "adult_account": "a rejection",
+        "correction": 1,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Grenel Venn",
+        "final_generation": 2,
+        "final_account": "a confession"
+      }
+    ]
+  },
+  {
+    "seed": 51069,
+    "title": "Wickman & Inkwell",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 34 · Forra Wickman",
+        "lines": [
+          "At Silverwick the river bears your name.",
+          "Your promise slept underneath the winter clothes.",
+          "They told me you pledged your hand, Ingel.",
+          "The paper swears you pledged your hand."
+        ]
+      },
+      {
+        "heading": "War opening · Year 34 · Forra Wickman",
+        "lines": [
+          "At Silverwick they sold the bells for guns.",
+          "A child gave me back your cinder.",
+          "They told me you chose the flame, Ingel.",
+          "The paper swears you burned the letter."
+        ]
+      },
+      {
+        "heading": "Century’s end · Harthild Wickman",
+        "lines": [
+          "I wear the name of Wickman like a wound.",
+          "Who taught my blood to repeat that ash?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Silva Wickman",
+        "author": "Ingel Inkwell",
+        "inherited_day": 5552,
+        "source_day": 1275,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a vow",
+        "correction": 1,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Forra Wickman",
+        "final_generation": 1,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Silva Wickman",
+        "author": "Ingel Inkwell",
+        "inherited_day": 5552,
+        "source_day": 4642,
+        "original": "a rejection",
+        "handed_down": "a vow",
+        "adult_account": "a rejection",
+        "correction": 1,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Harthild Wickman",
+        "final_generation": 2,
+        "final_account": "a rejection"
+      }
+    ]
+  },
+  {
+    "seed": 51070,
+    "title": "Cinderhand & Hedgerow",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 28 · Gatha Cinderhand",
+        "lines": [
+          "The orchard at Silverwick knows your name.",
+          "Your promise slept among the linen.",
+          "They swore that you pledged your hand, Ferra.",
+          "I laid my hands in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 28 · Gatha Cinderhand",
+        "lines": [
+          "The troops came home by night at Silverwick.",
+          "A stranger gave me your last fire.",
+          "They told me you burned the letter, Ferra.",
+          "The land is still in debt for that one night."
+        ]
+      },
+      {
+        "heading": "Century’s end · Harthild Cinderhand",
+        "lines": [
+          "I bear the name of Cinderhand like a wound.",
+          "Who taught my heart to keep this vow?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know the hand of heaven.",
+          "I know the hand of war."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Chena Cinderhand",
+        "author": "Ferra Hedgerow",
+        "inherited_day": 3368,
+        "source_day": 456,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Cinda Cinderhand",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Chena Cinderhand",
+        "author": "Ferra Hedgerow",
+        "inherited_day": 3368,
+        "source_day": 2549,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Harthild Cinderhand",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51071,
+    "title": "Oathkeeper & Underwheel",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 27 · Lamma Oathkeeper",
+        "lines": [
+          "The river at Alderwatch knows your name.",
+          "I traced your oath in the cover of a book.",
+          "Roweth, they swore you pledged your hand.",
+          "I laid my pen in the river to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 27 · Lamma Oathkeeper",
+        "lines": [
+          "The drums passed through by dawn at Alderwatch.",
+          "I held your cinder in my empty hand.",
+          "They told me you chose the flame, Roweth.",
+          "The earth is still in debt for what you did."
+        ]
+      },
+      {
+        "heading": "Century’s end · Gatwin Oathkeeper",
+        "lines": [
+          "I wear the name of Oathkeeper like a coat.",
+          "Who gave me this promise beneath my tongue?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Skellen Oathkeeper",
+        "author": "Roweth Underwheel",
+        "inherited_day": 3004,
+        "source_day": 2822,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Holla Oathkeeper",
+        "final_generation": 2,
+        "final_account": "a rejection"
+      },
+      {
+        "arm": 1,
+        "founder": "Skellen Oathkeeper",
+        "author": "Roweth Underwheel",
+        "inherited_day": 3004,
+        "source_day": 1184,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Gatwin Oathkeeper",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51072,
+    "title": "Fletcher & Fairweight",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 30 · Chenric Fletcher",
+        "lines": [
+          "At Alderwatch the orchard bears your name.",
+          "Your promise lay hidden among the linen.",
+          "They swore that you pledged your hand, Rowen.",
+          "I laid my hands in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 30 · Chenric Fletcher",
+        "lines": [
+          "The troops came home by night at Alderwatch.",
+          "A child brought me back your fire.",
+          "They swore that you burned the letter, Rowen.",
+          "The field is yet in pawn for what you did."
+        ]
+      },
+      {
+        "heading": "Century’s end · Gatwin Fletcher",
+        "lines": [
+          "I wear the name of Fletcher like a coat.",
+          "Who taught my blood to keep this vow?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Reidel Fletcher",
+        "author": "Rowen Fairweight",
+        "inherited_day": 4278,
+        "source_day": 820,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Thora Fletcher",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Reidel Fletcher",
+        "author": "Rowen Fairweight",
+        "inherited_day": 4278,
+        "source_day": 456,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Gatwin Fletcher",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51073,
+    "title": "Drover & Eastspan",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 38 · Spiren Drover",
+        "lines": [
+          "The river at Thornford knows your name.",
+          "I found your oath in the cover of a book.",
+          "They told me you pledged your hand, Gatten.",
+          "I laid my hands in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 38 · Spiren Drover",
+        "lines": [
+          "The dead passed through by dawn at Thornford.",
+          "A soldier brought me back your fire.",
+          "Gatten, they said you burned the letter.",
+          "The earth is still in pawn for that one night."
+        ]
+      },
+      {
+        "heading": "Century’s end · Spiren Drover",
+        "lines": [
+          "They gave me a grave and called me Drover.",
+          "Who gave me this vow in my blood?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Rillen Drover",
+        "author": "Gatten Eastspan",
+        "inherited_day": 7099,
+        "source_day": 3914,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Spiren Drover",
+        "final_generation": 1,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Rillen Drover",
+        "author": "Gatten Eastspan",
+        "inherited_day": 7099,
+        "source_day": 6917,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Spiren Drover",
+        "final_generation": 1,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51074,
+    "title": "Rillbank & Alder",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 33 · Rowena Rillbank",
+        "lines": [
+          "At Thornford the orchard bears your name.",
+          "I found your oath beneath the cover of a book.",
+          "They told me you swore your faith, Bren.",
+          "I closed my mouth and let the church bell answer."
+        ]
+      },
+      {
+        "heading": "War opening · Year 33 · Rowena Rillbank",
+        "lines": [
+          "The dead came home by night at Thornford.",
+          "A stranger brought me back your fire.",
+          "They swore that you burned the letter, Bren.",
+          "The land is yet in debt for a word."
+        ]
+      },
+      {
+        "heading": "Century’s end · Estra Rillbank",
+        "lines": [
+          "I bear the name of Rillbank against my skin.",
+          "Who taught my heart to keep this vow?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Chenet Rillbank",
+        "author": "Bren Alder",
+        "inherited_day": 5279,
+        "source_day": 183,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Hollen Rillbank",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Chenet Rillbank",
+        "author": "Bren Alder",
+        "inherited_day": 5279,
+        "source_day": 4915,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Estra Rillbank",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51075,
+    "title": "Bookbinder & Mott",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 38 · Rillen Bookbinder",
+        "lines": [
+          "At Gloamgate the orchard bears your name.",
+          "I found your fire in the floorboards of the house.",
+          "They swore that you chose the flame, Cera.",
+          "I closed my lips and let the church bell speak."
+        ]
+      },
+      {
+        "heading": "War opening · Year 38 · Rillen Bookbinder",
+        "lines": [
+          "The troops passed through by night at Gloamgate.",
+          "A soldier brought me back your vow.",
+          "They told me you pledged your hand, Cera.",
+          "The land is yet in debt for that one night."
+        ]
+      },
+      {
+        "heading": "Century’s end · Rillen Bookbinder",
+        "lines": [
+          "I wear the name of Bookbinder like a coat.",
+          "Who bade my heart to keep this cinder?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Belva Bookbinder",
+        "author": "Cera Mott",
+        "inherited_day": 7190,
+        "source_day": 638,
+        "original": "a vow",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Rillen Bookbinder",
+        "final_generation": 1,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Belva Bookbinder",
+        "author": "Cera Mott",
+        "inherited_day": 7190,
+        "source_day": 7008,
+        "original": "a rejection",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Rillen Bookbinder",
+        "final_generation": 1,
+        "final_account": "a rejection"
+      }
+    ]
+  },
+  {
+    "seed": 51076,
+    "title": "Surety & Venn",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 43 · Othen Surety",
+        "lines": [
+          "At Alderwatch the barley wears your name.",
+          "I read your vow in the floorboards of the house.",
+          "They swore that you pledged your hand, Mara.",
+          "I dipped my pen in wine to answer you."
+        ]
+      },
+      {
+        "heading": "War opening · Year 43 · Othen Surety",
+        "lines": [
+          "The dead came home by dawn at Alderwatch.",
+          "I weighed your ash in my empty hand.",
+          "They told me you burned the letter, Mara.",
+          "I shut my lips and bade the river answer."
+        ]
+      },
+      {
+        "heading": "Century’s end · Warda Surety",
+        "lines": [
+          "I bear the name of Surety against my skin.",
+          "Who bade my blood to repeat that secret?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Flinten Surety",
+        "author": "Mara Venn",
+        "inherited_day": 8737,
+        "source_day": 2094,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 2,
+        "projected_act": "write",
+        "final_holder": "Othen Surety",
+        "final_generation": 1,
+        "final_account": "a confession"
+      },
+      {
+        "arm": 1,
+        "founder": "Flinten Surety",
+        "author": "Mara Venn",
+        "inherited_day": 8737,
+        "source_day": 8464,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Warda Surety",
+        "final_generation": 2,
+        "final_account": "a confession"
+      }
+    ]
+  },
+  {
+    "seed": 51077,
+    "title": "Stonehewer & Furnace",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 56 · Lammen Stonehewer",
+        "lines": [
+          "At Silverwick the harvest bears your name.",
+          "I found your vow beneath the cover of a book.",
+          "They swore that you gave your word, Ferris.",
+          "I closed my lips and bade the wind speak."
+        ]
+      },
+      {
+        "heading": "War opening · Year 56 · Lammen Stonehewer",
+        "lines": [
+          "At Silverwick they counted the ploughs for guns.",
+          "A soldier gave me your last ash.",
+          "Ferris, they swore you chose the flame.",
+          "I laid my pen in rain to answer you."
+        ]
+      },
+      {
+        "heading": "Century’s end · Lammen Stonehewer",
+        "lines": [
+          "They left me a grave and called me Stonehewer.",
+          "Who gave me this vow in my blood?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Quill Stonehewer",
+        "author": "Ferris Furnace",
+        "inherited_day": 13560,
+        "source_day": 2731,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 2,
+        "projected_act": "wait",
+        "final_holder": "Lammen Stonehewer",
+        "final_generation": 1,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Quill Stonehewer",
+        "author": "Ferris Furnace",
+        "inherited_day": 13560,
+        "source_day": 6007,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 2,
+        "projected_act": "write",
+        "final_holder": "Lammen Stonehewer",
+        "final_generation": 1,
+        "final_account": "a vow"
+      }
+    ]
+  },
+  {
+    "seed": 51078,
+    "title": "Oathkeeper & Parchman",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 46 · Othwen Oathkeeper",
+        "lines": [
+          "At Alderwatch the meadow wears your name.",
+          "I found your promise in the lining of a coat.",
+          "Reiden, they said you pledged your hand.",
+          "I laid my pen in the river to reply."
+        ]
+      },
+      {
+        "heading": "War opening · Year 46 · Othwen Oathkeeper",
+        "lines": [
+          "At Alderwatch they weighed the sails for steel.",
+          "A soldier brought me back your ash.",
+          "They swore that you chose the flame, Reiden.",
+          "The land is still in debt for a word."
+        ]
+      },
+      {
+        "heading": "Century’s end · Othwen Oathkeeper",
+        "lines": [
+          "I bear the name of Oathkeeper like a wound.",
+          "Who left me this cinder beneath my tongue?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Thoris Oathkeeper",
+        "author": "Reiden Parchman",
+        "inherited_day": 10102,
+        "source_day": 820,
+        "original": "a vow",
+        "handed_down": "a vow",
+        "adult_account": "a vow",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "confess",
+        "final_holder": "Othen Oathkeeper",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Thoris Oathkeeper",
+        "author": "Reiden Parchman",
+        "inherited_day": 10102,
+        "source_day": 10011,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Othwen Oathkeeper",
+        "final_generation": 1,
+        "final_account": "a rejection"
+      }
+    ]
+  },
+  {
+    "seed": 51079,
+    "title": "Wickman & Fairweight",
+    "sections": [
+      {
+        "heading": "Peace opening · Year 28 · Chenric Wickman",
+        "lines": [
+          "At Silverwick the orchard wears your name.",
+          "I found your kiss in the floorboards of the house.",
+          "Quill, they said you named your love.",
+          "I dipped my pen in rain to reply."
+        ]
+      },
+      {
+        "heading": "War opening · Year 28 · Chenric Wickman",
+        "lines": [
+          "The drums came home by night at Silverwick.",
+          "A stranger gave me back your cinder.",
+          "They told me you chose the flame, Quill.",
+          "The earth is still in debt for what you did."
+        ]
+      },
+      {
+        "heading": "Century’s end · Harth Wickman",
+        "lines": [
+          "I bear the name of Wickman against my skin.",
+          "Who gave me this oath inside my bones?"
+        ]
+      },
+      {
+        "heading": "The two houses",
+        "lines": [
+          "I know you are in love.",
+          "I know you are in arms."
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "arm": 0,
+        "founder": "Chena Wickman",
+        "author": "Quill Fairweight",
+        "inherited_day": 3459,
+        "source_day": 2913,
+        "original": "a confession",
+        "handed_down": "a confession",
+        "adult_account": "a confession",
+        "correction": 0,
+        "field_claim": 0,
+        "projected_hunger": 0,
+        "projected_act": "write",
+        "final_holder": "Harthild Wickman",
+        "final_generation": 2,
+        "final_account": "a vow"
+      },
+      {
+        "arm": 1,
+        "founder": "Chena Wickman",
+        "author": "Quill Fairweight",
+        "inherited_day": 3459,
+        "source_day": 456,
+        "original": "a rejection",
+        "handed_down": "a rejection",
+        "adult_account": "a rejection",
+        "correction": 0,
+        "field_claim": 10,
+        "projected_hunger": 0,
+        "projected_act": "wait",
+        "final_holder": "Harth Wickman",
+        "final_generation": 2,
+        "final_account": "a vow"
+      }
+    ]
+  }
+]
