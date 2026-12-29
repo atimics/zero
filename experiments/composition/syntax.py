@@ -66,10 +66,10 @@ def rule(m,pos,role,lemma,children):
     raise ValueError((pos,role,bag))
 
 
-def linearize(m,tree,role='root'):
+def linearize(m,tree,role='root',*,surface=False):
     pos,lemma,children=tree
     order,origin=rule(m,pos,role,lemma,children)
-    head=m['forms'].get(lemma+'/'+pos,lemma) if pos.startswith('VB') else lemma
+    head=m['forms'].get(lemma+'/'+pos,lemma) if not surface and pos.startswith('VB') else lemma
     trace=[dict(pos=pos,head=head,order=order,source=origin)]
     result=[]
     for r in order:

@@ -2,6 +2,8 @@ from decode import *
 from copy import deepcopy
 
 m=prepare(Path(sys.argv[1]))
+# Preserve the historic first performance including double inflection.
+m["archival_replay"]=True
 results=json.loads(Path(__file__).with_name('performance.json').read_text())
 for branch,scenes in results.items():
     events=json.loads(CASE.read_text())[branch]
