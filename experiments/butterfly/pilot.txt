@@ -1,0 +1,45 @@
+seed=41 steps=3000 bytes=96000
+params=16480 train_s=5.484622 valid_bpb=3.753992 transformer test_bpb=3.706631 score_s=0.053681
+id=0 depth=0 reverse=0 params=16671 train_s=0.402881 valid_bpb=3.996882 objective=3.996882
+id=1 depth=2 reverse=0 params=16703 train_s=0.423709 valid_bpb=3.902279 objective=3.904279
+id=2 depth=2 reverse=1 params=16703 train_s=0.451906 valid_bpb=3.804436 objective=3.806436
+id=3 depth=5 reverse=0 params=16751 train_s=0.464362 valid_bpb=3.733694 objective=3.738694
+id=4 depth=5 reverse=1 params=16751 train_s=0.544976 valid_bpb=3.909157 objective=3.914157
+no_rotation test_bpb=3.954464 score_s=0.002377
+id=3 selected test_bpb=3.695308 score_s=0.003360
+seed=42 steps=3000 bytes=96000
+params=16480 train_s=4.987666 valid_bpb=3.657244 transformer test_bpb=3.614645 score_s=0.068604
+id=0 depth=0 reverse=0 params=16671 train_s=0.513054 valid_bpb=3.680518 objective=3.680518
+id=1 depth=2 reverse=0 params=16703 train_s=0.464208 valid_bpb=3.772416 objective=3.774416
+id=2 depth=2 reverse=1 params=16703 train_s=0.437254 valid_bpb=3.947691 objective=3.949691
+id=3 depth=5 reverse=0 params=16751 train_s=0.498430 valid_bpb=3.759805 objective=3.764805
+id=4 depth=5 reverse=1 params=16751 train_s=0.555335 valid_bpb=3.794860 objective=3.799860
+no_rotation test_bpb=3.663669 score_s=0.002764
+id=3 selected test_bpb=3.734009 score_s=0.011118
+seed=43 steps=3000 bytes=96000
+params=16480 train_s=4.990058 valid_bpb=3.868010 transformer test_bpb=3.828332 score_s=0.047085
+id=0 depth=0 reverse=0 params=16671 train_s=0.386021 valid_bpb=3.778120 objective=3.778120
+id=1 depth=2 reverse=0 params=16703 train_s=0.556651 valid_bpb=3.839729 objective=3.841729
+id=2 depth=2 reverse=1 params=16703 train_s=0.382029 valid_bpb=3.829556 objective=3.831556
+id=3 depth=5 reverse=0 params=16751 train_s=0.377996 valid_bpb=3.855251 objective=3.860251
+id=4 depth=5 reverse=1 params=16751 train_s=0.447973 valid_bpb=3.586231 objective=3.591231
+no_rotation test_bpb=3.768865 score_s=0.002685
+id=4 selected test_bpb=3.565356 score_s=0.003708
+seed=41 steps=15000 bytes=480000
+id=3 depth=5 reverse=0 params=16751 train_s=2.524000 valid_bpb=3.250316 objective=3.255316
+fixed test_bpb=3.163105 score_s=0.005116
+seed=41 steps=15000 bytes=480000
+id=0 depth=0 reverse=0 params=16671 train_s=2.231626 valid_bpb=3.248329 objective=3.248329
+fixed test_bpb=3.186017 score_s=0.002708
+seed=42 steps=15000 bytes=480000
+id=3 depth=5 reverse=0 params=16751 train_s=2.541502 valid_bpb=3.426448 objective=3.431448
+fixed test_bpb=3.337831 score_s=0.003583
+seed=42 steps=15000 bytes=480000
+id=0 depth=0 reverse=0 params=16671 train_s=2.317729 valid_bpb=3.256318 objective=3.256318
+fixed test_bpb=3.165240 score_s=0.005162
+seed=43 steps=15000 bytes=480000
+id=3 depth=5 reverse=0 params=16751 train_s=2.767470 valid_bpb=3.371251 objective=3.376251
+fixed test_bpb=3.271299 score_s=0.002793
+seed=43 steps=15000 bytes=480000
+id=0 depth=0 reverse=0 params=16671 train_s=2.231418 valid_bpb=3.286996 objective=3.286996
+fixed test_bpb=3.211735 score_s=0.005258
