@@ -47,7 +47,9 @@ static void run(int seed,int arm){
                   .trust=44,.secret=1,.fear=100-bound(p[i]->courage),
                   .duty=15+draw(seed,0,lane+2)%76,.freedom=draw(seed,0,lane+4)%101};
                 // Oral accounts can invert a promise and a rejection. Never edit the original.
+#ifndef FAITHFUL_ARCHIVE
                 if(b->date && draw(seed,0,lane+6)%3==0) b->report=b->report==BURN?VOW:BURN;
+#endif
                 b->weight/=2;
             }
             if(!opened[i] && age[i]>=18){

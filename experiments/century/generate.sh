@@ -12,7 +12,12 @@ cd "$src"
 export work out
 sed -n '/^add_library(crownless_sim$/,/^)/p' CMakeLists.txt | grep '^    src/.*\.c$' |
   xargs -P 6 -n 1 sh -ec 'cc -O2 -Isrc -c "$0" -o "$work/$(basename "$0").o"'
-cc -O2 -Isrc "$here/century.c" "$work"/*.o -lm -o "$work/century"
+case "${3:-normal}" in
+    normal) flag="" ;;
+    faithful) flag="-DFAITHFUL_ARCHIVE" ;;
+    *) exit 2 ;;
+esac
+cc $flag -O2 -Isrc "$here/century.c" "$work"/*.o -lm -o "$work/century"
 seq 51000 51079 | xargs -P 7 -n 1 sh -ec '
   "$work/century" "$0" >"$work/$0.tsv"
   mv "$work/$0.tsv" "$out/"'

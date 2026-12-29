@@ -1,0 +1,18 @@
+{
+  "splits": {
+    "train": 67721,
+    "valid": 6528,
+    "test": 6593
+  },
+  "works": 48,
+  "original": {
+    "distinct_lines": 152,
+    "distinct_endings": 2,
+    "most_common_ending": 15
+  },
+  "refit": {
+    "distinct_lines": 155,
+    "distinct_endings": 4,
+    "most_common_ending": 12
+  }
+}
