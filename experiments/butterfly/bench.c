@@ -86,33 +86,47 @@ int main(int argc, char **argv)
         check_gradients();
         return 0;
     }
-    if (argc != 4) fail("bench CORPUS STEPS SEED");
+    if (argc != 4 && argc != 5) fail("bench CORPUS STEPS SEED [ID]");
+    long id = argc == 5 ? parse_long(argv[4], "id") : -2;
+    if (argc == 5 && (id < -1 || id > 4)) fail("expected -1 through 4");
     long steps = parse_long(argv[2], "steps"), seed = parse_long(argv[3], "seed");
     if (steps < 1 || steps > 10000000 || seed < 0) fail("invalid steps or seed");
     Corpus data = {0};
     corpus_add_file(&data, argv[1], 1);
     if (data.length <= 2 * HOLD + WINDOW) fail("corpus too short");
-    Rng rng;
-    rng_seed(&rng, seed);
-    Model m = {0};
-    Config cfg = {WINDOW, WIDTH, 2, 1, 64, 1, 256};
-    model_create(&m, cfg, &rng);
     printf("seed=%ld steps=%ld bytes=%ld\n", seed, steps, steps * WINDOW);
-    run(&m, baseline, &data, steps, seed);
-    report(&m, baseline, &data, "transformer");
-    model_destroy(&m);
-
+    if (id < 0) {
+        Rng rng;
+        rng_seed(&rng, seed);
+        Model m = {0};
+        Config cfg = {WINDOW, WIDTH, 2, 1, 64, 1, 256};
+        model_create(&m, cfg, &rng);
+        run(&m, baseline, &data, steps, seed);
+        report(&m, baseline, &data, "transformer");
+        model_destroy(&m);
+    }
+    if (id == -1) {
+        corpus_destroy(&data);
+        return 0;
+    }
     // Charge .001 bits/byte per 16 pair rotations. Select without test scores.
     Butterfly pool[5];
     int winner = 1;
     double best = INFINITY;
     for (int i = 0; i < 5; ++i) {
+        if (id >= 0 && i != id) continue;
         int depth = i == 0 ? 0 : i <= 2 ? 2 : LEVELS;
         init_fly(&pool[i], depth, i && !(i % 2), seed);
         printf("id=%d depth=%d reverse=%d ", i, depth, pool[i].reverse);
         double valid = run(&pool[i].adam, fly_sequence, &data, steps, seed);
         double objective = valid + .001 * depth;
         printf("objective=%.6f\n", objective);
+        if (id >= 0) {
+            report(&pool[i].adam, fly_sequence, &data, "fixed");
+            free_fly(&pool[i]);
+            corpus_destroy(&data);
+            return 0;
+        }
         if (i && objective < best) {
             winner = i;
             best = objective;
