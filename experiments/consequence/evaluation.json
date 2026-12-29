@@ -1,0 +1,24 @@
+{
+  "letter": {
+    "n": 2400,
+    "constant": {
+      "estate_MAE": 0.83333,
+      "blood_Brier": 0.20197
+    },
+    "fitted": {
+      "estate_MAE": 0.59697,
+      "blood_Brier": 0.14708
+    }
+  },
+  "secret": {
+    "n": 761,
+    "constant": {
+      "estate_MAE": 0.47306,
+      "blood_Brier": 0.0796
+    },
+    "fitted": {
+      "estate_MAE": 0.13379,
+      "blood_Brier": 0.03414
+    }
+  }
+}
