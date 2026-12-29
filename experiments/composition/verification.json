@@ -1,0 +1,22 @@
+{
+  "events": {
+    "verified_lines": 8,
+    "source_fivegrams": 0,
+    "reverse_checks": [
+      "love",
+      "letter",
+      "blood",
+      "secret",
+      "mercy"
+    ]
+  },
+  "early_discovery": {
+    "verified_lines": 6,
+    "source_fivegrams": 0,
+    "reverse_checks": [
+      "love",
+      "letter",
+      "secret"
+    ]
+  }
+}
