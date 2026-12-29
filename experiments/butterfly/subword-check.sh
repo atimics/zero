@@ -26,5 +26,6 @@ for m in 0 3; do
     "$dir/sub" "$dir" "$m" 301 0 "$dir/state" > "$dir/load"
     grep '^test_bpb=' "$dir/fit" > "$dir/tested"
     grep -Eq '^test_bpb=[0-9]' "$dir/tested"
-    cmp "$dir/tested" "$dir/load"
+    grep "^test_bpb=" "$dir/load" > "$dir/restored"
+    cmp "$dir/tested" "$dir/restored"
 done
