@@ -56,3 +56,14 @@ PY
 "$tmp/bench" --sample ../../corpus/blake.txt 2 301 12 0 0 -2 3 2 128 'My lord, ' > "$tmp/sample"
 grep -Fq '[My lord, ]' "$tmp/sample"
 if "$tmp/bench" --sample ../../corpus/blake.txt 2 301 12 0 0 -2 3 2 128 ''; then exit 1; fi
+
+${CC:-cc} -O2 -std=c11 -DWIDTH=486 wide.c -lm -o "$tmp/wide"
+"$tmp/wide" ../../corpus/blake.txt 2 "$tmp/weights" 'My lord, ' > "$tmp/train"
+grep -q 'params=250059' "$tmp/train"
+test "$(wc -c < "$tmp/weights")" -eq 1000236
+"$tmp/wide" ../../corpus/blake.txt 0 "$tmp/weights" 'My lord, ' > "$tmp/load"
+sed -n '/^test_bpb=/,$p' "$tmp/train" > "$tmp/initial"
+sed -n '/^test_bpb=/,$p' "$tmp/load" > "$tmp/restored"
+grep -Fq '[My lord, ]' "$tmp/restored"
+cmp "$tmp/initial" "$tmp/restored"
+if "$tmp/wide" ../../corpus/blake.txt 0 "$tmp/initial"; then exit 1; fi

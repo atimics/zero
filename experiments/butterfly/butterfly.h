@@ -1,7 +1,9 @@
 // Per byte: rotate pairs, pass positive signals to a neighbour, update leaky
 // memory, then predict the next byte one bit at a time. No dense projections.
 enum { PAIRS = WIDTH / 2, LEVELS = 5, NODES = 255 };
+#ifndef ZERO_WIDE
 _Static_assert(WIDTH == 1 << LEVELS, "butterfly width");
+#endif
 enum { EMB, HEAD, BIAS, ANGLE, EDGE, RATE, SECOND, GROUPS };
 typedef struct {
     Model adam;
@@ -62,8 +64,16 @@ static double fly_pass(Model *m, const Token *x, int train, float *last)
     Butterfly *b = (Butterfly *)m;
     Parameter *p = b->group;
     float c[LEVELS * PAIRS], s[LEVELS * PAIRS], keep[WIDTH];
+#ifdef ZERO_WIDE
+    // Single-model CPU runner. Zero rotation stages, fixed scratch off stack.
+    static float stage[128][1][WIDTH], state[129][WIDTH];
+    static float candidate[128][WIDTH], grad[129][WIDTH];
+    if (b->depth) fail("wide runner requires zero rotations");
+    if (train) memset(grad, 0, sizeof grad);
+#else
     float stage[128][LEVELS + 1][WIDTH], state[129][WIDTH] = {{0}};
     float candidate[128][WIDTH], grad[129][WIDTH] = {{0}};
+#endif
     double loss = 0;
     for (int k = 0; k < b->depth * PAIRS; ++k) {
         c[k] = cosf(p[ANGLE].w[k]);

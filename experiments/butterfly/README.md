@@ -198,3 +198,50 @@ For each continuation the sampler draws 180 bytes from the binary tree
 at per-bit temperature 0.8, using RNG seeds 12, 13, 14 in prompt order.
 The model receives the most recent 32 or 128 bytes including its own output.
 Non-ASCII bytes and control characters except newline print as hex escapes.
+
+## Generation-two width sweep
+
+Run from the repository root. Training creates a new directory. Reload
+with step count zero to reproduce all three sets of samples.
+
+```sh
+sh experiments/butterfly/run-wide.sh /tmp/zero-weights 15000
+sh experiments/butterfly/run-wide.sh /tmp/zero-weights 0
+```
+
+The runner uses the same two neighbours (offsets 12 and 3), gated primary
+edge, linear secondary edge, clipped activation, retention shift of −2,
+zero direct feedback and 128-byte context at each scale. Width W gives
+514W + 255 parameters: 256W input, 255W output, 3W recurrence and 255 biases.
+The offsets form three disjoint recurrent rings at W=486 and a single ring
+at the other two widths. The prediction tree draws on all channels.
+
+Every fit starts from seed 301. Training uses identical random windows with
+replacement from corpus/shakespeare.txt. The last two 4,097-byte slices are
+reserved for validation and test. Each score uses 4,096 next-byte predictions
+in 32 non-overlapping 128-target windows. The test uses final weights.
+We multiply the initial output weights by sqrt(32/W) and set the learning
+rate to 0.003 sqrt(486/W). Sparse Adam freezes unvisited input and tree
+rows, including their moments, with a global step for bias correction.
+The remaining parameters update every step. These choices differ from
+the small-model optimizer. This is a single-seed pilot on a small holdout.
+
+The wide runner uses single-threaded static scratch space. Build each width
+separately as shown in run-wide.sh. Files named WIDTH.bin contain native
+little-endian FP32 inference weights from the x86-64 training host in group
+order (input, tree, bias, primary edge, retention, second edge). The angle
+group is empty. No optimizer or RNG state is saved. Use the matching width.
+Exact floating-point reproduction can depend on CPU and compiler flags.
+
+[Training logs and all nine samples](wide-results.txt) from 15,000 steps
+(1.92 million target bytes each). Brackets delimit prompts. The sampler
+uses the same bit temperature and prompt seeds as the smaller models above.
+
+| Width | Parameters | Validation BPB | Test BPB |
+|---:|---:|---:|---:|
+| 486 | 250,059 | 2.754681 | 2.657771 |
+| 1,945 | 999,985 | 2.698170 | 2.625959 |
+| 9,727 | 4,999,933 | 2.802932 | 2.713424 |
+
+The middle width scored best here. A larger training budget and learning
+rate sweep would help separate optimization effects from capacity.
