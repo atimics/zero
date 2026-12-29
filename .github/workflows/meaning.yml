@@ -1,0 +1,16 @@
+name: Semantic composition
+on:
+  pull_request:
+    paths:
+      - 'experiments/meaning/**'
+      - 'experiments/composition/**'
+      - '.github/workflows/meaning.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s experiments/meaning

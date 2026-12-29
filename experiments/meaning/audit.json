@@ -1,0 +1,8 @@
+{
+  "emitted": 18,
+  "semantic_foil_rejected": 284,
+  "negations_rejected": 18,
+  "word_edits_rejected": 8,
+  "scope_interventions": 8,
+  "held_out_structured_claims": 2418
+}
