@@ -12,5 +12,8 @@ for seed in 301 302; do
         "$out/sub" "$out/pieces" "$mode" "$seed" 2 "$out/$seed-$mode.bin" > "$out/$seed-$mode.txt"
     done
 done
-python3 -B specialists.py "$out/pieces" "$out/301-0.bin" --single-clock > "$out/control.json"
-python3 -B specialists.py "$out/pieces" "$out/301-3.bin" > "$out/combined.json"
+for seed in 301 302; do
+    python3 -B specialists.py "$out/pieces" "$out/$seed-0.bin" --single-clock > "$out/$seed-0.json"
+    python3 -B specialists.py "$out/pieces" "$out/$seed-3.bin" > "$out/$seed-3.json"
+done
+python3 -B verify-pieces.py "$out"
