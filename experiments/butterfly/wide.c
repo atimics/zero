@@ -51,6 +51,7 @@ static void weights(Butterfly *b, const char *path, int save)
     if (fclose(f)) fail("checkpoint close failed");
 }
 
+#ifndef ZERO_DEEP
 static double evaluate_wide(Butterfly *b, const Token *x)
 {
     double total = 0;
@@ -107,3 +108,4 @@ int main(int argc, char **argv)
     free_fly(&b);
     return 0;
 }
+#endif

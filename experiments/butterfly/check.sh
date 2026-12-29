@@ -67,3 +67,14 @@ sed -n '/^test_bpb=/,$p' "$tmp/load" > "$tmp/restored"
 grep -Fq '[My lord, ]' "$tmp/restored"
 cmp "$tmp/initial" "$tmp/restored"
 if "$tmp/wide" ../../corpus/blake.txt 0 "$tmp/initial"; then exit 1; fi
+
+${CC:-cc} -O2 -std=c11 -DWIDTH=128 deep.c -lm -o "$tmp/deep"
+python3 split_plays.py "$tmp/plays"
+for mode in 0 1 2 3; do
+    "$tmp/deep" "$mode" 301 -1 1 x x
+done
+"$tmp/deep" 3 301 2 1 "$tmp/plays" "$tmp/deep.bin" 'My lord, ' > "$tmp/deep-train"
+"$tmp/deep" 3 301 0 1 "$tmp/plays" "$tmp/deep.bin" 'My lord, ' > "$tmp/deep-load"
+sed -n '/^test=/,$p' "$tmp/deep-train" > "$tmp/deep-original"
+grep -Fq '[My lord, ]' "$tmp/deep-load"
+cmp "$tmp/deep-original" "$tmp/deep-load"
