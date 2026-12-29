@@ -107,7 +107,8 @@ int main(int argc, char **argv)
         check_gradients(1, 2);
         return 0;
     }
-    if ((argc == 9 || argc == 12) && (!strcmp(argv[1], "--fit") || !strcmp(argv[1], "--confirm"))) {
+    int sample = argc >= 13 && !strcmp(argv[1], "--sample");
+    if (sample || ((argc == 9 || argc == 12) && (!strcmp(argv[1], "--fit") || !strcmp(argv[1], "--confirm")))) {
         long steps = parse_long(argv[3], "steps"), seed = parse_long(argv[4], "seed");
         long stride = parse_long(argv[5], "stride"), linear = parse_long(argv[6], "linear");
         long feedback = parse_long(argv[7], "feedback"), shift = parse_long(argv[8], "shift");
@@ -124,7 +125,7 @@ int main(int argc, char **argv)
         b.feedback = feedback * .25f;
         for (int i = 0; i < WIDTH; ++i) b.group[RATE].w[i] += shift;
         Sequence seq = fly_sequence;
-        if (argc == 12) {
+        if (argc >= 12) {
             long second = parse_long(argv[9], "second");
             long activation = parse_long(argv[10], "activation");
             long horizon = parse_long(argv[11], "horizon");
@@ -137,6 +138,10 @@ int main(int argc, char **argv)
         run(&b.adam, seq, &data, steps, seed);
         if (!strcmp(argv[1], "--confirm")) report(&b.adam, seq, &data, "fixed");
         else puts("");
+        if (sample) for (int i = 12; i < argc; ++i) {
+            if (!argv[i][0]) fail("empty prompt");
+            sample_bytes(&b, argv[i], i);
+        }
         free_fly(&b);
         corpus_destroy(&data);
         return 0;

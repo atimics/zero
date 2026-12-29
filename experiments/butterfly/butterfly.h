@@ -56,7 +56,7 @@ static void expand_fly(Butterfly *b, int second, int activation, int horizon)
     }
 }
 
-static double fly_sequence(Model *m, const Token *x, int train)
+static double fly_pass(Model *m, const Token *x, int train, float *last)
 {
     // adam is the first member of Butterfly.
     Butterfly *b = (Butterfly *)m;
@@ -94,6 +94,10 @@ static double fly_sequence(Model *m, const Token *x, int train)
             candidate[t][i] = b->activation == 1 ? z / (1 + fabsf(z)) :
                               b->activation == 2 ? fmaxf(-1, fminf(1, z)) : tanhf(z);
             h[i] = keep[i] * state[t][i] + (1 - keep[i]) * candidate[t][i];
+        }
+        if (last) {
+            if (t + 1 == b->horizon) memcpy(last, h, WIDTH * sizeof(float));
+            continue;
         }
         int node = 0;
         for (int bit = 7; bit >= 0; --bit) {
@@ -158,4 +162,48 @@ static double fly_sequence(Model *m, const Token *x, int train)
         }
     }
     return loss / b->horizon;
+}
+
+static double fly_sequence(Model *m, const Token *x, int train)
+{
+    return fly_pass(m, x, train, NULL);
+}
+
+// Recompute a sliding context for short qualitative samples.
+static void sample_bytes(Butterfly *b, const char *prompt, long seed)
+{
+    Token history[128];
+    int n = 0, limit = b->horizon;
+    Rng rng;
+    rng_seed(&rng, seed);
+    for (const unsigned char *p = (const unsigned char *)prompt; *p; ++p) {
+        if (n == limit) {
+            --n;
+            memmove(history, history + 1, n * sizeof(Token));
+        }
+        history[n++] = *p;
+    }
+    printf("\n[%s]", prompt);
+    for (int t = 0; t < 180; ++t) {
+        float h[WIDTH];
+        b->horizon = n;
+        fly_pass(&b->adam, history, 0, h);
+        int node = 0;
+        for (int bit = 7; bit >= 0; --bit) {
+            float z = b->group[BIAS].w[node];
+            for (int i = 0; i < WIDTH; ++i)
+                z += h[i] * b->group[HEAD].w[node * WIDTH + i];
+            node = 2 * node + 1 + (rng_unit(&rng) < logistic(z / .8f));
+        }
+        int value = node - 255;
+        if (n == limit) {
+            --n;
+            memmove(history, history + 1, n * sizeof(Token));
+        }
+        history[n++] = value;
+        if (value == 10 || (value >= 32 && value <= 126)) putchar(value);
+        else printf("\\x%02x", value);
+    }
+    b->horizon = limit;
+    putchar(10);
 }
