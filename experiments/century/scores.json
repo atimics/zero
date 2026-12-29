@@ -1,0 +1,47 @@
+{
+  "training": {
+    "world": 102400,
+    "character": 57748,
+    "dramaturge": 40616
+  },
+  "held_out": {
+    "world": {
+      "total": 25600,
+      "correct": 22407,
+      "majority": 18170
+    },
+    "character": {
+      "total": 17016,
+      "correct": 15646,
+      "majority": 12958,
+      "unusual": 971,
+      "hits": 410
+    },
+    "dramaturge": {
+      "total": 13270,
+      "correct": 13208,
+      "majority": 13139,
+      "retained": 131,
+      "predicted": 99,
+      "hits": 84
+    }
+  },
+  "all_runs": {
+    "peace": {
+      "successions": 277,
+      "received_archive": 277,
+      "incorrect_accounts_at_handover": 97,
+      "discoveries": 27,
+      "decisions": 37306,
+      "third_generation": 117
+    },
+    "war": {
+      "successions": 285,
+      "received_archive": 278,
+      "incorrect_accounts_at_handover": 99,
+      "discoveries": 30,
+      "decisions": 37458,
+      "third_generation": 125
+    }
+  }
+}
