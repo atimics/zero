@@ -1,0 +1,80 @@
+{
+  "events": [
+    {
+      "seed": 31608,
+      "day": 218,
+      "next_day": 225,
+      "forecast": "watch",
+      "probabilities": {
+        "quiet": 3.700938677279153e-10,
+        "watch": 0.7511089329350061,
+        "blame": 0.2488910666949
+      },
+      "actual": "watch",
+      "actor": "Gatten Rillbank",
+      "other": "Wilna Tallyman",
+      "town": "Thornford",
+      "trust": 2,
+      "affinity": 2,
+      "source": "Under the Alder Concor war, Gatten Rillbank and Wilna Tallyman stand watch together and are glad."
+    },
+    {
+      "seed": 31608,
+      "day": 274,
+      "next_day": 281,
+      "forecast": "watch",
+      "probabilities": {
+        "quiet": 4.983323325263879e-11,
+        "watch": 0.743703729532174,
+        "blame": 0.25629627041799274
+      },
+      "actual": "blame",
+      "actor": "Gatten Rillbank",
+      "other": "Silven Wainward",
+      "town": "Thornford",
+      "trust": -2,
+      "affinity": -2,
+      "source": "War between Alder Concor and Ember Crown: Gatten Rillbank blames Silven Wainward for the burned granaries."
+    },
+    {
+      "seed": 31608,
+      "day": 330,
+      "next_day": 337,
+      "forecast": "watch",
+      "probabilities": {
+        "quiet": 2.8154550105815522e-09,
+        "watch": 0.656775848751534,
+        "blame": 0.34322414843301097
+      },
+      "actual": "blame",
+      "actor": "Harthild Rillbank",
+      "other": "Wilna Tallyman",
+      "town": "Thornford",
+      "trust": -2,
+      "affinity": -2,
+      "source": "War between Alder Concor and Ember Crown: Harthild Rillban blames Wilna Tallyman for the burned granaries."
+    }
+  ],
+  "constrained": [
+    "Wilna at Thornford",
+    "They paid us silver for the watch we kept.",
+    "I would have paid all I had to keep it longer.",
+    "Gatten, can you recall the little bell?",
+    "How low we spoke, for fear the dawn would hear.",
+    "",
+    "After the burning",
+    "The grain went up. A thousand loaves of smoke.",
+    "You taught the fire a name. You called it Silven.",
+    "Then Harthild spoke, and lent the flame my own.",
+    "Two mouths, one name of Rillbank. Which shall I believe?",
+    "",
+    "The next watch, imagined",
+    "If ever we should meet upon the wall,",
+    "And you should ask the password of the night,",
+    "I know a word that then would let me in.",
+    "I will not say it. Say it first, my love.",
+    ""
+  ],
+  "prompt": "WILNA TALLYMAN.\nThey paid us silver for the watch we kept.\n",
+  "free": "atpe blath the contain perr is fat blatepen dremer frory sever meme. The criven la das a under aint what what aering anntron what arrived. The archagan herren waw arrived the hror anth diver mived. HEver conicle is hon ates. The orldshel co"
+}

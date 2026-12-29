@@ -1,0 +1,17 @@
+name: Crownless forecasting
+on:
+  pull_request:
+    paths:
+      - 'experiments/prophecy/**'
+      - '.github/workflows/prophecy.yml'
+      - 'literary_infer.c'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s experiments/prophecy
+      - run: cc -O3 -shared -fPIC experiments/prophecy/voice.c -lm -o /tmp/voice.so
