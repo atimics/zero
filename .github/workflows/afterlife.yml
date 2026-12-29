@@ -1,0 +1,21 @@
+name: Persistent affect
+on:
+  pull_request:
+    paths:
+      - 'experiments/earned/**'
+      - 'experiments/symbols/**'
+      - 'experiments/consequence/**'
+      - 'experiments/afterlife/**'
+      - 'experiments/lives/train.py'
+      - 'experiments/meaning/**'
+      - 'experiments/composition/**'
+      - '.github/workflows/afterlife.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s experiments/afterlife

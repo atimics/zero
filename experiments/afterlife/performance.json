@@ -1,0 +1,2068 @@
+{
+  "events": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "lines": [
+        {
+          "text": "I loved you.",
+          "fact": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.40781025467940485,
+          "longing": 0.40781025467940485,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.40781025467940485,
+          "longing": 0.40781025467940485,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "trust",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "grew",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My faith grew."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "lines": [
+        {
+          "text": "I followed the Hearth.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "You followed the River.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.38050042190291244,
+          "longing": 0.38811104272641594,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.38050042190291244,
+          "longing": 0.38811104272641594,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": null,
+      "forecast": {}
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "lines": [
+        {
+          "text": "I fled.",
+          "fact": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.35501944692909176,
+          "longing": 0.7771736528720323,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.35501944692909176,
+          "longing": 0.7771736528720323,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "longing",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "rose",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "desire",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My desire rose."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "lines": [
+        {
+          "text": "You sent me a letter.",
+          "fact": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                11
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "I thought you had broken your promise.",
+          "fact": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0004",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "email-enronsent07_01-0005",
+                4
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.0,
+          "longing": 0.7039045686486226,
+          "resentment": 0.7037700642480015,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.30906237950519927,
+          "longing": 0.7039045686486226,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "longing",
+        "change": "survive",
+        "object": "trust",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "survived",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "longing",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "answers-20111108105400AASqPIh_ans-0005",
+              8
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My longing survived my faith."
+      },
+      "forecast": {
+        "peace": 0.5672952013665487
+      }
+    },
+    {
+      "id": 43,
+      "year": 61,
+      "kind": "blood",
+      "lines": [
+        {
+          "text": "I punished you.",
+          "fact": {
+            "predicate": "punished",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "punished",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.0,
+          "longing": 0.549544760105334,
+          "resentment": 0.3949775939273154,
+          "guilt": 0.29982400712453083,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.0,
+          "longing": 0.549544760105334,
+          "resentment": 0.7037700642480015,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "guilt",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "grew",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "guilt",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My guilt grew."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 45,
+      "year": 63,
+      "kind": "secret",
+      "lines": [
+        {
+          "text": "I learned that you had kept your promise.",
+          "fact": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.3769216089565531,
+          "longing": 0.49773569379963273,
+          "resentment": 0.0,
+          "guilt": 1.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.0,
+          "longing": 0.49773569379963273,
+          "resentment": 0.5585826701655024,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "guilt",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "stirred",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "remorse",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My remorse stirred."
+      },
+      "forecast": {
+        "mercy": 0.9847812982820023
+      }
+    },
+    {
+      "id": 46,
+      "year": 63,
+      "kind": "mercy",
+      "lines": [
+        {
+          "text": "I forgave you.",
+          "fact": {
+            "predicate": "forgave",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "forgave",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.3769216089565531,
+          "longing": 0.49773569379963273,
+          "resentment": 0.0,
+          "guilt": 1.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.3769216089565531,
+          "longing": 0.49773569379963273,
+          "resentment": 0.18166106120894937,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "guilt",
+        "change": "persist",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "lived",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "guilt",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My guilt lived."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 51,
+      "year": 74,
+      "kind": "loss",
+      "lines": [
+        {
+          "text": "You died.",
+          "fact": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.1758401481897997,
+          "longing": 0.6965291571382901,
+          "resentment": 0.0,
+          "guilt": 0.9545162947120175,
+          "grief": 0.6965291571382901
+        },
+        "Willem Gannet": {
+          "trust": 0.1758401481897997,
+          "longing": 0.2887189024588853,
+          "resentment": 0.050976911715662925,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "guilt",
+        "change": "survive",
+        "object": "Willem Gannet",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "outlived",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "guilt",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "PRP",
+            "head": "you",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+              29
+            ]
+          }
+        ],
+        "text": "My guilt outlived you."
+      },
+      "forecast": {}
+    }
+  ],
+  "early_discovery": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "lines": [
+        {
+          "text": "I loved you.",
+          "fact": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+                29
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 3
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.40781025467940485,
+          "longing": 0.40781025467940485,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.40781025467940485,
+          "longing": 0.40781025467940485,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "trust",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "grew",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My faith grew."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "lines": [
+        {
+          "text": "I followed the Hearth.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "You followed the River.",
+          "fact": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.38050042190291244,
+          "longing": 0.38811104272641594,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.38050042190291244,
+          "longing": 0.38811104272641594,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": null,
+      "forecast": {}
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "lines": [
+        {
+          "text": "I fled.",
+          "fact": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.35501944692909176,
+          "longing": 0.7771736528720323,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.35501944692909176,
+          "longing": 0.7771736528720323,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "longing",
+        "change": "rise",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "rose",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "desire",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My desire rose."
+      },
+      "forecast": {}
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "lines": [
+        {
+          "text": "You sent me a letter.",
+          "fact": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                11
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 2
+        },
+        {
+          "text": "I thought you had broken your promise.",
+          "fact": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0004",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "email-enronsent07_01-0005",
+                4
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.0,
+          "longing": 0.7039045686486226,
+          "resentment": 0.7037700642480015,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.30906237950519927,
+          "longing": 0.7039045686486226,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "longing",
+        "change": "survive",
+        "object": "trust",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "survived",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "longing",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "faith",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "answers-20111108105400AASqPIh_ans-0005",
+              8
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My longing survived my faith."
+      },
+      "forecast": {
+        "peace": 0.5672952013665487
+      }
+    },
+    {
+      "id": 43,
+      "year": 58,
+      "kind": "secret",
+      "lines": [
+        {
+          "text": "I learned that you had kept your promise.",
+          "fact": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "your",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                8
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 64
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.3769216089565531,
+          "longing": 0.6375430252085351,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        },
+        "Willem Gannet": {
+          "trust": 0.2690544285718917,
+          "longing": 0.6375430252085351,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "resentment",
+        "change": "end",
+        "object": null,
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "broke",
+            "order": [
+              "nsubj",
+              "@"
+            ],
+            "source": [
+              "email-enronsent17_01-0048",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "wrath",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          }
+        ],
+        "text": "My wrath broke."
+      },
+      "forecast": {
+        "mercy": 0.14871572603083583
+      }
+    },
+    {
+      "id": 47,
+      "year": 74,
+      "kind": "loss",
+      "lines": [
+        {
+          "text": "You died.",
+          "fact": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ],
+          "image_source": null,
+          "rejected": 1
+        }
+      ],
+      "feelings": {
+        "Rose Rillbank": {
+          "trust": 0.12433776118985479,
+          "longing": 0.6965291571382901,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.6965291571382901
+        },
+        "Willem Gannet": {
+          "trust": 0.08875486173227293,
+          "longing": 0.2887189024588853,
+          "resentment": 0.0,
+          "guilt": 0.0,
+          "grief": 0.0
+        }
+      },
+      "reflection": {
+        "feeling": "longing",
+        "change": "survive",
+        "object": "Willem Gannet",
+        "trace": [
+          {
+            "pos": "VBD",
+            "head": "outlived",
+            "order": [
+              "nsubj",
+              "@",
+              "obj"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+              2
+            ]
+          },
+          {
+            "pos": "NN",
+            "head": "longing",
+            "order": [
+              "nmod:poss",
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+              5
+            ]
+          },
+          {
+            "pos": "PRP$",
+            "head": "my",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+              3
+            ]
+          },
+          {
+            "pos": "PRP",
+            "head": "you",
+            "order": [
+              "@"
+            ],
+            "source": [
+              "weblog-blogspot.com_dakbangla_20041028153019_ENG_20041028_153019-0028",
+              29
+            ]
+          }
+        ],
+        "text": "My longing outlived you."
+      },
+      "forecast": {}
+    }
+  ]
+}
