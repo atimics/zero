@@ -1,0 +1,159 @@
+{
+  "train_rows": {
+    "society": 166400,
+    "hunger": 998400
+  },
+  "metrics": {
+    "society_peace": {
+      "n": 23296,
+      "correct": 23296,
+      "baseline": 23296,
+      "bits": 0.0,
+      "actual_change": 0,
+      "predicted_change": 0,
+      "hit_change": 0,
+      "correct_per_row": 1.0,
+      "baseline_per_row": 1.0,
+      "bits_per_row": 0.0
+    },
+    "hunger_peace": {
+      "n": 139776,
+      "correct": 130958,
+      "baseline": 92793,
+      "bits": 28239.273068166396,
+      "actual_change": 46983,
+      "predicted_change": 45666,
+      "hit_change": 44967,
+      "correct_per_row": 0.9369133470695971,
+      "baseline_per_row": 0.6638693337912088,
+      "bits_per_row": 0.2020323450961996
+    },
+    "society_war": {
+      "n": 23296,
+      "correct": 22273,
+      "baseline": 20384,
+      "bits": 3810.732908019482,
+      "actual_change": 2912,
+      "predicted_change": 2520,
+      "hit_change": 2520,
+      "correct_per_row": 0.9560868818681318,
+      "baseline_per_row": 0.875,
+      "bits_per_row": 0.16357885079067144
+    },
+    "encounter_timing": {
+      "n": 23296,
+      "correct": 22904,
+      "baseline": 20384,
+      "bits": 1415.324763422693,
+      "actual_change": 2912,
+      "predicted_change": 2520,
+      "hit_change": 2520,
+      "eight_week_clock_correct": 22848,
+      "correct_per_row": 0.9831730769230769,
+      "baseline_per_row": 0.875,
+      "bits_per_row": 0.060753981946372465
+    },
+    "hunger_war": {
+      "n": 139776,
+      "correct": 129832,
+      "baseline": 90140,
+      "bits": 32830.50338645536,
+      "actual_change": 49636,
+      "predicted_change": 47882,
+      "hit_change": 47007,
+      "correct_per_row": 0.9288576007326007,
+      "baseline_per_row": 0.6448889652014652,
+      "bits_per_row": 0.2348794026617972
+    },
+    "given_encounter": {
+      "n": 2912,
+      "correct": 2166,
+      "baseline": 2165,
+      "bits": 2395.4081445968804,
+      "actual_change": 747,
+      "predicted_change": 7,
+      "hit_change": 4,
+      "correct_per_row": 0.7438186813186813,
+      "baseline_per_row": 0.7434752747252747,
+      "bits_per_row": 0.8225989507544232
+    }
+  },
+  "examples": {
+    "rise": {
+      "seed": 31600,
+      "day": 22,
+      "next_day": 29,
+      "town": "Gloamgate",
+      "before": 5,
+      "after": 11,
+      "stock": 0,
+      "forecast": "rise",
+      "probability": 0.648128155446294
+    },
+    "fall": {
+      "seed": 31600,
+      "day": 36,
+      "next_day": 43,
+      "town": "Gloamgate",
+      "before": 17,
+      "after": 14,
+      "stock": 0,
+      "forecast": "fall",
+      "probability": 0.8779308525721762
+    },
+    "right_watch": {
+      "seed": 31600,
+      "day": 50,
+      "next_day": 57,
+      "forecast": "watch",
+      "probabilities": {
+        "quiet": 0.0042676421335404,
+        "watch": 0.6572641365603731,
+        "blame": 0.3384682213060865
+      },
+      "actual": "watch",
+      "actor": "Thoris Lanternward",
+      "other": "Othwen Alderward",
+      "town": "Alderwatch",
+      "trust": 2,
+      "affinity": 2,
+      "source": "Under the Alder Concor war, Thoris Lanternwa and Othwen Alderward stand watch together and are glad."
+    },
+    "wrong": {
+      "seed": 31600,
+      "day": 218,
+      "next_day": 225,
+      "forecast": "watch",
+      "probabilities": {
+        "quiet": 3.700938677279153e-10,
+        "watch": 0.7511089329350061,
+        "blame": 0.2488910666949
+      },
+      "actual": "blame",
+      "actor": "Chena Underwick",
+      "other": "Flinn Wickman",
+      "town": "Silverwick",
+      "trust": -2,
+      "affinity": -2,
+      "source": "War between Alder Concor and Ember Crown: Chena Underwick blames Flinn Wickman for the burned granaries."
+    },
+    "right_blame": {
+      "seed": 31676,
+      "day": 302,
+      "next_day": 309,
+      "forecast": "blame",
+      "probabilities": {
+        "quiet": 2.6139593492233907e-07,
+        "watch": 0.49915244640950496,
+        "blame": 0.5008472921945601
+      },
+      "actual": "blame",
+      "actor": "Rilla Drover",
+      "other": "Barwen Bondkeeper",
+      "town": "Thornford",
+      "trust": -2,
+      "affinity": -2,
+      "source": "War between Moss Compact and Rose Dominio: Rilla Drover blames Barwen Bondkeepe for the burned granaries."
+    }
+  }
+}
