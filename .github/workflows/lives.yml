@@ -1,0 +1,16 @@
+name: Parallel lives
+on:
+  pull_request:
+    paths:
+      - 'experiments/lives/**'
+      - '.github/workflows/lives.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s experiments/lives
+      - run: sh -n experiments/lives/generate.sh

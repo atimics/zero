@@ -1,0 +1,62 @@
+[
+  {
+    "axis": "attachment",
+    "peace": "I thank you for his love",
+    "war": "I thank you for a sword",
+    "sources": [
+      [
+        "vow",
+        0
+      ],
+      [
+        "war",
+        1
+      ]
+    ]
+  },
+  {
+    "axis": "promise",
+    "peace": "And bless it to be true",
+    "war": "And bless it to the fire",
+    "sources": [
+      [
+        "vow",
+        165
+      ],
+      [
+        "burn",
+        5
+      ]
+    ]
+  },
+  {
+    "axis": "distance",
+    "peace": "What is't to me next morning",
+    "war": "What is't to me in words",
+    "sources": [
+      [
+        "peace",
+        17
+      ],
+      [
+        "write",
+        51
+      ]
+    ]
+  },
+  {
+    "axis": "voice",
+    "peace": "What would you with this letter",
+    "war": "What would you with my blood",
+    "sources": [
+      [
+        "write",
+        12
+      ],
+      [
+        "war",
+        9
+      ]
+    ]
+  }
+]
