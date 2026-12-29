@@ -22,7 +22,14 @@ class Composition(unittest.TestCase):
                 self.assertEqual(len(s['verse']['grafts']),2)
                 verse.extend(s['verse']['text'][:-1].lower().split())
             self.assertTrue(banned.isdisjoint(five(verse)))
-        self.assertEqual(output['events'][:4],output['early_discovery'][:4])
+        # The letter carries a different future opening date in the alternate history.
+        for a,b in zip(output['events'][:4],output['early_discovery'][:4],strict=True):
+            self.assertEqual(a['verse'],b['verse'])
+            self.assertEqual(a['record'],b['record'])
+            self.assertEqual({k:v for k,v in a['event'].items() if k!='open_at'},
+                             {k:v for k,v in b['event'].items() if k!='open_at'})
+        self.assertNotEqual(output['events'][3]['event']['open_at'],
+                            output['early_discovery'][3]['event']['open_at'])
 
     def test_learned_order(self):
         # Alter only learned counts and verify that the same input changes order.
