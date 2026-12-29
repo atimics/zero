@@ -4,6 +4,15 @@
 
 enum { MAX_LAYERS = 3 };
 static int depth, tied, mix;
+#ifdef ZERO_PIECES
+static unsigned char meta[ALPHABET][3];
+static int clocks;
+static int copy_memory(Token token, int layer, int i)
+{
+    // Half of each upper layer tracks the fast path at every step.
+    return clocks && layer && (i & 1) && !meta[token][layer];
+}
+#endif
 static float state[MAX_LAYERS][WINDOW+1][WIDTH], grad[MAX_LAYERS][WINDOW+1][WIDTH];
 static float candidate[MAX_LAYERS][WINDOW][WIDTH], keep[MAX_LAYERS][WIDTH];
 static int offset(int l) { return tied ? 0 : l * WIDTH; }
@@ -13,6 +22,17 @@ static int second(int l) { return mix && l ? (l == 1 ? 1 : 7) : 3; }
 static void init(Butterfly *b, long seed)
 {
     init_fly(b, 0, 0, seed);
+#ifdef ZERO_PIECES
+    Rng rng;
+    rng_seed(&rng, seed);
+    for (int g = EMB; g <= BIAS; ++g) {
+        Parameter *p = &b->group[g];
+        parameter_destroy(p);
+        size_t count = g == BIAS ? ALPHABET-1 : (ALPHABET-(g==HEAD))*WIDTH;
+        parameter_create(p, "piece", count, 0);
+        if (g != BIAS) parameter_random(p,&rng,g==EMB ? .4f : .2f);
+    }
+#endif
     for (int g = EDGE; g <= SECOND; ++g) {
         Parameter *p = &b->group[g];
         parameter_destroy(p);
@@ -38,6 +58,12 @@ static double pass(Butterfly *b, const Token *x, int len, int train, Rng *sample
         for (int l = 0; l < depth; ++l) {
             float *prev = state[l][t], *out = state[l][t+1];
             for (int i = 0; i < WIDTH; ++i) {
+#ifdef ZERO_PIECES
+                if (copy_memory(x[t],l,i)) {
+                    out[i] = prev[i];
+                    continue;
+                }
+#endif
                 int j = (i + stride(l)) % WIDTH, k = (i + second(l)) % WIDTH;
                 int a = offset(l) + i;
                 float z = v[i] + p[SECOND].w[a] * prev[k];
@@ -50,7 +76,7 @@ static double pass(Butterfly *b, const Token *x, int len, int train, Rng *sample
         }
         if (sample && t+1 < len) continue;
         int node = 0;
-        for (int bit = 7; bit >= 0; --bit) {
+        for (int bit = TOKEN_BITS-1; bit >= 0; --bit) {
             int base = node * WIDTH;
             float z = p[BIAS].w[node];
             for (int i = 0; i < WIDTH; ++i) z += v[i] * p[HEAD].w[base+i];
@@ -66,7 +92,7 @@ static double pass(Butterfly *b, const Token *x, int len, int train, Rng *sample
             }
             node = 2*node+1+y;
         }
-        if (sample) return node - 255;
+        if (sample) return node - (ALPHABET-1);
     }
     if (!train) return loss / len;
     for (int t = len-1; t >= 0; --t) {
@@ -75,6 +101,12 @@ static double pass(Butterfly *b, const Token *x, int len, int train, Rng *sample
             float *dv = l ? grad[l-1][t+1] : p[EMB].g + x[t]*WIDTH;
             float *prev = state[l][t], *dp = grad[l][t];
             for (int i = 0; i < WIDTH; ++i) {
+#ifdef ZERO_PIECES
+                if (copy_memory(x[t],l,i)) {
+                    dp[i] += grad[l][t+1][i];
+                    continue;
+                }
+#endif
                 int j = (i + stride(l)) % WIDTH, k = (i + second(l)) % WIDTH;
                 int a = offset(l)+i;
                 float d = grad[l][t+1][i] * (l ? .5f : 1.f);
@@ -97,6 +129,7 @@ static double pass(Butterfly *b, const Token *x, int len, int train, Rng *sample
     return loss / len;
 }
 
+#ifndef ZERO_PIECES
 static double score_split(Butterfly *b, const Corpus *data)
 {
     double nats = 0;
@@ -107,6 +140,8 @@ static double score_split(Butterfly *b, const Corpus *data)
     }
     return nats / (data->length-1) / log(2.);
 }
+
+#endif
 
 static void check(Butterfly *b)
 {
@@ -143,6 +178,7 @@ static void check(Butterfly *b)
     puts("gradient checks passed");
 }
 
+#ifndef ZERO_PIECES
 int main(int argc, char **argv)
 {
     if (argc < 7) fail("deep MODE SEED STEPS ORDER DIR WEIGHTS [PROMPT...]");
@@ -227,3 +263,4 @@ int main(int argc, char **argv)
     free_fly(&b);
     return 0;
 }
+#endif

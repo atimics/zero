@@ -78,3 +78,4 @@ done
 sed -n '/^test=/,$p' "$tmp/deep-train" > "$tmp/deep-original"
 grep -Fq '[My lord, ]' "$tmp/deep-load"
 cmp "$tmp/deep-original" "$tmp/deep-load"
+sh subword-check.sh

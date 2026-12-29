@@ -247,3 +247,5 @@ The middle width scored best here. A larger training budget and learning
 rate sweep would help separate optimization effects from capacity.
 
 [Recurrent depth study and held-out play evaluation](DEPTH.md)
+
+[Subword curriculum, multiscale clocks and specialist ablations](SPECIALISTS.md)

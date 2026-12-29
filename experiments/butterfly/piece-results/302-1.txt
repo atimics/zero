@@ -1,0 +1,4 @@
+mode=1 seed=302 params=527359 blocks=13921
+epoch=1 valid_bpb=2.316096
+epoch=2 valid_bpb=2.257908
+test_bpb=2.235548

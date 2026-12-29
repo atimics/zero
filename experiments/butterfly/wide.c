@@ -8,15 +8,20 @@ enum { WINDOW = 128, HOLD = 4097 };
 
 _Static_assert(WIDTH > 12, "need two distinct neighbours");
 
+#ifndef TOKEN_BITS
+#define TOKEN_BITS 8
+#endif
+enum { ALPHABET = 1 << TOKEN_BITS };
+
 // Adam on visited input and tree rows. Unvisited rows freeze, including moments.
 static void rows(Butterfly *b, Model *active, Parameter *slices, Parameter **refs,
                  const Token *x)
 {
-    int seen[2][256] = {{0}};
+    int seen[2][ALPHABET] = {{0}};
     for (int t = 0; t < WINDOW; ++t) {
         seen[EMB][x[t]] = 1;
         int node = 0;
-        for (int bit = 7; bit >= 0; --bit) {
+        for (int bit = TOKEN_BITS - 1; bit >= 0; --bit) {
             seen[HEAD][node] = 1;
             node = 2 * node + 1 + ((x[t + 1] >> bit) & 1);
         }
@@ -24,7 +29,7 @@ static void rows(Butterfly *b, Model *active, Parameter *slices, Parameter **ref
     int n = 0;
     for (int g = EMB; g <= HEAD; ++g) {
         Parameter p = b->group[g];
-        for (int i = 0; i < 256; ++i) if (seen[g][i]) {
+        for (int i = 0; i < ALPHABET; ++i) if (seen[g][i]) {
             int offset = i * WIDTH;
             slices[n] = (Parameter){p.name, WIDTH, 0, p.w + offset, p.g + offset,
                                     p.m + offset, p.v + offset};
