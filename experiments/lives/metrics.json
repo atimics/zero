@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "decisions": 210568,
+    "censored": 76
+  },
+  "tests": {
+    "world": {
+      "n": 44104,
+      "correct": 37880,
+      "majority": 29474,
+      "bits": 20782.724797392395
+    },
+    "character": {
+      "n": 45896,
+      "correct": 41488,
+      "majority": 23459,
+      "bits": 16147.17914992411,
+      "nonroutine": 2780,
+      "nonroutine_hits": 1084
+    },
+    "dramaturge": {
+      "n": 1748,
+      "correct": 1616,
+      "last": 602,
+      "last_unusual": 1164
+    }
+  },
+  "endings": {
+    "peace": {
+      "complete": 437,
+      "mutual_vows": 253,
+      "burned": 3,
+      "mended": 2,
+      "confessed": 435
+    },
+    "war": {
+      "complete": 437,
+      "mutual_vows": 50,
+      "burned": 377,
+      "mended": 81,
+      "confessed": 74
+    }
+  },
+  "matching": 24,
+  "trained": {
+    "world": 158272,
+    "character": 164672,
+    "dramaturge": 163592
+  }
+}

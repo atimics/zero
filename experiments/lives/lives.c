@@ -9,7 +9,7 @@ static CcSim sim;
 typedef struct {
     CcId id;
     int love, trust, duty, fear, regret, jealous, silence, secret, vow;
-    int last, scar, memory, force;
+    int freedom, last, scar, memory, force;
 } Mind;
 enum { WAIT, WRITE, CONFESS, VOW, BURN, MEND };
 static int bound(int x){ return x<0?0:x>100?100:x; }
@@ -49,18 +49,18 @@ static Mind cast(unsigned seed,int side,const CcCharacter *other){
     CcCharacter *p=pool[draw(seed,0,side)%n];
     return (Mind){.id=p->id,.love=35+draw(seed,0,side+2)%46,
         .trust=32+draw(seed,0,side+4)%39,.duty=15+draw(seed,0,side+6)%76,
-        .secret=1,.fear=100-bound(p->courage)};
+        .freedom=draw(seed,0,side+8)%101,.secret=1,.fear=100-bound(p->courage)};
 }
 
 static int decide(Mind a,const CcCharacter *p,int war,int hunger,int shock){
     int risk=war*(a.duty/2+a.fear/3)+p->stress/3+hunger/3;
-    int reach=(a.love+a.trust)/2+a.regret/3-a.jealous/2-risk+shock;
+    int reach=(a.love+a.trust)/2+a.regret/3-a.jealous/2-risk+shock-a.freedom/6;
     if(a.scar && a.regret>13 && reach+a.regret/2>0) return MEND;
     if((a.jealous>24 || (war && a.last==WRITE && a.duty>64) || a.vow)
        && reach<-12 && !a.scar) return BURN;
     if(reach<18) return WAIT;
     if(a.secret && a.trust>54 && reach>45) return CONFESS;
-    if(!a.secret && !a.vow && a.trust>67 && a.love>66 && reach>55) return VOW;
+    if(!a.secret && !a.vow && a.trust>67 && a.love>45+a.freedom*3/5 && reach>55) return VOW;
     return WRITE;
 }
 
@@ -71,7 +71,7 @@ static void apply(Mind *m,CcCharacter *p,int mine,int received,int war,int day){
     m->jealous=bound(m->jealous+(m->silence>=2?7:-8)+hurt*15);
     m->trust=bound(m->trust+kind*4+(received==CONFESS)*8+(received==MEND)*7
                    -hurt*28-(m->silence>2)*4);
-    m->love=bound(m->love+kind*3-hurt*12-(m->silence>3)*3);
+    m->love=bound(m->love+kind*(4-m->freedom/24)+(received==CONFESS)*4-hurt*12-(m->silence>3)*3);
     m->fear=bound(m->fear+war*3+hurt*10-kind*5-(!war)*2);
     if(mine==CONFESS) m->secret=0;
     if(mine==VOW) m->vow=1;
@@ -115,7 +115,7 @@ int main(int argc,char **argv){
                   CcSimSettlement(&sim,p[i]->home_settlement_id)->name,war);
                 int fields[]={hunger[i],stress,a.love,a.trust,a.duty,a.fear,a.regret,a.jealous,
                   a.silence,a.secret,a.vow,a.last,a.scar,a.memory,action[i],m[i].trust,m[i].love,
-                  m[i].vow,m[i].memory,p[i]->stress};
+                  m[i].vow,m[i].memory,p[i]->stress,a.freedom};
                 for(size_t j=0;j<sizeof(fields)/sizeof(fields[0]);j++) printf("\t%d",fields[j]);
                 puts("");
             }
