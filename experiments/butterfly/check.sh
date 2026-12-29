@@ -33,3 +33,22 @@ for generation in (a, b):
     assert rows == sorted(rows, key=lambda r: (r["mean_bpb"], r["genome"]))
     assert all("test_bpb" not in run for row in rows for run in row["runs"])
 PY
+
+if "$tmp/bench" --fit ../../corpus/blake.txt 1 42 1 0 2 0 1 0 32; then exit 1; fi
+if "$tmp/bench" --fit ../../corpus/blake.txt 1 42 1 0 2 0 0 0 96; then exit 1; fi
+python3 -B generation2.py "$tmp/bench" "$tmp/two.json" --steps 2
+python3 -B - "$tmp/two.json" <<'PY'
+import json
+import sys
+from generation2 import cost
+result = json.load(open(sys.argv[1]))
+for rows in result["islands"].values():
+    assert len({tuple(r["genome"]) for r in rows}) == 16
+    assert {r["genome"][5] for r in rows} == {0, 1, 2}
+    assert {r["genome"][6] for r in rows} == {32, 64, 128}
+    assert any(r["genome"][4] for r in rows)
+    assert all(r["fitness"] == r["mean_bpb"] + .002 * cost(r["genome"]) for r in rows)
+for trial in result["trials"]:
+    assert all(("test_bpb" in r) == (trial["corpus"] == "blake") for r in trial["runs"])
+assert result["finalists"][0]["genome"] in [r["genome"] for r in result["confirmation"]]
+PY
