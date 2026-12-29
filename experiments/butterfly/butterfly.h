@@ -6,12 +6,13 @@ enum { EMB, HEAD, BIAS, ANGLE, EDGE, RATE, GROUPS };
 typedef struct {
     Model adam;
     Parameter group[GROUPS], *refs[GROUPS];
-    int depth, reverse;
+    int depth, reverse, stride, linear;
+    float feedback;
 } Butterfly;
 
 static void init_fly(Butterfly *b, int depth, int reverse, long seed)
 {
-    *b = (Butterfly){.depth = depth, .reverse = reverse};
+    *b = (Butterfly){.depth = depth, .reverse = reverse, .stride = 1, .feedback = .5f};
     b->adam.parameters = b->refs;
     b->adam.parameter_count = GROUPS;
     const char *names[] = {"input", "tree", "bias", "angle", "edge", "rate"};
@@ -59,7 +60,7 @@ static double fly_sequence(Model *m, const Token *x, int train)
     for (int i = 0; i < WIDTH; ++i) keep[i] = logistic(p[RATE].w[i]);
     for (int t = 0; t < WINDOW; ++t) {
         for (int i = 0; i < WIDTH; ++i)
-            stage[t][0][i] = p[EMB].w[x[t] * WIDTH + i] + .5f * state[t][i];
+            stage[t][0][i] = p[EMB].w[x[t] * WIDTH + i] + b->feedback * state[t][i];
         for (int l = 0; l < b->depth; ++l) {
             int stride = 1 << (b->reverse ? LEVELS - 1 - l : l);
             float *in = stage[t][l], *out = stage[t][l + 1];
@@ -73,9 +74,10 @@ static double fly_sequence(Model *m, const Token *x, int train)
         }
         float *v = stage[t][b->depth], *h = state[t + 1];
         for (int i = 0; i < WIDTH; ++i) {
-            int j = (i + 1) % WIDTH;
+            int j = (i + b->stride) % WIDTH;
             float z = v[i];
-            if (v[j] > 0) z += p[EDGE].w[i] * v[j] * state[t][j];
+            if (b->linear) z += p[EDGE].w[i] * state[t][j];
+            else if (v[j] > 0) z += p[EDGE].w[i] * v[j] * state[t][j];
             candidate[t][i] = tanhf(z);
             h[i] = keep[i] * state[t][i] + (1 - keep[i]) * candidate[t][i];
         }
@@ -101,13 +103,16 @@ static double fly_sequence(Model *m, const Token *x, int train)
     for (int t = WINDOW - 1; t >= 0; --t) {
         float dv[WIDTH] = {0}, *v = stage[t][b->depth];
         for (int i = 0; i < WIDTH; ++i) {
-            int j = (i + 1) % WIDTH;
+            int j = (i + b->stride) % WIDTH;
             float d = grad[t + 1][i], a = candidate[t][i];
             p[RATE].g[i] += d * (state[t][i] - a) * keep[i] * (1 - keep[i]);
             grad[t][i] += d * keep[i];
             float dz = d * (1 - keep[i]) * (1 - a * a);
             dv[i] += dz;
-            if (v[j] > 0) {
+            if (b->linear) {
+                p[EDGE].g[i] += dz * state[t][j];
+                grad[t][j] += dz * p[EDGE].w[i];
+            } else if (v[j] > 0) {
                 p[EDGE].g[i] += dz * v[j] * state[t][j];
                 dv[j] += dz * p[EDGE].w[i] * state[t][j];
                 grad[t][j] += dz * p[EDGE].w[i] * v[j];
@@ -128,7 +133,7 @@ static double fly_sequence(Model *m, const Token *x, int train)
         }
         for (int i = 0; i < WIDTH; ++i) {
             p[EMB].g[x[t] * WIDTH + i] += dv[i];
-            grad[t][i] += .5f * dv[i];
+            grad[t][i] += b->feedback * dv[i];
         }
     }
     return loss / WINDOW;
