@@ -1,0 +1,7 @@
+# Rose and Willem · first decode
+
+Use case 400, arm 1, from The Thousand Tragedies. Take every recorded interaction inside the Rose Rillbank and Willem Gannet pair, in order, and then the same pair in the earlier-discovery branch. Exclude events involving third parties or only one character. No invented events. Publish both complete outputs with all failures, repetitions and punctuation. No human choice of lines, reranking after reading, post-editing, seed search or retries for quality.
+
+Fit on Universal Dependencies English Web Treebank training annotations plus the train partition of the ZERO Shakespeare and Blake lines. Keep the pair and all simulation prose out of syntax training. Use the narrative facts and a small event vocabulary for meaning. All surface order and constituent rules must come from data. Distinguish role-constrained narration from freely associated poetry. The lyric channel may use speaker names and individual motif words but no supplied predicates, clauses or sentence patterns. Prevent five-word source matches against both literary books. Freeze the executable decoder before any Rose and Willem generation. Use seed 400 on both branches. Run matched replay to check reproducibility.
+
+Report role reversals, changed history, grammatical preferences on held-out text, production origins, and the effect of removing access to syntax. Preserve the first outputs even if a later approach does better.

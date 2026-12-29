@@ -1,0 +1,1937 @@
+{
+  "events": [
+    {
+      "event": {
+        "year": 52,
+        "kind": "love",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet"
+      },
+      "record": [
+        {
+          "text": "Rose loved Willem.",
+          "facts": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "When I am full of love to you and I.",
+        "candidates": 6063,
+        "tags": [
+          "WRB",
+          "PRP",
+          "VBP",
+          "JJ",
+          "IN",
+          "NN",
+          "IN",
+          "PRP",
+          "CC",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          138869
+        ],
+        "grafts": [
+          {
+            "span": [
+              3,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              68930
+            ],
+            "donor_span": [
+              1,
+              3
+            ]
+          },
+          {
+            "span": [
+              8,
+              10
+            ],
+            "source": [
+              "shakespeare",
+              153005
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 53,
+        "kind": "faith",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "creeds": [
+          "Hearth",
+          "River"
+        ]
+      },
+      "record": [
+        {
+          "text": "Rose followed Hearth.",
+          "facts": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Hearth",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Willem followed River.",
+          "facts": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "River",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "O yes my liege I pray god pardon me.",
+        "candidates": 5480,
+        "tags": [
+          "UH",
+          "UH",
+          "PRP$",
+          "NN",
+          "PRP",
+          "VBP",
+          "NNP",
+          "VB",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          93570
+        ],
+        "grafts": [
+          {
+            "span": [
+              0,
+              2
+            ],
+            "source": [
+              "shakespeare",
+              15553
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              4,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              136570
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 54,
+        "kind": "exile",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "reason": "creed"
+      },
+      "record": [
+        {
+          "text": "Rose fled.",
+          "facts": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "She says you hear me and you shall be gone.",
+        "candidates": 6613,
+        "tags": [
+          "PRP",
+          "VBZ",
+          "PRP",
+          "VBP",
+          "PRP",
+          "CC",
+          "PRP",
+          "MD",
+          "VB",
+          "VBN"
+        ],
+        "source": [
+          "shakespeare",
+          94518
+        ],
+        "grafts": [
+          {
+            "span": [
+              7,
+              9
+            ],
+            "source": [
+              "shakespeare",
+              183481
+            ],
+            "donor_span": [
+              7,
+              9
+            ]
+          },
+          {
+            "span": [
+              2,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              44280
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 56,
+        "kind": "letter",
+        "actor": "Willem Gannet",
+        "target": "Rose Rillbank",
+        "truth": true,
+        "belief": false,
+        "writer": "Willem Gannet",
+        "filed": 56,
+        "open_at": 12
+      },
+      "record": [
+        {
+          "text": "Willem sent Rose a letter.",
+          "facts": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0011",
+                3
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Rose believed that Willem had broken the promise.",
+          "facts": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "believed",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20050311135387_ENG_20050311_135387-0045",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "And so I would I had seen the letter.",
+        "candidates": 4801,
+        "tags": [
+          "CC",
+          "RB",
+          "PRP",
+          "MD",
+          "PRP",
+          "VBD",
+          "VBN",
+          "DT",
+          "NN"
+        ],
+        "source": [
+          "shakespeare",
+          177041
+        ],
+        "grafts": [
+          {
+            "span": [
+              0,
+              2
+            ],
+            "source": [
+              "shakespeare",
+              18430
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              4,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              125962
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 61,
+        "kind": "blood",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "justified": false
+      },
+      "record": [
+        {
+          "text": "Rose punished Willem.",
+          "facts": {
+            "predicate": "punished",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "punished",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "But yet too long that I will not revenge.",
+        "candidates": 5506,
+        "tags": [
+          "CC",
+          "RB",
+          "RB",
+          "RB",
+          "IN",
+          "PRP",
+          "MD",
+          "RB",
+          "NN"
+        ],
+        "source": [
+          "shakespeare",
+          164267
+        ],
+        "grafts": [
+          {
+            "span": [
+              5,
+              8
+            ],
+            "source": [
+              "shakespeare",
+              125664
+            ],
+            "donor_span": [
+              6,
+              9
+            ]
+          },
+          {
+            "span": [
+              2,
+              4
+            ],
+            "source": [
+              "shakespeare",
+              106813
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 63,
+        "kind": "secret",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "truth": true,
+        "former": false,
+        "filed": 56
+      },
+      "record": [
+        {
+          "text": "Rose learned that Willem had kept the promise.",
+          "facts": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "An oath that I am sworn I will not hold it.",
+        "candidates": 4963,
+        "tags": [
+          "DT",
+          "NN",
+          "WDT",
+          "PRP",
+          "VBP",
+          "VBN",
+          "PRP",
+          "MD",
+          "RB",
+          "VB",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          170775
+        ],
+        "grafts": [
+          {
+            "span": [
+              9,
+              10
+            ],
+            "source": [
+              "shakespeare",
+              61593
+            ],
+            "donor_span": [
+              6,
+              7
+            ]
+          },
+          {
+            "span": [
+              3,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              32256
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 63,
+        "kind": "mercy",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet"
+      },
+      "record": [
+        {
+          "text": "Rose forgave Willem.",
+          "facts": {
+            "predicate": "forgave",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "forgave",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "I am bound by force and yet pardon me.",
+        "candidates": 6385,
+        "tags": [
+          "PRP",
+          "VBP",
+          "JJ",
+          "IN",
+          "NN",
+          "CC",
+          "RB",
+          "VB",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          141044
+        ],
+        "grafts": [
+          {
+            "span": [
+              5,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              138983
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              3,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              66027
+            ],
+            "donor_span": [
+              6,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 74,
+        "kind": "loss",
+        "actor": "Willem Gannet",
+        "target": "Rose Rillbank",
+        "estate": 4
+      },
+      "record": [
+        {
+          "text": "Willem died.",
+          "facts": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "And for you must die with you in thy life.",
+        "candidates": 6701,
+        "tags": [
+          "CC",
+          "IN",
+          "PRP",
+          "MD",
+          "VB",
+          "IN",
+          "PRP",
+          "IN",
+          "PRP$",
+          "NN"
+        ],
+        "source": [
+          "shakespeare",
+          108954
+        ],
+        "grafts": [
+          {
+            "span": [
+              8,
+              10
+            ],
+            "source": [
+              "shakespeare",
+              171779
+            ],
+            "donor_span": [
+              2,
+              4
+            ]
+          },
+          {
+            "span": [
+              1,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              138725
+            ],
+            "donor_span": [
+              4,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "early_discovery": [
+    {
+      "event": {
+        "year": 52,
+        "kind": "love",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet"
+      },
+      "record": [
+        {
+          "text": "Rose loved Willem.",
+          "facts": {
+            "predicate": "love",
+            "agent": "Rose",
+            "patient": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "loved",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108105225AAAJ9ek_ans-0011",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "When I am full of love to you and I.",
+        "candidates": 6063,
+        "tags": [
+          "WRB",
+          "PRP",
+          "VBP",
+          "JJ",
+          "IN",
+          "NN",
+          "IN",
+          "PRP",
+          "CC",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          138869
+        ],
+        "grafts": [
+          {
+            "span": [
+              3,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              68930
+            ],
+            "donor_span": [
+              1,
+              3
+            ]
+          },
+          {
+            "span": [
+              8,
+              10
+            ],
+            "source": [
+              "shakespeare",
+              153005
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 53,
+        "kind": "faith",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "creeds": [
+          "Hearth",
+          "River"
+        ]
+      },
+      "record": [
+        {
+          "text": "Rose followed Hearth.",
+          "facts": {
+            "predicate": "follow",
+            "agent": "Rose",
+            "patient": "Hearth"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Hearth",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Willem followed River.",
+          "facts": {
+            "predicate": "follow",
+            "agent": "Willem",
+            "patient": "River"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "River",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "O yes my liege I pray god pardon me.",
+        "candidates": 5480,
+        "tags": [
+          "UH",
+          "UH",
+          "PRP$",
+          "NN",
+          "PRP",
+          "VBP",
+          "NNP",
+          "VB",
+          "PRP"
+        ],
+        "source": [
+          "shakespeare",
+          93570
+        ],
+        "grafts": [
+          {
+            "span": [
+              0,
+              2
+            ],
+            "source": [
+              "shakespeare",
+              15553
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              4,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              136570
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 54,
+        "kind": "exile",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "reason": "creed"
+      },
+      "record": [
+        {
+          "text": "Rose fled.",
+          "facts": {
+            "predicate": "fled",
+            "agent": "Rose"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "She says you hear me and you shall be gone.",
+        "candidates": 6613,
+        "tags": [
+          "PRP",
+          "VBZ",
+          "PRP",
+          "VBP",
+          "PRP",
+          "CC",
+          "PRP",
+          "MD",
+          "VB",
+          "VBN"
+        ],
+        "source": [
+          "shakespeare",
+          94518
+        ],
+        "grafts": [
+          {
+            "span": [
+              7,
+              9
+            ],
+            "source": [
+              "shakespeare",
+              183481
+            ],
+            "donor_span": [
+              7,
+              9
+            ]
+          },
+          {
+            "span": [
+              2,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              44280
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 56,
+        "kind": "letter",
+        "actor": "Willem Gannet",
+        "target": "Rose Rillbank",
+        "truth": true,
+        "belief": false,
+        "writer": "Willem Gannet",
+        "filed": 56,
+        "open_at": 7
+      },
+      "record": [
+        {
+          "text": "Willem sent Rose a letter.",
+          "facts": {
+            "predicate": "send",
+            "recipient": "Rose",
+            "agent": "Willem",
+            "patient": "letter"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0011",
+                3
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "text": "Rose believed that Willem had broken the promise.",
+          "facts": {
+            "predicate": "believe",
+            "agent": "Rose",
+            "content": {
+              "predicate": "break",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "believed",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20050311135387_ENG_20050311_135387-0045",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "broken",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "And so I would I had seen the letter.",
+        "candidates": 4801,
+        "tags": [
+          "CC",
+          "RB",
+          "PRP",
+          "MD",
+          "PRP",
+          "VBD",
+          "VBN",
+          "DT",
+          "NN"
+        ],
+        "source": [
+          "shakespeare",
+          177041
+        ],
+        "grafts": [
+          {
+            "span": [
+              0,
+              2
+            ],
+            "source": [
+              "shakespeare",
+              18430
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              4,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              125962
+            ],
+            "donor_span": [
+              4,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 58,
+        "kind": "secret",
+        "actor": "Rose Rillbank",
+        "target": "Willem Gannet",
+        "truth": true,
+        "former": false,
+        "filed": 56
+      },
+      "record": [
+        {
+          "text": "Rose learned that Willem had kept the promise.",
+          "facts": {
+            "predicate": "learn",
+            "agent": "Rose",
+            "content": {
+              "predicate": "keep",
+              "agent": "Willem",
+              "patient": "promise",
+              "anterior": true
+            }
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "learned",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "I know I am not sir that hath been.",
+        "candidates": 4939,
+        "tags": [
+          "PRP",
+          "VBP",
+          "PRP",
+          "VBP",
+          "RB",
+          "NNP",
+          "DT",
+          "NN",
+          "VBN"
+        ],
+        "source": [
+          "shakespeare",
+          190993
+        ],
+        "grafts": [
+          {
+            "span": [
+              6,
+              9
+            ],
+            "source": [
+              "shakespeare",
+              165829
+            ],
+            "donor_span": [
+              0,
+              3
+            ]
+          },
+          {
+            "span": [
+              2,
+              5
+            ],
+            "source": [
+              "shakespeare",
+              107951
+            ],
+            "donor_span": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event": {
+        "year": 74,
+        "kind": "loss",
+        "actor": "Willem Gannet",
+        "target": "Rose Rillbank",
+        "estate": 6
+      },
+      "record": [
+        {
+          "text": "Willem died.",
+          "facts": {
+            "predicate": "die",
+            "agent": "Willem"
+          },
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "died",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            }
+          ]
+        }
+      ],
+      "verse": {
+        "text": "God knows I would not let me to the death.",
+        "candidates": 5967,
+        "tags": [
+          "NNP",
+          "VBZ",
+          "PRP",
+          "MD",
+          "RB",
+          "VB",
+          "PRP",
+          "IN",
+          "DT",
+          "NN"
+        ],
+        "source": [
+          "shakespeare",
+          140038
+        ],
+        "grafts": [
+          {
+            "span": [
+              2,
+              4
+            ],
+            "source": [
+              "shakespeare",
+              15137
+            ],
+            "donor_span": [
+              0,
+              2
+            ]
+          },
+          {
+            "span": [
+              5,
+              7
+            ],
+            "source": [
+              "shakespeare",
+              107143
+            ],
+            "donor_span": [
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

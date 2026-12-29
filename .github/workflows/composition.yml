@@ -1,0 +1,15 @@
+name: Compositional grammar
+on:
+  pull_request:
+    paths:
+      - 'experiments/composition/**'
+      - '.github/workflows/composition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B -m unittest discover -s experiments/composition
