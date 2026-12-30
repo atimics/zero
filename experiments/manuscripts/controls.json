@@ -1,0 +1,118 @@
+{
+  "events": {
+    "handoff_pages": {
+      "Heir Gannet": [
+        3,
+        4
+      ],
+      "Heir Peverell": [
+        1,
+        2,
+        3
+      ],
+      "Heir Longreckon": [
+        3,
+        4
+      ],
+      "Heir Rillbank": [
+        1,
+        2,
+        3
+      ]
+    },
+    "no_manuscripts": {
+      "Ansel Peverell": 0,
+      "Gillen Gannet": 0,
+      "Lyra Rillbank": 0,
+      "Simon Longreckon": 0,
+      "Alma Peverell": 3,
+      "Brin Gannet": 4,
+      "Nell Longreckon": 2,
+      "Sera Rillbank": 3,
+      "Rose Rillbank": 3,
+      "Tobin Longreckon": 3,
+      "Vesper Peverell": 3,
+      "Willem Gannet": 2,
+      "Corin Gannet": 2,
+      "Etta Peverell": 3,
+      "Maud Longreckon": 2,
+      "Mera Rillbank": 3
+    },
+    "no_margins": {
+      "Ansel Peverell": 0,
+      "Gillen Gannet": 0,
+      "Lyra Rillbank": 0,
+      "Simon Longreckon": 0,
+      "Alma Peverell": 0,
+      "Brin Gannet": 0,
+      "Nell Longreckon": 0,
+      "Sera Rillbank": 0,
+      "Rose Rillbank": 1,
+      "Tobin Longreckon": 1,
+      "Vesper Peverell": 3,
+      "Willem Gannet": 3,
+      "Corin Gannet": 2,
+      "Etta Peverell": 1,
+      "Maud Longreckon": 1,
+      "Mera Rillbank": 2
+    }
+  },
+  "early_discovery": {
+    "handoff_pages": {
+      "Heir Gannet": [
+        3,
+        4
+      ],
+      "Heir Peverell": [
+        1,
+        2,
+        3
+      ],
+      "Heir Longreckon": [
+        3,
+        4
+      ],
+      "Heir Rillbank": [
+        1,
+        2,
+        3
+      ]
+    },
+    "no_manuscripts": {
+      "Ansel Peverell": 0,
+      "Gillen Gannet": 0,
+      "Lyra Rillbank": 0,
+      "Simon Longreckon": 0,
+      "Alma Peverell": 3,
+      "Brin Gannet": 4,
+      "Nell Longreckon": 2,
+      "Sera Rillbank": 3,
+      "Rose Rillbank": 3,
+      "Tobin Longreckon": 3,
+      "Vesper Peverell": 2,
+      "Willem Gannet": 4,
+      "Corin Gannet": 4,
+      "Etta Peverell": 2,
+      "Maud Longreckon": 2,
+      "Mera Rillbank": 3
+    },
+    "no_margins": {
+      "Ansel Peverell": 0,
+      "Gillen Gannet": 0,
+      "Lyra Rillbank": 0,
+      "Simon Longreckon": 0,
+      "Alma Peverell": 0,
+      "Brin Gannet": 0,
+      "Nell Longreckon": 0,
+      "Sera Rillbank": 0,
+      "Rose Rillbank": 0,
+      "Tobin Longreckon": 1,
+      "Vesper Peverell": 1,
+      "Willem Gannet": 2,
+      "Corin Gannet": 1,
+      "Etta Peverell": 0,
+      "Maud Longreckon": 1,
+      "Mera Rillbank": 1
+    }
+  }
+}
