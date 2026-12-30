@@ -131,3 +131,12 @@ class Voice:
                 lines[i]=max(p,key=score)
         b['final']=lines
         b['syntax']=[p[l][1] for l,p in zip(lines,pools)]
+
+
+def population(writer,keys):
+    for seed in keys:
+        for case,events in samples.history99(seed):
+            for b in century(writer,events,case)['books']:
+                del b['syntax']
+                yield dict(seed=seed,**b)
+
