@@ -1,5 +1,22 @@
 from poet102 import *
-from run import evaluate,save,classify
+from run import save,classify
+from twins import alternatives
+
+
+def evaluate(r,books,version):
+    counts=defaultdict(Counter)
+    for b in books:
+        plan=b['plan']
+        lines=b[version]
+        margins={}
+        for k,f in alternatives(plan):
+            m=r.margin(plan,f,lines,b['author'])
+            counts[k][classify(m)]+=1
+            margins[k]=m
+        state='belief' if 'belief' in margins else 'estate'
+        if {'direction','order',state}<=margins.keys():
+            counts['four'][classify(min(margins[k] for k in ('direction','order',state)))]+=1
+    return counts
 
 def seen_lines(path):
     seen=set()
@@ -23,6 +40,10 @@ def measure(v,r,path,base):
         b['reverse']=b['final'][:-1][::-1]+b['final'][-1:]
         b['masked']=[' '.join(w for w in split(l) if w not in terms) for l in b['final']]
     save(path/'held102.json',books)
+    score_saved(v,r,path)
+
+def score_saved(v,r,path):
+    books=json.loads((path/"held102.json").read_text())
     scores={k:evaluate(r,books,k) for k in ('old','draft','final','reverse','bag','masked')}
     seen=seen_lines(path)
     lines=[l for b in books for l in b['final']]
@@ -69,5 +90,6 @@ if __name__=='__main__':
     v.reader=Ranker(model['weights'])
     r=Ranker(json.loads((path/'outer3.json').read_text())['weights'])
     if sys.argv[4]=='test': measure(v,r,path,base)
+    elif sys.argv[4]=='score': score_saved(v,r,path)
     elif sys.argv[4]=='first': first(v,r,path)
     else: raise ValueError(sys.argv[4])

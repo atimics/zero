@@ -28,3 +28,8 @@ class TestExpression(unittest.TestCase):
         args=dict(kind='love',actor='Maud',target='Mera',year=6)
         book=dict(author='Mera',recipient='child')
         self.assertEqual(v.phrase(args,book,random.Random(1))[0],['Maud','loved','me'])
+
+    def test_evaluation_import(self):
+        e=dict(kind='love',actor='A',target='B')
+        b=dict(author='A',plan=[e,dict(kind='warn')],final=['',''])
+        self.assertEqual(evaluate(Ranker(),[b],'final')['direction']['tie'],1)
