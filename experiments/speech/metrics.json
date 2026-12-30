@@ -1,0 +1,62 @@
+{
+  "episodes": 153600,
+  "spoken": 921600,
+  "explored": 216,
+  "parameters": 25054,
+  "strings": 216,
+  "test": 2400,
+  "types": 40,
+  "muted": {
+    "dialogue": 2400,
+    "actions": 245,
+    "outcome": 245,
+    "transfer": 3
+  },
+  "bidmute": {
+    "dialogue": 0,
+    "actions": 245,
+    "outcome": 245,
+    "transfer": 3
+  },
+  "bidshuffle": {
+    "dialogue": 0,
+    "actions": 326,
+    "outcome": 300,
+    "transfer": 73
+  },
+  "meetings": {
+    "normal": [
+      [
+        "ask2",
+        "accept"
+      ],
+      [
+        "ask2",
+        "ask0",
+        "accept"
+      ]
+    ],
+    "muted": [
+      [
+        "ask2",
+        "accept"
+      ],
+      [
+        "ask2",
+        "ask0",
+        "accept"
+      ]
+    ],
+    "bidmute": [
+      [
+        "ask2",
+        "accept"
+      ],
+      [
+        "ask2",
+        "ask0",
+        "accept"
+      ]
+    ]
+  }
+}
