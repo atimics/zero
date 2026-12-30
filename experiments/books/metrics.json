@@ -1,0 +1,16 @@
+{
+  "histories": 512,
+  "people": 8192,
+  "readers": 8161,
+  "enter": 8192,
+  "bind": 2048,
+  "read": 163884,
+  "lend": 4976,
+  "return": 4975,
+  "loss": 5658,
+  "inherit": 7330,
+  "copy": 869,
+  "gift": 869,
+  "fire": 485,
+  "decay": 322
+}
