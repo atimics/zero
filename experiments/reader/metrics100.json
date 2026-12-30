@@ -1,0 +1,45 @@
+{
+  "books": 128,
+  "results": {
+    "full": {
+      "draft": {
+        "audience": 0.9921875,
+        "future": 1.0,
+        "dead": 0.8910068426197458,
+        "event_macro_f1": 0.6686816998225578
+      },
+      "previous": {
+        "audience": 1.0,
+        "future": 1.0,
+        "dead": 0.9364613880742914,
+        "event_macro_f1": 0.6481544972639686
+      },
+      "final": {
+        "audience": 1.0,
+        "future": 1.0,
+        "dead": 0.9525904203323559,
+        "event_macro_f1": 0.6945213162855082
+      }
+    },
+    "masked": {
+      "draft": {
+        "audience": 0.921875,
+        "future": 0.95,
+        "dead": 0.8577712609970674,
+        "event_macro_f1": 0.5342327727451963
+      },
+      "previous": {
+        "audience": 1.0,
+        "future": 1.0,
+        "dead": 0.9203323558162269,
+        "event_macro_f1": 0.5298956766352753
+      },
+      "final": {
+        "audience": 0.984375,
+        "future": 1.0,
+        "dead": 0.9525904203323559,
+        "event_macro_f1": 0.5461546517155934
+      }
+    }
+  }
+}
