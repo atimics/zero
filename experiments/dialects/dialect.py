@@ -118,7 +118,7 @@ def load96(path,g):
     ds=[]
     for v in a['models']:
         d={k:np.array(x) for k,x in v.items() if k!='axes'}
-        d['axes']=[(j,t,np.array(c)) for j,t,*c in v['axes']]
+        d['axes']=[(int(j),int(t),np.array(c)) for j,t,*c in v['axes']]
         ds.append(d)
     return a['vocab'],ds
 

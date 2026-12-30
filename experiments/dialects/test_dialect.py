@@ -17,3 +17,12 @@ class Tests(unittest.TestCase):
         x[1]=0
         x[1,[0,1,2,7,8,9,13,14,15,16]]=1
         np.testing.assert_array_equal(*evidence95(x,1))
+
+    def test_reload(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            p=Path(root)
+            d=serial(dict(axes=[(1,0,np.ones(4))]))
+            (p/'dialect1.json').write_text(json.dumps(dict(vocab=[],models=[d])))
+            _,models=load96(p,1)
+            self.assertEqual(encode(np.array([[0,1]]),models[0]['axes'])[0],1)
