@@ -44,17 +44,17 @@ class Reading(Conversation):
         super().adjust(kind,i,r,b,day,logits)
         if kind=='say': logits[:,:N]+=.6*self.bias[i,r]
 
-def library(access):
+def library(access,lose_copies=False):
     row=json.loads((ROOT/'composition/case.jsonl').read_text())
-    return [replay(row[key],row['case'],76,access) for key in old.BRANCHES]
+    return [replay(row[key],row['case'],76,access,lose_copies) for key in old.BRANCHES]
 
 def ledger(s):
     return dict(year=s.t,books=[asdict(b) for b in s.books.values()],events=s.log,
                 readers={who:dict(entered=p.entered,read=p.read,words=sum(p.words.values()))
                          for who,p in s.people.items()})
 
-def performance(m,minds,path,access=True):
-    worlds=library(access)
+def performance(m,minds,path,access=True,lose_copies=False):
+    worlds=library(access,lose_copies)
     readers=[[s.people[w] for w in HEIRS] for s in worlds]
     people,pairs=deals()
     groups=json.loads((ROOT/'witness/performance.json').read_text())

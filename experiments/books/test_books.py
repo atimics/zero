@@ -41,3 +41,16 @@ class Books(unittest.TestCase):
         self.assertEqual(s.log,replay([e for e in events if e['year']<=70],400,70).log)
         self.assertNotIn('Corin Gannet',s.people)
         with self.assertRaises(ValueError): s.advance(69)
+
+    def test_counterfactual(self):
+        case=json.loads((ROOT/'composition/case.jsonl').read_text())
+        normal=replay(case['events'],case['case'])
+        unread=replay(case['events'],case['case'],access=False)
+        lost=replay(case['events'],case['case'],lose_copies=True)
+        early=replay(case['early_discovery'],case['case'])
+        self.assertTrue(all(not p.words for p in unread.people.values()))
+        self.assertEqual(normal.people['Rose Rillbank'].words,lost.people['Rose Rillbank'].words)
+        self.assertEqual(normal.people['Mera Rillbank'].words,lost.people['Mera Rillbank'].words)
+        self.assertNotEqual(normal.people['Corin Gannet'].words,lost.people['Corin Gannet'].words)
+        self.assertEqual(early.people['Corin Gannet'].words,lost.people['Corin Gannet'].words)
+        self.assertEqual([e for e in normal.log if e[0]<33],[e for e in early.log if e[0]<33])

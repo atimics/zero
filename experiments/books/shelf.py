@@ -130,7 +130,7 @@ class Shelf:
         self.log.append((self.t,'read',who,b.uid,p))
         if b.wear>=1: b.retired=self.t
 
-def replay(events,seed,until=76,access=True):
+def replay(events,seed,until=76,access=True,lose_copies=False):
     s=Shelf(access)
     titles=list(WORKS)
     random.Random(seed).shuffle(titles)
@@ -168,6 +168,11 @@ def replay(events,seed,until=76,access=True):
                         copy=s.bind(stock[0].title,actor,stock[0])
                         s.move(copy,target,target,'gift')
                     else: s.lend(stock[0],actor,target)
+        if lose_copies and year==until:
+            for b in s.live():
+                if b.parent:
+                    b.retired=year
+                    s.log.append((year,"lost",b.uid))
         # A short reading season follows entry, then every fifth year.
         for who in s.active.values():
             reader=s.people[who]
