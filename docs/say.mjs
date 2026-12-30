@@ -108,72 +108,83 @@ function meal(b){
  for(const item of food)fact[item]=word('F',item)
  return fact
 }
-function keepsake(o,ongoing){
- const f={participant:self,thing:ongoing?word('O','it'):noun(o.id),action:choices(ongoing?['keep','remember']:['held','kept'])}
- if(ongoing)f.aspect=literal('still')
- else f.quality=word('J',traits[o.id])
- return f
+function keepsake(o){
+ return {participant:self,thing:noun(o.id),action:choices(['held','kept']),quality:word('J',traits[o.id])}
 }
 
-// Learn which episodes tend to follow the anchor, allowing gaps in a life.
-function continuation(data,b,anchor,partner){
- let frontier={[anchor.kind]:1}
- const scores={}
- for(let i=0;i<4;i++){
-  const next={}
-  for(const [a,mass] of Object.entries(frontier)){
-   const row=data.spoken.transitions[a]||{}
-   for(const [k,n] of Object.entries(row)){
-    next[k]=(next[k]||0)+mass*n/sum(row)
-    scores[k]=(scores[k]||0)+mass*n/sum(row)
+import {partner,key,cues,predict,windows,survival} from './dwell.mjs'
+
+// Bids are independent semantic facts. Direct answers get priority.
+// A suppressed event stays private even when another topic touches it.
+export function speak(data,b,o,e,options,rng){
+ const {askMeal,follow,previous,explicit,matched,greeting,heir,priorName,echo,identity,recipient,thread}=options
+ const model=data.dwell
+ const groups=windows(b)
+ const scored=b.history.map((event,index)=>{
+  const group=groups.get(key(b,event))
+  const open=predict(model.open,cues(b,group))
+  const mention=predict(model.mention,cues(b,group,event))
+  return {event,index,open,mention,worth:open*mention}
+ })
+ const seen=new Set(thread.slice(-4).flatMap(t=>t.voiced||[]))
+ const pool=[]
+ function bid(id,fact,score,event=null,direct=false){
+  if(!direct&&seen.has(id))return
+  pool.push({id,fact,score,event,direct})
+ }
+ const owner=o.owners.at(-2)
+ const domestic=askMeal||explicit||heir
+ const focus=follow&&previous?b.history[previous.focus]:matched&&!domestic?e:null
+ const anchor=scored.filter(r=>o.shared.some(t=>t.event===r.event))
+    .sort((a,b)=>b.worth-a.worth)[0]
+ const origin=focus||(domestic?anchor?.event:null)
+ const other=origin&&partner(b,origin)
+ if(echo)bid('echo',{speaker:literal('you'),action:verb('said'),message:word('O','“'+echo+'”')},1,null,true)
+ else if(identity){
+  if(priorName)bid('visitor',{speaker:self,action:verb('remember'),listener:word('O',priorName)},1,null,true)
+ }else if(recipient)bid('recipient',{speaker:self,action:verb('remember'),who:b.role==='future'?noun('child'):word('O',first(b.recipient))},1,null,true)
+ else if(greeting)bid('intro',{speaker:self,action:verb('am'),person:word('O',b.author)},1,null,true)
+ else if(domestic||focus||follow&&previous){
+  if(askMeal)bid('food',meal(b),1,null,true)
+  if(domestic||follow&&previous?.id===o.id&&previous?.domestic){
+   if(owner)bid('owner:'+o.id,{speaker:word('S',first(owner)),action:verb('kept'),object:noun(o.id)},o.score*.82)
+   if(o.mine.length)bid('object:'+o.id,keepsake(o),o.score)
+   if(anchor&&anchor.open>=.5){
+    bid('shared:'+o.id,{actor:self,action:verb('shared'),object:noun(o.id),
+     partner:word('O',first(partner(b,anchor.event))),relation:literal('with')},
+     Math.sqrt(o.score*anchor.open),anchor.event)
    }
   }
-  frontier=next
- }
- const candidates=b.history.filter(x=>x.year>anchor.year&&(x.actor===partner||x.target===partner))
- const score=x=>(scores[x.kind]||0)*(1+4*Number(['war','exile','blood','mercy'].includes(x.kind)))
- return candidates.filter(score).sort((a,b)=>score(b)-score(a))[0]
-}
-
-export function speak(data,b,o,e,options,rng){
- const {askMeal,follow,previous,explicit,matched,greeting,heir,priorName,echo,identity,recipient}=options
- const facts=[]
- const add=f=>facts.push(f)
- const anchor=o.shared.find(t=>t.event.kind==='marriage')||o.shared[0]
- const guest=anchor?.partner
- const conflict=guest&&b.history.find(x=>(x.actor===guest||x.target===guest)&&['war','exile','blood'].includes(x.kind))
- const owner=o.owners.at(-2)
- if(echo)add({speaker:literal('you'),action:verb('said'),message:word('O','“'+echo+'”')})
- else if(identity&&priorName)add({speaker:self,action:verb('remember'),listener:word('O',priorName)})
- else if(recipient)add({speaker:self,action:verb('remember'),who:b.role==='future'?noun('child'):word('O',first(b.recipient))})
- else if(askMeal||explicit||greeting||heir){
-  if(askMeal)add(meal(b))
-  if(greeting)add({speaker:self,action:verb('am'),person:word('O',b.author)})
-  if(owner&&!askMeal)add({speaker:word('S',first(owner)),action:verb('kept'),object:noun(o.id)})
-  if(guest){
-   const shared={actor:self,action:verb('shared'),object:noun(o.id),partner:word('O',first(guest)),relation:literal('with')}
-   add(shared)
-   e=continuation(data,b,anchor.event,guest)||anchor.event
-   if(e!==anchor.event)add(experience(data,e,b))
+  const directEntry=scored.find(r=>r.event===focus)
+  const disclosed=directEntry&&directEntry.open>=.5&&directEntry.mention>=.5
+  // Memories of someone else need a live conversational link to that person.
+  if(follow||domestic||disclosed)for(const r of scored){
+   const {event,index,open,mention,worth}=r
+   if(!origin||partner(b,event)!==other||open<.5||mention<.5)continue
+   if(follow&&focus&&event.year<=focus.year)continue
+   const direct=event===focus&&!follow
+   const distance=Math.abs(event.year-origin.year)
+   const proximity=(domestic ? .72 : 1)/(1+distance/20)
+   bid('event:'+index,experience(data,event,b),worth*proximity,event,direct)
   }
-  if(o.mine.length||owner)add(keepsake(o,Boolean(conflict||owner)&&Boolean(guest||!askMeal)))
-  if(!guest&&!o.mine.length&&!owner)add({speaker:self,action:verb('forgot'),item:noun(o.id)})
- }else if(follow&&previous){
-  const recent=b.history.find(x=>x.year===previous.year)||e
-  const person=recent.actor===b.author?recent.target:recent.actor
-  const next=continuation(data,b,recent,person)
-  e=next||conflict||recent
-  add(experience(data,e,b))
-  if(o.mine.length)add(keepsake(o,true))
- }else if(matched){
-  const other=e.actor===b.author?e.target:e.actor
-  const contrast=other!==b.author&&b.history.find(x=>x!==e&&x.actor!==x.target&&(x.actor===other||x.target===other)&&
-    ['love','war','blood','mercy'].includes(x.kind))
-  const events=contrast?[e,contrast].sort((a,c)=>a.year-c.year):[e]
-  for(const event of events)add(experience(data,event,b))
- }else{
-  add({participant:self,action:verb('forget'),object:word('O','it')})
-  if(o.mine.length)add(keepsake(o,false))
  }
- return {text:facts.map(f=>realize(data,f,rng)).join(' '),id:o.id,year:e.year}
+ pool.sort((a,b)=>Number(b.direct)-Number(a.direct)||b.score-a.score)
+ const lines=[],voiced=[]
+ let last=origin,remaining=1
+ for(const item of pool){
+  if(domestic&&item.id.startsWith('event:')&&!voiced.includes('shared:'+o.id))continue
+  if(!item.direct){
+   if(!lines.length&&item.score<.5)break
+   if(lines.length){
+    // Conditional probability of surviving the words already spoken.
+    const tail=survival(model.length,lines.join(' '))
+    if(rng()>=tail/remaining*Math.sqrt(item.score))break
+    remaining=tail
+   }
+  }
+  lines.push(realize(data,item.fact,rng))
+  voiced.push(item.id)
+  if(item.event)last=item.event
+ }
+ return {text:lines.join(' '),silent:!lines.length,domestic:!!domestic,voiced,id:o.id,focus:b.history.indexOf(last),year:last?.year}
 }
