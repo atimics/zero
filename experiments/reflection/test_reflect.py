@@ -43,3 +43,18 @@ class Memory(unittest.TestCase):
             np.testing.assert_array_equal(new[1].actor,minds[1].actor)
             self.assertGreater(new[1].actor[2,1],0)
             self.assertFalse(new[0].actor.any())
+
+class Transfer(unittest.TestCase):
+    def test_reversal(self):
+        from partner import Partner
+        now,old=Mind(),Mind()
+        now.count[:,:,1]=100
+        old.count[:,:,0]=100
+        head=Partner(now,old)
+        d=np.array([[0,0,4,2,1]])
+        _,cache=head.forecast(d,np.zeros(1),np.ones(1),np.zeros(1),np.zeros(1),np.zeros((1,12)))
+        head.observe(cache,np.ones(1))
+        self.assertGreater(head.mix()[0],.9)
+        head.observe(cache,np.zeros(1))
+        self.assertLess(head.mix()[0],.1)
+        self.assertEqual(now.count[0,0,1],100)

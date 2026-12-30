@@ -27,7 +27,8 @@ if __name__=='__main__':
     weather={k:houses.native(root,k) for k in range(51000,51080)}
     model=json.load(gzip.open(base/'tomorrow.gz'))
     with mp.get_context('fork').Pool(6) as pool:
-        for kind,start,count in [('train',1000000,8192),('test',2000000,1024)]:
+        for kind,start,count in [('train',1000000,8192),('test',2000000,1024),('calibrate',1200000,1024),('transfer',2200000,1024)]:
+            if (out/(kind+'.npz')).exists(): raise FileExistsError(kind)
             rows=np.array(pool.map(run,range(start,start+count),chunksize=16),dtype=np.int32).reshape(-1,20)
             np.savez_compressed(out/(kind+'.npz'),rows=rows)
             print(kind,len(rows),len(np.unique(rows[:,3:16],axis=0)),flush=True)
