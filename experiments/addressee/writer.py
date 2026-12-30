@@ -159,11 +159,15 @@ class Author(Poet):
             revised=max(pool,key=critique)[1]
             final.append(revised)
             echoes.update(zip(revised,revised[1:]))
+        previous=final
+        if hasattr(self,"revise"):
+            final=self.revise(pools,previous,personal,role,motive,hidden)
         def render(seq):
             value=' '.join('I' if k=='i' else k for k in seq)
             return value[0].upper()+value[1:]+'.'
         return dict(author=who,year=s.t,role=role,recipient=recipient,motive=motive,
                     hidden=hidden,agenda=agenda,private=personal,echoes=dict(source),
+                    **({"previous":list(map(render,previous))} if hasattr(self,"revise") else {}),
                     draft=list(map(render,draft)),final=list(map(render,final)))
 
 def century(poet,events,case,swap=False):
