@@ -1,0 +1,98 @@
+{
+  "episodes": 69120,
+  "decisions": 827369,
+  "explored": 221,
+  "games": 2400,
+  "pairs": 40,
+  "weights": 53311,
+  "greedy": {
+    "moves": {
+      "promise": 3835,
+      "think": 3779,
+      "hope": 2298,
+      "swear": 832,
+      "regret": 2101,
+      "insist": 3717,
+      "suspect": 3183,
+      "admit": 3074,
+      "fear": 3632,
+      "ask": 2349
+    },
+    "surrender": 3835,
+    "broken": 0,
+    "damaged": 0
+  },
+  "forget": {
+    "day2": 2400,
+    "custody": 1277,
+    "types": 31
+  },
+  "ledger": {
+    "day2": 2400,
+    "custody": 1277,
+    "types": 31
+  },
+  "promises": {
+    "day2": 2034,
+    "custody": 1268,
+    "types": 30
+  },
+  "words": {
+    "day2": 2370,
+    "custody": 0,
+    "types": 0
+  },
+  "meeting_gifts": {
+    "normal": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "promises": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "words": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "sampled": {
+    "moves": {
+      "promise": 1280,
+      "insist": 2884,
+      "ask": 3407,
+      "suspect": 3152,
+      "admit": 3071,
+      "swear": 2312,
+      "hope": 2966,
+      "fear": 3350,
+      "regret": 3058,
+      "think": 2996,
+      "disclose": 49,
+      "silence": 182,
+      "interrupt": 42,
+      "leave": 3
+    },
+    "surrender": 2568,
+    "broken": 8,
+    "damaged": 149
+  }
+}
