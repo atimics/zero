@@ -143,7 +143,7 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
  const about=explicit&&!(matched&&e.kind==='letter'&&explicit==='letter')||
     matches(words,'miss remember memory ordinary important keep kept matter things objects')
  const recipient=!matched&&!explicit&&(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter'))
- return speak(data,b,target,e,{askMeal,follow,previous:last,explicit:about,matched,greeting:generic,
+ return speak(data,b,target,e,{askMeal,thread,follow,previous:last,explicit:about,matched,greeting:generic,
    heir:heirloom&&!matched&&!follow,priorName,echo,identity,recipient},
    random(JSON.stringify([b.author,b.year,turn,prompt.toLowerCase()])))
 }

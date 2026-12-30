@@ -1,0 +1,48 @@
+{
+  "stats": [
+    {
+      "year": 20,
+      "writers": 256,
+      "turns": 2208,
+      "events": 1628,
+      "windows": 878,
+      "omitted": 60
+    },
+    {
+      "year": 45,
+      "writers": 256,
+      "turns": 2208,
+      "events": 1814,
+      "windows": 1250,
+      "omitted": 285
+    },
+    {
+      "year": 70,
+      "writers": 256,
+      "turns": 2207,
+      "events": 1916,
+      "windows": 1276,
+      "omitted": 322
+    },
+    {
+      "year": 95,
+      "writers": 256,
+      "turns": 2207,
+      "events": 1925,
+      "windows": 1111,
+      "omitted": 157
+    }
+  ],
+  "metrics": {
+    "open": {
+      "held": 582,
+      "priorBrier": 0.1642339539098917,
+      "modelBrier": 0.09673992014719089
+    },
+    "mention": {
+      "held": 946,
+      "priorBrier": 0.22171589223786278,
+      "modelBrier": 0.08433211861006625
+    }
+  }
+}

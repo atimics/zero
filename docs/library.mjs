@@ -57,7 +57,7 @@ function conversation(){
    if(writing)show('A new manuscript','Choose a keepsake or name a subject.')
    else show(name,reply(data,book,objects,'hello').text)
  }
- for(const turn of h){log.append(node('article',turn.prompt,'mine'));show(name,turn.text)}
+ for(const turn of h){log.append(node('article',turn.prompt,'mine'));show(name,turn.silent?'[Silence]':turn.text)}
  const partner=book.history.find(x=>x.actor!==x.target&&x.kind==='love')||book.history.find(x=>x.actor!==x.target)
  const person=(partner.actor===book.author?partner.target:partner.actor).split(' ')[0]
  const tips=writing?['A letter left unopened','Love after war','A chipped cup']:
@@ -112,7 +112,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('branch').onchange=()=>{state.branch=$('branch').selectedIndex;choose(state.index)}

@@ -1,5 +1,5 @@
 """Browser tests served under the actual project prefix with network disabled after installation."""
-import json
+import subprocess, json
 import threading, tempfile, shutil
 from functools import partial
 from pathlib import Path
@@ -27,12 +27,17 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.reload()
     page.get_by_text('Tell me about the letter',exact=True).wait_for()
     page.on("dialog",lambda dialog: dialog.accept())
-    for case in json.loads(Path('experiments/say/first104.json').read_text()):
+    cases=json.loads(Path('experiments/dwell/first105.json').read_text())
+    assert cases==json.loads(subprocess.check_output(['node','experiments/dwell/first.mjs']))
+    for case in cases:
         page.locator('#branch').select_option(index=case['branch'])
         page.locator('#clear').click()
         page.get_by_role('button',name=case['prompt'],exact=True).click()
         expect(page.locator('article').last).to_contain_text(case['text'])
     page.locator('#branch').select_option(index=0)
+    page.locator('#prompt').fill('interstellar quasar')
+    page.locator('#send').click()
+    expect(page.locator('article').last).to_contain_text('[Silence]')
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3
