@@ -1,0 +1,2495 @@
+{
+  "events": {
+    "turns": [
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "I found Willem's faded letter in the drawer.",
+            "trace": [
+              {
+                "pos": "VBD",
+                "head": "found",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "obj",
+                  "obl"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "letter",
+                "order": [
+                  "nmod:poss",
+                  "amod",
+                  "@"
+                ],
+                "source": [
+                  "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "Willem's",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              },
+              {
+                "pos": "JJ",
+                "head": "faded",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  5
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "drawer",
+                "order": [
+                  "case",
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+                  8
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "in",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  19
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Did Rose forgive Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "forgive",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "mercy",
+        "shared": {
+          "paper": "faded",
+          "location": "hidden"
+        },
+        "listener_before": {
+          "doubt": 0.8017045454545455,
+          "punishment": 0.40511363636363634,
+          "mercy": 0.18920454545454546,
+          "affection": 0.8392045454545455
+        },
+        "listener_after": {
+          "doubt": 0.6196319018404908,
+          "punishment": 0.8711656441717791,
+          "mercy": 0.2766871165644172,
+          "affection": 0.7141104294478527
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I doubt that she forgave him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "doubt",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0023",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "forgave",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "text": "I brought Willem's patched cloak.",
+            "trace": [
+              {
+                "pos": "VBD",
+                "head": "brought",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "cloak",
+                "order": [
+                  "nmod:poss",
+                  "amod",
+                  "@"
+                ],
+                "source": [
+                  "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "Willem's",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              },
+              {
+                "pos": "JJ",
+                "head": "patched",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "mercy",
+        "shared": {
+          "cloth": "patched"
+        },
+        "listener_before": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        },
+        "listener_after": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "Who mended it?",
+            "trace": [
+              {
+                "pos": "VBD",
+                "head": "mended",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                  2
+                ]
+              },
+              {
+                "pos": "WP",
+                "head": "who",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0010",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "it",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0024",
+                  59
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "repair",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.6196319018404908,
+          "punishment": 0.8711656441717791,
+          "mercy": 0.2766871165644172,
+          "affection": 0.7141104294478527
+        },
+        "listener_after": {
+          "doubt": 0.6196319018404908,
+          "punishment": 0.8711656441717791,
+          "mercy": 0.2766871165644172,
+          "affection": 0.7141104294478527
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I do not know.",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "know",
+                "order": [
+                  "nsubj",
+                  "aux",
+                  "advmod",
+                  "@"
+                ],
+                "source": [
+                  "answers-20110721164531AA3BGSJ_ans-0011",
+                  4
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBP",
+                "head": "do",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                  19
+                ]
+              },
+              {
+                "pos": "RB",
+                "head": "not",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                  20
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "repair",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        },
+        "listener_after": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "Did Willem keep his promise?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "keep",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "promise",
+                "order": [
+                  "nmod:poss",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "his",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "promise",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        },
+        "listener_after": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "The record says that Willem kept his promise.",
+            "trace": [
+              {
+                "pos": "VBZ",
+                "head": "says",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0038",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "record",
+                "order": [
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+                  2
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "kept",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "promise",
+                "order": [
+                  "nmod:poss",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "his",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "promise",
+        "shared": {
+          "record": true
+        },
+        "listener_before": {
+          "doubt": 0.6196319018404908,
+          "punishment": 0.8711656441717791,
+          "mercy": 0.2766871165644172,
+          "affection": 0.7141104294478527
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "The cloak is torn.",
+            "trace": [
+              {
+                "pos": "JJ",
+                "head": "torn",
+                "order": [
+                  "nsubj",
+                  "cop",
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0075",
+                  3
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "cloak",
+                "order": [
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+                  2
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              },
+              {
+                "pos": "VBZ",
+                "head": "is",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0005",
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "damage",
+        "shared": {
+          "damage": "torn"
+        },
+        "listener_before": {
+          "doubt": 0.9994128009395185,
+          "punishment": 0.9994128009395185,
+          "mercy": 0.9994128009395185,
+          "affection": 0.9483264826776278
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I think that Rose forgave Willem.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "think",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0157",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "forgave",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "mercy",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "Did Rose love Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "love",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "affection",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I believe that she loved him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "believe",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20060924104100_ENG_20060924_104100-0109",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "loved",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "affection",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "Did Rose doubt Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "doubt",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "doubt",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "I think that she doubted him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "think",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0157",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "doubted",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "doubt",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "Did Rose punish Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "punish",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "punishment",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I believe that she punished him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "believe",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20060924104100_ENG_20060924_104100-0109",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "punished",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "punishment",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        },
+        "listener_after": {
+          "doubt": 0.9977876106194691,
+          "punishment": 0.9977876106194691,
+          "mercy": 0.9977876106194691,
+          "affection": 0.8053097345132744
+        }
+      }
+    ],
+    "final": {
+      "Mera": {
+        "doubt": 0.9977876106194691,
+        "punishment": 0.9977876106194691,
+        "mercy": 0.9977876106194691,
+        "affection": 0.8053097345132744
+      },
+      "Corin": {
+        "doubt": 0.9977876106194691,
+        "punishment": 0.9977876106194691,
+        "mercy": 0.9977876106194691,
+        "affection": 0.8053097345132744
+      }
+    }
+  },
+  "early_discovery": {
+    "turns": [
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "I found Willem's faded letter.",
+            "trace": [
+              {
+                "pos": "VBD",
+                "head": "found",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "letter",
+                "order": [
+                  "nmod:poss",
+                  "amod",
+                  "@"
+                ],
+                "source": [
+                  "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "Willem's",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              },
+              {
+                "pos": "JJ",
+                "head": "faded",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Did Rose punish Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "punish",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "punishment",
+        "shared": {
+          "paper": "faded"
+        },
+        "listener_before": {
+          "doubt": 0.1371818746120422,
+          "punishment": 0.0002069108214359611,
+          "mercy": 0.017173598179184773,
+          "affection": 0.9611007655700393
+        },
+        "listener_after": {
+          "doubt": 0.4491869918699187,
+          "punishment": 0.0006775067750677507,
+          "mercy": 0.05623306233062331,
+          "affection": 0.8726287262872628
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I doubt that she punished him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "doubt",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0023",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "punished",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "text": "I brought Willem's worn cloak.",
+            "trace": [
+              {
+                "pos": "VBD",
+                "head": "brought",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "cloak",
+                "order": [
+                  "nmod:poss",
+                  "amod",
+                  "@"
+                ],
+                "source": [
+                  "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "Willem's",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              },
+              {
+                "pos": "JJ",
+                "head": "worn",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "punishment",
+        "shared": {
+          "cloth": "worn"
+        },
+        "listener_before": {
+          "doubt": 0.7627118644067796,
+          "punishment": 0.0003081664098613251,
+          "mercy": 0.09183359013867488,
+          "affection": 0.9297380585516178
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "Did Willem keep his promise?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "keep",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "promise",
+                "order": [
+                  "nmod:poss",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "his",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "promise",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "The record says that Willem kept his promise.",
+            "trace": [
+              {
+                "pos": "VBZ",
+                "head": "says",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0038",
+                  7
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "record",
+                "order": [
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+                  2
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "kept",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "promise",
+                "order": [
+                  "nmod:poss",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                  10
+                ]
+              },
+              {
+                "pos": "PRP$",
+                "head": "his",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "promise",
+        "shared": {
+          "record": true
+        },
+        "listener_before": {
+          "doubt": 0.4491869918699187,
+          "punishment": 0.0006775067750677507,
+          "mercy": 0.05623306233062331,
+          "affection": 0.8726287262872628
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "The cloak is torn.",
+            "trace": [
+              {
+                "pos": "JJ",
+                "head": "torn",
+                "order": [
+                  "nsubj",
+                  "cop",
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0075",
+                  3
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "cloak",
+                "order": [
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0016",
+                  2
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              },
+              {
+                "pos": "VBZ",
+                "head": "is",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0005",
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "damage",
+        "shared": {
+          "damage": "torn"
+        },
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "The letter is open.",
+            "trace": [
+              {
+                "pos": "JJ",
+                "head": "open",
+                "order": [
+                  "nsubj",
+                  "cop",
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0075",
+                  3
+                ]
+              },
+              {
+                "pos": "NN",
+                "head": "letter",
+                "order": [
+                  "det",
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20050311135387_ENG_20050311_135387-0061",
+                  2
+                ]
+              },
+              {
+                "pos": "DT",
+                "head": "the",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                  14
+                ]
+              },
+              {
+                "pos": "VBZ",
+                "head": "is",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0005",
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "location",
+        "shared": {
+          "location": "open"
+        },
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "Did Rose doubt Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "doubt",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "doubt",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "I do not know.",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "know",
+                "order": [
+                  "nsubj",
+                  "aux",
+                  "advmod",
+                  "@"
+                ],
+                "source": [
+                  "answers-20110721164531AA3BGSJ_ans-0011",
+                  4
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBP",
+                "head": "do",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                  19
+                ]
+              },
+              {
+                "pos": "RB",
+                "head": "not",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                  20
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "doubt",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "Did Rose love Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "love",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "affection",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "I think that she loved him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "think",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0157",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "loved",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "affection",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Corin",
+        "lines": [
+          {
+            "text": "Did Rose forgive Willem?",
+            "trace": [
+              {
+                "pos": "VB",
+                "head": "forgive",
+                "order": [
+                  "aux",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20040708181175_ENG_20040708_181175-0014",
+                  4
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "did",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0012",
+                  58
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Rose",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                  2
+                ]
+              },
+              {
+                "pos": "NNP",
+                "head": "Willem",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "mercy",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      },
+      {
+        "speaker": "Mera",
+        "lines": [
+          {
+            "text": "I doubt that she forgave him.",
+            "trace": [
+              {
+                "pos": "VBP",
+                "head": "doubt",
+                "order": [
+                  "nsubj",
+                  "@",
+                  "ccomp"
+                ],
+                "source": [
+                  "weblog-blogspot.com_rigorousintuition_20050518101500_ENG_20050518_101500-0023",
+                  2
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "I",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  7
+                ]
+              },
+              {
+                "pos": "VBD",
+                "head": "forgave",
+                "order": [
+                  "mark",
+                  "nsubj",
+                  "@",
+                  "obj"
+                ],
+                "source": [
+                  "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0014",
+                  10
+                ]
+              },
+              {
+                "pos": "IN",
+                "head": "that",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                  6
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "she",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                  1
+                ]
+              },
+              {
+                "pos": "PRP",
+                "head": "him",
+                "order": [
+                  "@"
+                ],
+                "source": [
+                  "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "topic": "mercy",
+        "shared": {},
+        "listener_before": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        },
+        "listener_after": {
+          "doubt": 0.46266573621772505,
+          "punishment": 0.0006978367062107466,
+          "mercy": 0.05792044661549198,
+          "affection": 0.8695045359385903
+        }
+      }
+    ],
+    "final": {
+      "Mera": {
+        "doubt": 0.46266573621772505,
+        "punishment": 0.0006978367062107466,
+        "mercy": 0.05792044661549198,
+        "affection": 0.8695045359385903
+      },
+      "Corin": {
+        "doubt": 0.46266573621772505,
+        "punishment": 0.0006978367062107466,
+        "mercy": 0.05792044661549198,
+        "affection": 0.8695045359385903
+      }
+    }
+  }
+}
