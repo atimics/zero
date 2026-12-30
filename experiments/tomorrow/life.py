@@ -63,7 +63,30 @@ class Lives(Arena):
         if 'tomorrow' in m:
             self.weights={k:np.array(v) for k,v in m['tomorrow'].items()}
 
-    def play(self,ids,rng=None,channel='normal',trace=False,script=None):
+        # Cache the card-dependent part once per role. Catalog order is
+        # relation, polarity, mode (fastest). The dynamic part uses views.
+        self.fixed=[]
+        self.dynamic=[]
+        self.reply_bias=np.where(np.arange(len(MODES))==0,-2.,2.1)
+        for i,table in enumerate(self.private):
+            estimate=table[:,self.t]
+            plaus=np.where(self.neg,1-estimate,estimate)
+            w=self.prior['say'+str(i)]
+            self.fixed.append(.12*w[:len(table)]+np.where(self.mode==0,.65,3*(plaus-.5))
+                              -.35*self.neg-np.where(self.mode==6,.55,0))
+            self.dynamic.append(w[len(table):])
+
+    def speech_logits(self,b,i,r,c):
+        logits=self.fixed[i][c]+.12*(b.memory[i,r]@self.dynamic[i])
+        view=logits.reshape(len(r),len(REL),2,len(MODES))
+        repeat=1.65*b.count[i,r]+.66*b.count[:,r].sum(0)
+        view-=repeat[:,:,None,None]
+        view-=.9*b.style[i,r,None,None,:]
+        ask=np.flatnonzero(b.ask[r])
+        view[ask,b.last[r[ask]]]+=self.reply_bias
+        return logits
+
+    def play(self,ids,rng=None,channel='normal',trace=False,script=None,*,adapter=None,collect=True):
         n=len(ids)
         b=Book(n,len(self.terms))
         gain=np.zeros((n,2))
@@ -74,12 +97,19 @@ class Lives(Arena):
             c=self.cards[i,ids[r]]
             x=np.column_stack((np.eye(len(self.private[i]))[c],b.features(i,r,day)))
             if extra is not None: x=np.column_stack((extra,x))
-            p=softmax(offset+x@self.weights[name])
+            logits=offset+x@self.weights[name]
+            if adapter is not None:
+                adapter.adjust(kind,i,r,b,day,logits)
+            if rng is None and not (collect or trace or script):
+                return logits.argmax(1)
+            p=softmax(logits)
             a=choose(p,rng)
+            if adapter is not None and rng is not None:
+                adapter.record(kind,i,r,p,a)
             if script and (day,kind,step,i) in script:
                 a[:]=script[day,kind,step,i]
                 assert np.all(p[np.arange(len(r)),a]>0)
-            samples.append((name,i,x,p,a,r,day))
+            if collect: samples.append((name,i,x,p,a,r,day))
             if trace:
                 for j,z in enumerate(r):
                     events[z].append([day,kind,i,int(a[j]),float(p[j,a[j]])])
@@ -105,17 +135,7 @@ class Lives(Arena):
                 b.cut[:]=False
                 if not len(r): continue
                 c=self.cards[i,ids[r]]
-                private=np.eye(len(self.private[i]))[c]
-                estimate=self.private[i][c][:,self.t]
-                plaus=np.where(self.neg,1-estimate,estimate)
-                q=self.mode==0
-                same=b.last[r,None]==self.t
-                echoes=b.count[:,r].sum(0)[:,self.t]
-                prior=np.column_stack((private,b.memory[i,r]))@self.prior['say'+str(i)]
-                logits=.12*prior+np.where(q,.65,3*(plaus-.5))-.35*self.neg
-                logits+=same*b.ask[r,None]*np.where(q,-2.,2.1)
-                logits-=1.65*b.count[i,r][:,self.t]+.66*echoes+.9*b.style[i,r][:,self.mode]
-                logits-=np.where(self.mode==6,.55,0)
+                logits=self.speech_logits(b,i,r,c)
                 # Special acts compete with a category of many paraphrases.
                 special=np.tile([.25,-.4,-.2,.6,.4],(len(r),1))
                 special[:,2]=np.where((step>0)&(step<4)&(b.last[r]>=0),-.2,-1e8)

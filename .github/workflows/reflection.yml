@@ -1,0 +1,35 @@
+name: Reflection
+on:
+  pull_request:
+    paths:
+      - 'experiments/earned/**'
+      - 'experiments/symbols/**'
+      - 'experiments/consequence/**'
+      - 'experiments/afterlife/**'
+      - 'experiments/unsaid/**'
+      - 'experiments/subtext/**'
+      - 'experiments/heirloom/**'
+      - 'experiments/witness/**'
+      - 'experiments/dialogue/**'
+      - 'experiments/stakes/**'
+      - 'experiments/foresight/**'
+      - 'experiments/speech/**'
+      - 'experiments/tomorrow/**'
+      - 'experiments/reflection/**'
+      - 'experiments/lives/train.py'
+      - 'experiments/meaning/**'
+      - 'experiments/composition/**'
+      - '.github/workflows/reflection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install numpy==2.3.5
+      - run: python3 -B -m unittest discover -s experiments/reflection
