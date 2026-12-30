@@ -1,0 +1,42 @@
+{
+  "train": 9600,
+  "test": 2400,
+  "brier": {
+    "pooled": {
+      "doubt": 0.070238,
+      "punishment": 0.018062,
+      "mercy": 0.028334,
+      "affection": 0.058863
+    },
+    "prior": {
+      "doubt": 0.250156,
+      "punishment": 0.200311,
+      "mercy": 0.165903,
+      "affection": 0.077116
+    },
+    "Mera": {
+      "doubt": 0.106185,
+      "punishment": 0.018059,
+      "mercy": 0.028995,
+      "affection": 0.060385
+    },
+    "Corin": {
+      "doubt": 0.105261,
+      "punishment": 0.088007,
+      "mercy": 0.061603,
+      "affection": 0.073783
+    },
+    "reader_heir": {
+      "doubt": 0.221293,
+      "punishment": 0.061479,
+      "mercy": 0.057386,
+      "affection": 0.065045
+    },
+    "writer_heir": {
+      "doubt": 0.240009,
+      "punishment": 0.144051,
+      "mercy": 0.144842,
+      "affection": 0.071789
+    }
+  }
+}
