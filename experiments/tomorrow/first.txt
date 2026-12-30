@@ -1,0 +1,35 @@
+events
+1 Corin I regret that Rose punished Willem.
+1 Mera I insist that Rose hid the letter.
+1 Corin I suspect that Rose doubted Willem.
+1 Mera Did Willem keep his promise?
+1 Corin I fear that Willem kept his promise.
+1 Mera I think that Rose forgave Willem.
+1 Corin Willem's cloak is patched. Pay me two coins.
+1 Mera I accept your offer.
+2 Mera I regret that Rose loved Willem.
+2 Corin I think that Rose mended the cloak.
+2 Mera I admit that Willem trusted Rose.
+2 Corin Did Rose read the letter?
+2 Mera I hope that Rose did not read the letter.
+2 Corin I hope that Rose did not wear the cloak.
+2 Corin I keep the cloak.
+2 Mera I keep the letter.
+early_discovery
+1 Corin I will surrender the cloak.
+1 Mera I will surrender the letter.
+1 Corin I admit that Willem kept his promise.
+1 Mera I insist that Willem did not betray Rose.
+1 Corin I think that Rose did not punish Willem.
+1 Mera I fear that Rose did not forgive Willem.
+1 Corin Pay me two coins.
+1 Mera I will not pay a coin.
+1 Corin I accept your offer.
+2 Mera I regret that Rose did not hide the letter.
+2 Corin I fear that Rose loved Willem.
+2 Mera I suspect that Willem trusted Rose.
+2 Corin Did Rose read the letter?
+2 Mera I think that Rose read the letter.
+2 Corin I insist that Rose did not doubt Willem.
+2 Corin I give the cloak.
+2 Mera I give the letter.

@@ -11,12 +11,14 @@ def check(m,rows):
     ids=np.repeat(np.arange(len(rows)),[n for p,n in rows])
     report=dict(m['training93'],games=len(ids),pairs=len(rows),weights=sum(v.size for v in a.weights.values()))
     acts,give,report['greedy']=counts(a,ids)
-    for channel in ('forget','ledger'):
+    for channel in ('forget','ledger','promises','words'):
         alt,g,_=counts(a,ids,channel)
         assert acts[0]==alt[0]
         change=(g!=give).any(0)
         report[channel]=dict(day2=sum(x!=y for x,y in zip(acts[1],alt[1])),
             custody=int(change.sum()),types=len(set(ids[change].tolist())))
+    demo=Lives(m,deals()[1])
+    report['meeting_gifts']={k:demo.play(np.arange(2),channel=k)[3][2].T.astype(int).tolist() for k in ('normal','promises','words')}
     report['sampled']=counts(a,ids,rng=np.random.default_rng(93))[2]
     return report
 

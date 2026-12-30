@@ -88,6 +88,8 @@ class Lives(Arena):
         for day in (0,1):
             if day:
                 yesterday=gain.copy()
+                if channel=='promises': b.pledge.fill(0)
+                if channel=='words': b.memory.fill(0)
                 if channel=='forget': b=Book(n,len(self.terms))
                 if channel=='ledger':
                     mem=b.memory
