@@ -1,0 +1,3 @@
+# Inherited speech
+
+Use the eight #94 training blocks in order. Induce concepts from histories and private observations. Speakers can coin expressions, reuse inventions or recombine inherited parts. Train receivers on the surface signal. Use frozen held-out histories for evaluation only. Measure what happens if signals are permuted. No supplied utterances or ordered templates. Retain #93 exchange acts and the #94 base policy. Before either meeting freeze code and checkpoint hashes. Publish every turn from one greedy pass on the original case 400 arm 1, events then early discovery. No reroll, ranking or editing.
