@@ -1,0 +1,97 @@
+{
+  "turns": 158272,
+  "support": {
+    "own_confess": 3592,
+    "received_wait": 68670,
+    "hurt_wait": 68670,
+    "own_write": 79612,
+    "received_write": 79612,
+    "hurt_write": 79612,
+    "received_confess": 3592,
+    "hurt_confess": 3592,
+    "own_vow": 2742,
+    "received_vow": 2742,
+    "hurt_vow": 2742,
+    "own_wait": 68670,
+    "own_burn": 3232,
+    "received_burn": 3232,
+    "hurt_burn": 3232,
+    "received_mend": 424,
+    "hurt_mend": 424,
+    "own_mend": 424
+  },
+  "means": {
+    "own_confess": 0.0,
+    "received_wait": -0.8957040920343673,
+    "hurt_wait": 3.3301150429590796,
+    "own_write": 0.0,
+    "received_write": 1.6558684620408983,
+    "hurt_write": -0.13968999648294228,
+    "received_confess": 11.901447661469934,
+    "hurt_confess": -0.34688195991091314,
+    "own_vow": 0.0,
+    "received_vow": 2.7552881108679794,
+    "hurt_vow": -0.020787746170678335,
+    "own_wait": 2.1642929954856562,
+    "own_burn": 25.0,
+    "received_burn": -29.183787128712872,
+    "hurt_burn": 20.538675742574256,
+    "received_mend": 11.0,
+    "hurt_mend": -7.929245283018868,
+    "own_mend": -25.639150943396228
+  },
+  "heads": {
+    "mercy": {
+      "persistent": [
+        -0.9842251898514331,
+        1.0447671537361845,
+        -1.8105125398605981,
+        -2.1293672082154362,
+        5.661481125015162,
+        0.0
+      ],
+      "immediate": [
+        -0.6114175035196664,
+        1.5487763790785023,
+        0.0,
+        -3.3220987764299887,
+        0.0,
+        0.0
+      ]
+    },
+    "peace": {
+      "persistent": [
+        -2.076768913224301,
+        2.964843689158744,
+        0.8857513645920069,
+        2.449817968984161,
+        0.0,
+        0.0
+      ],
+      "immediate": [
+        0.6778472451617871,
+        0.49982041439903285,
+        0.0,
+        -0.4561922571640531,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "scores": {
+    "mercy": {
+      "train": 6468,
+      "test": 1636,
+      "positives": 717,
+      "persistent": 0.06202732506910663,
+      "immediate": 0.22271593248097335
+    },
+    "peace": {
+      "train": 12800,
+      "test": 3200,
+      "positives": 2014,
+      "persistent": 0.1869597104994551,
+      "immediate": 0.23144005442718715
+    }
+  }
+}
