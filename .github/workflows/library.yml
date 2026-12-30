@@ -1,0 +1,19 @@
+name: Living library
+on:
+  pull_request:
+    paths: ['docs/**', 'experiments/library/**', '.github/workflows/library.yml']
+  push:
+    branches: [main]
+    paths: ['docs/**', 'experiments/library/**', '.github/workflows/library.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run library checks
+        run: node --test experiments/library/*.test.mjs
+      - run: python3 -m pip install playwright==1.55.0
+      - run: python3 experiments/library/check.py

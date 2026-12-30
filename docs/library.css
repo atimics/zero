@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+:root{--ink:#203a38;--teal:#245451;--rust:#963e29;--line:#d8d4c7;--dim:#676c62;--paper:#f8f6ed}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.45 Georgia,'Times New Roman',serif}
+button,select,textarea{font:inherit;color:inherit;cursor:pointer;border:0;background:none}button{padding:0}button:hover,a:hover{color:var(--rust)}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #af6232;outline-offset:2px}
+header{background:#fffdf6;border-bottom:1px solid #bfc6bc}
+.bar,.hero>div,main,footer{width:min(92%,1270px);margin:auto}
+.bar,.row,footer,nav,b,#about{display:flex;align-items:center;justify-content:space-between}
+.bar{height:65px}
+b{letter-spacing:5px;gap:11px;font-size:21px}
+nav{height:100%;gap:34px}
+nav button,#about,.minor,.plain,footer,#tips,select,#ages{font:500 13px/1.4 system-ui,sans-serif}
+nav button{height:100%;border-bottom:3px solid transparent;padding-top:3px}
+nav .on{border-color:var(--rust);color:var(--rust)}
+#about{gap:8px;color:var(--teal);font-size:12px}i{background:#548668;border-radius:50%;height:7px;width:7px}
+.hero{background:#244645 url(valley.svg) center 51%/cover;color:#fff8df}
+.hero>div{height:clamp(180px,16vw,255px);display:flex;flex-direction:column;justify-content:center}
+small,label,output,footer span{display:block;letter-spacing:1.75px;font:600 10.5px/1.4 system-ui,sans-serif;text-transform:uppercase;color:var(--dim)}
+.hero small{color:#f1d39b;letter-spacing:3px}
+h1,h2,h3,p{margin:0;font-weight:400}
+h1{font-size:clamp(43px,5.1vw,80px);letter-spacing:-.045em;line-height:1.12;margin:6px 0}
+.hero p{color:#fff8e8;font-size:clamp(16px,1.4vw,21px);font-style:italic}
+main{display:grid;grid-template-columns:22% 55% 23%;margin:32px auto}
+aside{padding:4px 26px 0 0}#objects{padding:4px 0 0 26px}
+select{display:block;border:1px solid #c3c5b8;border-radius:6px;padding:10px;width:100%;margin:9px 0 22px;background:#fffdf8}
+#ages{display:flex;border:1px solid var(--line);margin:10px 0 22px;border-radius:6px;overflow:hidden}#ages button{flex:1;padding:7px}#ages .on,#send{background:var(--teal);color:white}
+#people{margin:10px 0 16px}
+#people button,#items button{width:100%;display:flex;text-align:left;align-items:center;border-radius:6px;gap:10px;padding:10px}
+#people .on,#items .on{background:#e5e9de;color:#1f514c}
+#people .on:after{content:'›';margin-left:auto}
+.avatar{display:grid;place-items:center;background:#e9d9bd;border:1px solid #cfb890;border-radius:50%;width:36px;height:36px;color:#784d30;font-size:19px;flex-shrink:0}
+#people button:nth-child(even) .avatar{background:#d9e0df;border-color:#9eb7b6;color:var(--teal)}
+.minor,.plain,footer a{font-size:12px;color:var(--dim)}
+.minor{border-top:1px solid var(--line);padding:16px 0;width:100%;text-align:left}
+section{border-inline:1px solid var(--line);padding:0 clamp(20px,3vw,48px);min-width:0;display:flex;flex-direction:column}
+.title{border-bottom:1px solid var(--line);padding-bottom:14px}
+.title small,.author{color:var(--rust)}
+h2{font-size:32px;letter-spacing:-1px}
+#messages{overflow:auto;height:clamp(250px,32vh,530px);padding-right:5px;flex:1 1 auto;scrollbar-width:thin}
+article{padding:19px 0 6px;max-width:95%;font-size:clamp(18px,1.46vw,22px);line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+article small{margin-bottom:7px;font-size:10px}
+article.mine{margin-left:auto;width:fit-content;background:#e8ebe0;padding:12px 17px;border-radius:14px 14px 3px;margin-top:16px;font:15px/1.5 system-ui}
+#tips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+#tips button{border:1px solid #cccaba;border-radius:20px;padding:6px 11px;font-size:12px}
+.input{display:flex;align-items:center;background:white;border:1px solid #bcbfb1;border-radius:10px;padding:11px;box-shadow:0 2px 4px #48483a0a}
+textarea{width:100%;cursor:text;resize:none;outline:0;font-size:17px;padding:4px}
+#send{flex-shrink:0;width:40px;height:40px;border-radius:50%;font-size:25px}
+#send:hover{background:#933f2d}
+#items{margin:12px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#items button{display:grid;justify-items:center;gap:3px;padding:7px 0;font:11px system-ui;text-transform:capitalize}
+#items button:hover,#people button:hover{background:#ebe6d9}
+#items svg{width:30px;height:30px}
+#record{padding:15px 0;border-block:1px solid var(--line);font-size:15px}
+h3{font-size:22px;margin-bottom:8px}
+#record p{margin:10px 0}
+#record small{font-size:10px;letter-spacing:1px}
+#record button{font:13px system-ui;color:var(--rust)}
+footer{border-top:1px solid var(--line);padding:18px 0 24px;justify-content:flex-start;gap:22px}
+footer span{margin-right:auto}
+dialog{background:var(--paper);color:var(--ink);border:0;border-radius:10px;padding:32px;max-width:min(510px,94%)}dialog::backdrop{background:#102d33aa}dialog p{margin-top:14px}#close{float:right}
+@media(max-width:1000px){main{grid-template-columns:28% 72%}#objects{grid-column:1/-1;padding:24px 0 0}#items{grid-template-columns:repeat(7,1fr)}section{border-right:none;padding-right:0}}
+@media(max-width:720px){
+.bar{height:auto;flex-wrap:wrap;padding-top:12px}nav{order:3;width:100%;height:44px;justify-content:center;gap:22px}
+.hero{background-position:67% center;background-image:linear-gradient(90deg,#0d302ec2,transparent),url(valley.svg)}
+.hero>div{height:150px}.hero small{font-size:9px}h1{font-size:clamp(32px,9vw,48px)}.hero p{font-size:14px}
+main{display:block;margin-top:14px}aside:first-child{display:grid;grid-template-columns:1.15fr 1fr;gap:8px;padding:0}
+aside:first-child>label,aside:first-child>.row{display:none}#ages,select,#people{margin:0}select{padding:8px;font-size:12px}#ages button{padding:5px}
+.minor{grid-column:1/-1;padding:3px 0;text-align:right;border:0}#people{display:flex;grid-column:1/-1;overflow:auto}#people button{justify-content:center;padding:8px 5px;font-size:15px}#people .avatar,#people button:after{display:none}
+section{border:0;padding:0;margin-top:16px}h2{font-size:25px}.title{padding-bottom:7px}article{font-size:18px;max-width:100%;padding-top:12px}
+#messages{flex:none;height:32vh;min-height:195px}#items{gap:1px}#items button{font-size:10px}#items svg{width:25px}
+footer{flex-wrap:wrap;gap:10px}footer span{width:100%}.mobile{display:inline}
+}

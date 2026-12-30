@@ -1,0 +1,20 @@
+{
+  "bias": -2.1609476,
+  "weights": {
+    "shared": 1.3043609,
+    "uses": 0.8514543,
+    "absence": 1.2890879,
+    "conflict": 1.1999527,
+    "inheritance": 1.228278,
+    "recency": 0.9171239
+  },
+  "metrics": {
+    "train_seeds": 128,
+    "test_seeds": 32,
+    "generations": 4,
+    "train_rows": 28672,
+    "test_rows": 7168,
+    "synthetic_log_loss": 0.568894,
+    "uses_only_log_loss": 0.671643
+  }
+}

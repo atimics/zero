@@ -1,5 +1,7 @@
 # ZERO: small language-model experiments
 
+[Open The Living Library](https://atimics.github.io/zero/) · [Local chat and training notes](experiments/library/README.md)
+
 Explore the [Gutenberg subword model card](docs/subword/MODEL_CARD.md) and
 [comparison demo](docs/subword/index.html). Run `python scripts/serve_subword_demo.py`
 with the model-card dependencies to try both completed 5M models locally.
@@ -28,7 +30,7 @@ Both are written in C11. On macOS, `literary_lm` automatically uses Apple's
 built-in Accelerate framework for matrix multiplication. Other platforms use a
 portable C fallback.
 
-The `docs/` directory contains a static chat interface for GitHub Pages. It
+The classic interface in `docs/classic.html`
 runs a row-wise int8 export of the trained model entirely in the browser using
 the same C inference code compiled to WebAssembly. No prompt or generated text
 is sent to a server.
@@ -59,7 +61,7 @@ make web
 python3 -m http.server 8000 --directory docs
 ```
 
-Then open `http://localhost:8000`. The first visit downloads `model.litq8`;
+For the classic model open `http://localhost:8000/classic.html`. The first visit downloads `model.litq8`;
 after that, inference and conversation memory remain within the page. The UI
 shows the model's evolving lossy channel memory and any recalled holographic
 echo. It offers mixed, Shakespeare, Blake, and Crowley opening voices, together
@@ -74,7 +76,7 @@ The standalone quantized C engine can also be tested without a browser:
 node tests/test_web_model.mjs
 ```
 
-GitHub Pages serves directly from `docs/`; no backend, API key, JavaScript
+The Pages workflow publishes a pinned copy of `docs/`; no backend, API key, JavaScript
 framework, or hosted inference service is required.
 
 ## Train the channel-native model
