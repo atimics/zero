@@ -1,0 +1,30 @@
+[
+  {
+    "branch": "events",
+    "author": "Corin Gannet",
+    "motive": "pardon",
+    "revisions": 2,
+    "different_recipient": 6
+  },
+  {
+    "branch": "events",
+    "author": "Mera Rillbank",
+    "motive": "warn",
+    "revisions": 4,
+    "different_recipient": 6
+  },
+  {
+    "branch": "early_discovery",
+    "author": "Corin Gannet",
+    "motive": "remember",
+    "revisions": 2,
+    "different_recipient": 6
+  },
+  {
+    "branch": "early_discovery",
+    "author": "Mera Rillbank",
+    "motive": "shelter",
+    "revisions": 3,
+    "different_recipient": 6
+  }
+]
