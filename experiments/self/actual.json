@@ -1,0 +1,26 @@
+[
+ {
+  "branch": "events",
+  "author": "Corin Gannet",
+  "full": "win",
+  "without_address": "win"
+ },
+ {
+  "branch": "events",
+  "author": "Mera Rillbank",
+  "full": "win",
+  "without_address": "win"
+ },
+ {
+  "branch": "early_discovery",
+  "author": "Corin Gannet",
+  "full": "win",
+  "without_address": "win"
+ },
+ {
+  "branch": "early_discovery",
+  "author": "Mera Rillbank",
+  "full": "win",
+  "without_address": "win"
+ }
+]
