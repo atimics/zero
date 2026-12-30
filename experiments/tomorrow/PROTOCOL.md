@@ -1,0 +1,2 @@
+# Tomorrow
+Extend #92. Train on the original training split. Two meetings per case with a night between them. Carry commitments, disclosure, credibility and listener memory across the settlement. Freeze code before either case 400 performance. Publish both branches in original order using deterministic top actions without retries, edits or selection. Measure behaviour with memory erased overnight on the same held-out deals.
