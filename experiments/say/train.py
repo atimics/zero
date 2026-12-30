@@ -59,10 +59,15 @@ def fit(src,base,out):
     signal=defaultdict(Counter)
     # Each cohort receives a distinct fourth of the novel material. Assign
     # passages to lives by shared topic, upweighting personally salient text.
+    transitions=defaultdict(Counter)
+    position=defaultdict(Counter)
+    foods=Counter()
     stats=[]
     for gen,year in enumerate([20,45,70,95]):
         cohort=[b for b in books if b['year']==year]
         for b in cohort:
+            kinds=[e['kind'] for e in b['plan'] if e.get('year') is not None]
+            for a,z in zip(kinds,kinds[1:]+['$']):transitions[a][z]+=1
             for e,l in zip(b['plan'],b['final']):
                 if e.get('year') is None:continue
                 seq=re.findall("[a-z]+",l.lower())
@@ -75,6 +80,11 @@ def fit(src,base,out):
             overlap=set(words)&{e['kind'] for e in b['history']}
             personal+=bool(overlap)
             weight=(1+int('i' in words)*2)*(1+bool(overlap))
+            if 'V' in classes and 'i' in classes:
+                for j,c in enumerate(classes):
+                    position[c][round(4*j/(len(classes)-1))]+=weight
+            for j,c in enumerate(classes):
+                if c=='F':foods.update(words[max(0,j-4):j])
             ctx=['^']
             for word,c in zip(words+['$'],classes+['$']):
                 if c=='?':
@@ -100,7 +110,7 @@ def fit(src,base,out):
         (out/name).write_text(raw)
         print(name,len(raw))
     model=compact(counts)
-    write('spoken.json',dict(words=prefs,events=events,stats=stats,ng={k:m for k,m in model.items() if len(k.split())<3}))
+    write('spoken.json',dict(transitions=transitions,position=position,food={v:foods[v] for v in sorted(verbs)},words=prefs,events=events,stats=stats,ng={k:m for k,m in model.items() if len(k.split())<3}))
     write('context.json',{k:m for k,m in model.items() if len(k.split())==3})
     print(stats)
 if __name__=='__main__':fit(*map(Path,sys.argv[1:]))
