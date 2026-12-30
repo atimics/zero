@@ -1,0 +1,43 @@
+{
+  "history": {
+    "preferred_prior_local_other_first_actual": [
+      0.17339154119838018,
+      0.09076834459857082,
+      0.13926644915677502,
+      0.12748879019145104,
+      0.11747025070336292
+    ],
+    "reserved_prior_roles_bag_swapped": [
+      0.1639422810001912,
+      0.09623886859765445,
+      0.09803542819842913,
+      0.1918141266891694
+    ],
+    "speaker_cases": 46823,
+    "unique_triples": 150,
+    "adjacent_shared": 1837,
+    "mean_centered_shift": 0.024860760529101324
+  },
+  "material": {
+    "preferred_prior_local_other_first_actual": [
+      0.17447671415353705,
+      0.007499674797018563,
+      0.1105444569125573,
+      0.07609583740479543,
+      0.06526112477788247
+    ],
+    "reserved_prior_roles_bag_swapped": [
+      0.17447671415356705,
+      0.010806186940472001,
+      0.010821748634526791,
+      0.14298959579562356
+    ],
+    "speaker_cases": 49152,
+    "unique_triples": 129,
+    "adjacent_shared": 2696,
+    "mean_centered_shift": 0.01090841612140399
+  },
+  "games": 24576,
+  "custody_changed_local": 341,
+  "custody_changed_muted": 489
+}
