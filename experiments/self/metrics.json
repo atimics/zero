@@ -1,0 +1,148 @@
+{
+ "old": {
+  "direction": {
+   "tie": 73,
+   "win": 34,
+   "loss": 21
+  },
+  "belief": {
+   "win": 30,
+   "loss": 32,
+   "tie": 2
+  },
+  "order": {
+   "win": 69,
+   "loss": 56,
+   "tie": 3
+  },
+  "four": {
+   "tie": 33,
+   "loss": 75,
+   "win": 4
+  },
+  "estate": {
+   "tie": 71,
+   "loss": 14,
+   "win": 11
+  }
+ },
+ "draft": {
+  "direction": {
+   "win": 128
+  },
+  "belief": {
+   "win": 64
+  },
+  "order": {
+   "win": 128
+  },
+  "four": {
+   "win": 112
+  },
+  "estate": {
+   "win": 96
+  }
+ },
+ "final": {
+  "direction": {
+   "win": 128
+  },
+  "belief": {
+   "win": 64
+  },
+  "order": {
+   "win": 128
+  },
+  "four": {
+   "win": 112
+  },
+  "estate": {
+   "win": 96
+  }
+ },
+ "reverse": {
+  "direction": {
+   "win": 58,
+   "loss": 70
+  },
+  "belief": {
+   "win": 53,
+   "loss": 11
+  },
+  "order": {
+   "loss": 128
+  },
+  "four": {
+   "loss": 112
+  },
+  "estate": {
+   "loss": 34,
+   "tie": 33,
+   "win": 29
+  }
+ },
+ "bag": {
+  "direction": {
+   "win": 74,
+   "loss": 54
+  },
+  "belief": {
+   "win": 46,
+   "loss": 18
+  },
+  "order": {
+   "tie": 128
+  },
+  "four": {
+   "tie": 51,
+   "loss": 61
+  },
+  "estate": {
+   "win": 96
+  }
+ },
+ "empty": {
+  "direction": {
+   "tie": 128
+  },
+  "belief": {
+   "tie": 64
+  },
+  "order": {
+   "tie": 128
+  },
+  "four": {
+   "tie": 112
+  },
+  "estate": {
+   "tie": 96
+  }
+ },
+ "masked": {
+  "direction": {
+   "win": 128
+  },
+  "belief": {
+   "loss": 33,
+   "win": 31
+  },
+  "order": {
+   "win": 124,
+   "loss": 4
+  },
+  "four": {
+   "loss": 62,
+   "win": 50
+  },
+  "estate": {
+   "loss": 53,
+   "win": 43
+  }
+ },
+ "lines": {
+  "total": 762,
+  "distinct": 470,
+  "unseen": 229,
+  "revisions": 167
+ }
+}

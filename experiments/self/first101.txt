@@ -1,0 +1,30 @@
+events
+Corin Gannet → Willem Gannet
+I received meagre land.
+I wed Etta in my heart.
+Etta wrote to me.
+I believed Etta like a woman.
+I reconciled once with Etta.
+I still beg you for forgiveness.
+Mera Rillbank → unborn child
+I received disputed land.
+Maud adored me in the heart.
+I wrote once to Maud.
+Maud reconciled then with me.
+Maud fought me like a lamb.
+I caution you like a glow.
+early_discovery
+Corin Gannet → Willem Gannet
+I received undisputed land.
+I wed Etta in the light.
+Etta wrote to me.
+I trusted Etta like a friend.
+I reconciled once with Etta.
+I recall you in my heart.
+Mera Rillbank → unborn child
+I then inherited undisputed land.
+Maud loved me in the heart.
+I wrote to Maud.
+Maud reconciled with me.
+Maud fought me in the light.
+I protect you like a lamb.
