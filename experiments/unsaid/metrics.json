@@ -1,0 +1,15 @@
+{
+  "actions": {
+    "n": 45896,
+    "context_wait": 0.038432028730403585,
+    "context_logloss": 0.21084479013598542,
+    "baseline_wait": 0.05961723941601713,
+    "baseline_logloss": 0.4172948228238411
+  },
+  "belief": {
+    "n": 1600,
+    "context": 0.07443572855391772,
+    "baseline": 0.10662429093395705
+  },
+  "training": 164672
+}
