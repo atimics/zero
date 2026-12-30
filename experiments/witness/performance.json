@@ -1,0 +1,3333 @@
+{
+  "events": {
+    "Rose Rillbank": {
+      "packet": {
+        "role": "reader",
+        "scenes": [
+          {
+            "year": 52,
+            "lines": [
+              "I loved you.",
+              "I opened the door."
+            ]
+          },
+          {
+            "year": 53,
+            "lines": [
+              "I followed the Hearth.",
+              "You followed the River.",
+              "I set your cup on the table."
+            ]
+          },
+          {
+            "year": 54,
+            "lines": [
+              "I fled.",
+              "I lit the lamp in the window."
+            ]
+          },
+          {
+            "year": 56,
+            "lines": [
+              "You sent me a letter.",
+              "I thought you had broken your promise.",
+              "I broke your seal."
+            ]
+          },
+          {
+            "year": 61,
+            "lines": [
+              "I hid your letter in the drawer."
+            ]
+          },
+          {
+            "year": 63,
+            "lines": [
+              "I learned that you had kept your promise.",
+              "I remembered I punished you.",
+              "I began my answer."
+            ]
+          },
+          {
+            "year": 63,
+            "lines": [
+              "I finished my answer."
+            ]
+          },
+          {
+            "year": 74,
+            "lines": [
+              "You died.",
+              "I remembered I forgave you.",
+              "I mended your worn cloak by the window."
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "source": 52,
+          "text": "I loved you."
+        },
+        {
+          "source": 52,
+          "text": "I opened the door."
+        },
+        {
+          "source": 53,
+          "text": "I followed the Hearth."
+        },
+        {
+          "source": 53,
+          "text": "You followed the River."
+        },
+        {
+          "source": 53,
+          "text": "I set your cup on the table."
+        },
+        {
+          "source": 54,
+          "text": "I fled."
+        },
+        {
+          "source": 54,
+          "text": "I lit the lamp in the window."
+        },
+        {
+          "source": 56,
+          "text": "You sent me a letter."
+        },
+        {
+          "source": 56,
+          "text": "I thought you had broken your promise."
+        },
+        {
+          "source": 56,
+          "text": "I broke your seal."
+        },
+        {
+          "source": 61,
+          "text": "I hid your letter in the drawer."
+        },
+        {
+          "source": 63,
+          "text": "I learned that you had kept your promise."
+        },
+        {
+          "source": 63,
+          "text": "I remembered I punished you."
+        },
+        {
+          "source": 63,
+          "text": "I began my answer."
+        },
+        {
+          "source": 63,
+          "text": "I finished my answer."
+        },
+        {
+          "source": 74,
+          "text": "You died."
+        },
+        {
+          "source": 74,
+          "text": "I remembered I forgave you."
+        },
+        {
+          "source": 74,
+          "text": "I mended your worn cloak by the window."
+        }
+      ]
+    },
+    "Willem Gannet": {
+      "packet": {
+        "role": "writer",
+        "facts": {
+          "punishment": true,
+          "forgiveness": true,
+          "kept": true,
+          "separation": true
+        },
+        "creeds": [
+          "Hearth",
+          "River"
+        ]
+      },
+      "lines": [
+        {
+          "source": "loan",
+          "text": "I lent you my cup.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "lent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cup",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "loan",
+          "text": "I lent you my cloak.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "lent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "creed",
+          "text": "You served the Hearth.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "served",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "source": "creed",
+          "text": "I followed the River.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "source": "departure",
+          "text": "You fled.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "source": "correspondence",
+          "text": "I sent you a letter.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own promise",
+          "text": "I kept my promise.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "kept",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "received",
+          "text": "You punished me.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "punished",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "source": "doubt",
+          "text": "I thought that you had doubted me.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "doubted",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "source": "received",
+          "text": "You forgave me.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "forgave",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "doubt": 0.9999999043147058
+      }
+    },
+    "Mera Rillbank": {
+      "packet": {
+        "role": "reader_heir",
+        "facts": {
+          "dispute": 1,
+          "report": true,
+          "estate": 6,
+          "faith": "Hearth"
+        },
+        "things": {
+          "lamp": {
+            "state": "cold",
+            "mark": "tarnished",
+            "age": 24
+          },
+          "letter": {
+            "state": "hidden",
+            "mark": "faded",
+            "age": 20
+          },
+          "answer": {
+            "state": "ready",
+            "mark": "yellow",
+            "age": 20
+          }
+        }
+      },
+      "lines": [
+        {
+          "source": "inventory",
+          "text": "I found the tarnished lamp.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "lamp",
+              "order": [
+                "det",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                32
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "tarnished",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "inventory",
+          "text": "I found Willem's faded letter.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "faded",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "inventory",
+          "text": "I found Rose's yellow answer.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "answer",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Rose's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "yellow",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "answers-20111108092643AAXe4lD_ans-0040",
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "source": "archive",
+          "text": "I thought that Willem had kept his promise.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "his",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "mercy",
+          "text": "I thought that Rose had forgiven Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "forgiven",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "punishment",
+          "text": "I wondered whether Rose had punished Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "punished",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own gesture",
+          "text": "I took Willem's faded letter from the drawer.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "took",
+              "order": [
+                "nsubj",
+                "@",
+                "obj",
+                "obl"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "faded",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "drawer",
+              "order": [
+                "case",
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+                8
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "from",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                9
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "punishment": 0.65585696250622,
+        "mercy": 0.7490748012969279,
+        "affection": 0.9247584967262411,
+        "doubt": 0.7490748560211927
+      }
+    },
+    "Corin Gannet": {
+      "packet": {
+        "role": "writer_heir",
+        "facts": {
+          "dispute": 0,
+          "report": null,
+          "estate": 4,
+          "faith": "River"
+        },
+        "things": {
+          "cup": {
+            "state": "shelf",
+            "mark": null,
+            "age": 24
+          },
+          "cloak": {
+            "state": "torn",
+            "mark": "patched",
+            "age": 24
+          }
+        }
+      },
+      "lines": [
+        {
+          "source": "inventory",
+          "text": "I found Willem's cup.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cup",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "inventory",
+          "text": "I found Willem's patched cloak.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "patched",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "punishment",
+          "text": "I wondered whether Rose had punished Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "punished",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "doubt",
+          "text": "I wondered whether Rose had doubted Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "doubted",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own gesture",
+          "text": "I mended Willem's patched cloak by the window.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "mended",
+              "order": [
+                "nsubj",
+                "@",
+                "obj",
+                "obl"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "patched",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "window",
+              "order": [
+                "case",
+                "det",
+                "@"
+              ],
+              "source": [
+                "reviews-117115-0009",
+                16
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "by",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+                7
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "punishment": 0.33968186158321756,
+        "mercy": 0.17788623595046638,
+        "affection": 0.9004587722714935,
+        "doubt": 0.43589697463268035
+      }
+    }
+  },
+  "early_discovery": {
+    "Rose Rillbank": {
+      "packet": {
+        "role": "reader",
+        "scenes": [
+          {
+            "year": 52,
+            "lines": [
+              "I loved you.",
+              "I opened the door."
+            ]
+          },
+          {
+            "year": 53,
+            "lines": [
+              "I followed the Hearth.",
+              "You followed the River.",
+              "I set your cup on the table."
+            ]
+          },
+          {
+            "year": 54,
+            "lines": [
+              "I fled.",
+              "I lit the lamp in the window."
+            ]
+          },
+          {
+            "year": 56,
+            "lines": [
+              "You sent me a letter.",
+              "I thought you had broken your promise.",
+              "I broke your seal."
+            ]
+          },
+          {
+            "year": 58,
+            "lines": [
+              "I learned that you had kept your promise.",
+              "I wore your cloak in the rain."
+            ]
+          },
+          {
+            "year": 74,
+            "lines": [
+              "You died.",
+              "I read your faded letter by the window."
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "source": 52,
+          "text": "I loved you."
+        },
+        {
+          "source": 52,
+          "text": "I opened the door."
+        },
+        {
+          "source": 53,
+          "text": "I followed the Hearth."
+        },
+        {
+          "source": 53,
+          "text": "You followed the River."
+        },
+        {
+          "source": 53,
+          "text": "I set your cup on the table."
+        },
+        {
+          "source": 54,
+          "text": "I fled."
+        },
+        {
+          "source": 54,
+          "text": "I lit the lamp in the window."
+        },
+        {
+          "source": 56,
+          "text": "You sent me a letter."
+        },
+        {
+          "source": 56,
+          "text": "I thought you had broken your promise."
+        },
+        {
+          "source": 56,
+          "text": "I broke your seal."
+        },
+        {
+          "source": 58,
+          "text": "I learned that you had kept your promise."
+        },
+        {
+          "source": 58,
+          "text": "I wore your cloak in the rain."
+        },
+        {
+          "source": 74,
+          "text": "You died."
+        },
+        {
+          "source": 74,
+          "text": "I read your faded letter by the window."
+        }
+      ]
+    },
+    "Willem Gannet": {
+      "packet": {
+        "role": "writer",
+        "facts": {
+          "punishment": false,
+          "forgiveness": false,
+          "kept": true,
+          "separation": true
+        },
+        "creeds": [
+          "Hearth",
+          "River"
+        ]
+      },
+      "lines": [
+        {
+          "source": "loan",
+          "text": "I lent you my cup.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "lent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cup",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "loan",
+          "text": "I lent you my cloak.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "lent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "creed",
+          "text": "You served the Hearth.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "served",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "Hearth",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "source": "creed",
+          "text": "I followed the River.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "followed",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "River",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                8
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "source": "departure",
+          "text": "You fled.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "fled",
+              "order": [
+                "nsubj",
+                "@"
+              ],
+              "source": [
+                "email-enronsent17_01-0048",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "source": "correspondence",
+          "text": "I sent you a letter.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "sent",
+              "order": [
+                "nsubj",
+                "@",
+                "iobj",
+                "obj"
+              ],
+              "source": [
+                "answers-20111108082831AAco5PI_ans-0028",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0021",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "det",
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_rigorousintuition_20060511134300_ENG_20060511_134300-0257",
+                21
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "a",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0002",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own promise",
+          "text": "I kept my promise.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "kept",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "my",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "source": "doubt",
+          "text": "I wondered whether you had doubted me.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "doubted",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "you",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                1
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "me",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0011",
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "doubt": 0.3700201279012038
+      }
+    },
+    "Mera Rillbank": {
+      "packet": {
+        "role": "reader_heir",
+        "facts": {
+          "dispute": 0,
+          "report": true,
+          "estate": 6,
+          "faith": "Hearth"
+        },
+        "things": {
+          "lamp": {
+            "state": "cold",
+            "mark": "tarnished",
+            "age": 24
+          },
+          "letter": {
+            "state": "open",
+            "mark": "faded",
+            "age": 20
+          },
+          "answer": {
+            "state": "blank",
+            "mark": "yellow",
+            "age": 20
+          }
+        }
+      },
+      "lines": [
+        {
+          "source": "inventory",
+          "text": "I found the tarnished lamp.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "lamp",
+              "order": [
+                "det",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+                32
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "tarnished",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "inventory",
+          "text": "I found Willem's faded letter.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "faded",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "archive",
+          "text": "I thought that Willem had kept his promise.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "thought",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "kept",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "that",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                6
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "promise",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "his",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "punishment",
+          "text": "I wondered whether Rose had punished Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "punished",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "doubt",
+          "text": "I wondered whether Rose had doubted Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "doubted",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own gesture",
+          "text": "I read Willem's faded letter by the window.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "read",
+              "order": [
+                "nsubj",
+                "@",
+                "obj",
+                "obl"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "letter",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "faded",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "window",
+              "order": [
+                "case",
+                "det",
+                "@"
+              ],
+              "source": [
+                "reviews-117115-0009",
+                16
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "by",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+                7
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "punishment": 6.087978582176272e-10,
+        "mercy": 0.029537492345906902,
+        "affection": 0.9499570104832076,
+        "doubt": 0.39699376693584415
+      }
+    },
+    "Corin Gannet": {
+      "packet": {
+        "role": "writer_heir",
+        "facts": {
+          "dispute": 0,
+          "report": null,
+          "estate": 6,
+          "faith": "River"
+        },
+        "things": {
+          "cup": {
+            "state": "shelf",
+            "mark": null,
+            "age": 24
+          },
+          "cloak": {
+            "state": "torn",
+            "mark": "worn",
+            "age": 24
+          }
+        }
+      },
+      "lines": [
+        {
+          "source": "inventory",
+          "text": "I found Willem's cup.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cup",
+              "order": [
+                "nmod:poss",
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "inventory",
+          "text": "I found Willem's worn cloak.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "found",
+              "order": [
+                "nsubj",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "worn",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "source": "punishment",
+          "text": "I wondered whether Rose had punished Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "punished",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "doubt",
+          "text": "I wondered whether Rose had doubted Willem.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "wondered",
+              "order": [
+                "nsubj",
+                "@",
+                "ccomp"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0012",
+                7
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "VBN",
+              "head": "doubted",
+              "order": [
+                "mark",
+                "nsubj",
+                "aux",
+                "@",
+                "obj"
+              ],
+              "source": [
+                "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0036",
+                24
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "whether",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_alaindewitt_20040929103700_ENG_20040929_103700-0069",
+                7
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Rose",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+                2
+              ]
+            },
+            {
+              "pos": "VBD",
+              "head": "had",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                8
+              ]
+            },
+            {
+              "pos": "NNP",
+              "head": "Willem",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0023",
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "source": "own gesture",
+          "text": "I mended Willem's worn cloak by the window.",
+          "trace": [
+            {
+              "pos": "VBD",
+              "head": "mended",
+              "order": [
+                "nsubj",
+                "@",
+                "obj",
+                "obl"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+                2
+              ]
+            },
+            {
+              "pos": "PRP",
+              "head": "I",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0003",
+                7
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "cloak",
+              "order": [
+                "nmod:poss",
+                "amod",
+                "@"
+              ],
+              "source": [
+                "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+                10
+              ]
+            },
+            {
+              "pos": "PRP$",
+              "head": "Willem's",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+                10
+              ]
+            },
+            {
+              "pos": "JJ",
+              "head": "worn",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                5
+              ]
+            },
+            {
+              "pos": "NN",
+              "head": "window",
+              "order": [
+                "case",
+                "det",
+                "@"
+              ],
+              "source": [
+                "reviews-117115-0009",
+                16
+              ]
+            },
+            {
+              "pos": "IN",
+              "head": "by",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+                7
+              ]
+            },
+            {
+              "pos": "DT",
+              "head": "the",
+              "order": [
+                "@"
+              ],
+              "source": [
+                "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "beliefs": {
+        "punishment": 0.24469547311679724,
+        "mercy": 0.1927247542258984,
+        "affection": 0.9260777291984721,
+        "doubt": 0.4803613499248847
+      }
+    }
+  }
+}
