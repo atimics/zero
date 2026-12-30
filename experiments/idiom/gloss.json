@@ -1,0 +1,194 @@
+[
+  {
+    "branch": "events",
+    "speaker": "Corin",
+    "day": 1,
+    "text": "The mercy won the youth.",
+    "generation": 8,
+    "depth": 8,
+    "uses": 622,
+    "parents": [
+      "Touch gave the youth."
+    ],
+    "baseline": [
+      0.5019175016530186,
+      0.2842378312395097,
+      0.20618991912924062,
+      0.9209704491124562
+    ],
+    "estimate": [
+      0.8454621609145682,
+      0.648913018887814,
+      0.436079304463014,
+      0.88493950376869
+    ]
+  },
+  {
+    "branch": "events",
+    "speaker": "Mera",
+    "day": 1,
+    "text": "The heat carried my fact.",
+    "generation": 7,
+    "depth": 7,
+    "uses": 3197,
+    "parents": [
+      "Its sleeping expected fact."
+    ],
+    "baseline": [
+      0.5019175016530186,
+      0.2842378312395097,
+      0.20618991912924062,
+      0.9209704491124562
+    ],
+    "estimate": [
+      0.99159333437826,
+      0.9907793250155419,
+      0.9904874661980526,
+      0.9457935946990806
+    ]
+  },
+  {
+    "branch": "events",
+    "speaker": "Mera",
+    "day": 2,
+    "text": "The secret turned the book.",
+    "generation": 5,
+    "depth": 4,
+    "uses": 6344,
+    "parents": [
+      "The history led your book."
+    ],
+    "baseline": [
+      0.5789074818167946,
+      0.3842734347184782,
+      0.6478759981689638,
+      0.6865571435837444
+    ],
+    "estimate": [
+      0.9992049858058215,
+      0.9988375206445284,
+      0.7754365185616783,
+      0.0012962060608881266
+    ]
+  },
+  {
+    "branch": "events",
+    "speaker": "Corin",
+    "day": 2,
+    "text": "Need kept her light.",
+    "generation": 7,
+    "depth": 7,
+    "uses": 3017,
+    "parents": [
+      "The harbour began the light."
+    ],
+    "baseline": [
+      0.444494176288083,
+      0.09414068460403845,
+      0.6168211179492393,
+      0.5105030262957123
+    ],
+    "estimate": [
+      0.9977992506158656,
+      0.00037295748274957457,
+      0.33483058878025457,
+      0.9980607581101183
+    ]
+  },
+  {
+    "branch": "early_discovery",
+    "speaker": "Corin",
+    "day": 1,
+    "text": "The eye closed taste.",
+    "generation": 7,
+    "depth": 7,
+    "uses": 5344,
+    "parents": [
+      "The front dropped the taste."
+    ],
+    "baseline": [
+      0.5019175016530186,
+      0.2842378312395097,
+      0.20618991912924062,
+      0.9209704491124562
+    ],
+    "estimate": [
+      0.13331273525389026,
+      0.0006368285987442338,
+      0.01931932020716036,
+      0.9596810390943521
+    ]
+  },
+  {
+    "branch": "early_discovery",
+    "speaker": "Mera",
+    "day": 1,
+    "text": "Your year bore safety.",
+    "generation": 8,
+    "depth": 8,
+    "uses": 2816,
+    "parents": [
+      "The year enjoyed the fact."
+    ],
+    "baseline": [
+      0.5019175016530186,
+      0.2842378312395097,
+      0.20618991912924062,
+      0.9209704491124562
+    ],
+    "estimate": [
+      0.4006446287198855,
+      0.0012061011226570425,
+      0.01961608169361771,
+      0.9745585733342821
+    ]
+  },
+  {
+    "branch": "early_discovery",
+    "speaker": "Mera",
+    "day": 2,
+    "text": "The plenty expected faith.",
+    "generation": 8,
+    "depth": 7,
+    "uses": 1064,
+    "parents": [
+      "The art left the faith."
+    ],
+    "baseline": [
+      0.5789074818167946,
+      0.3842734347184782,
+      0.6478759981689638,
+      0.6865571435837444
+    ],
+    "estimate": [
+      0.006456217269332282,
+      0.004285577338867787,
+      0.6961659033253043,
+      0.996504354761157
+    ]
+  },
+  {
+    "branch": "early_discovery",
+    "speaker": "Corin",
+    "day": 2,
+    "text": "Harbour carried your friend.",
+    "generation": 5,
+    "depth": 5,
+    "uses": 6729,
+    "parents": [
+      "The search sued my friend."
+    ],
+    "baseline": [
+      0.444494176288083,
+      0.09414068460403845,
+      0.6168211179492393,
+      0.5105030262957123
+    ],
+    "estimate": [
+      0.0007912668914785635,
+      0.0001675846632915682,
+      0.7519213549051164,
+      0.0009087726324801288
+    ]
+  }
+]

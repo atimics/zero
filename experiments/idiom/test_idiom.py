@@ -25,3 +25,16 @@ class Invention(unittest.TestCase):
         x[1]=0
         x[1,[0,1,2,7,8,9,13,14,15,16]]=1
         np.testing.assert_array_equal(*evidence95(x,1))
+
+    def test_ancestry(self):
+        here=Path(__file__).parent
+        text=(here/'first95.txt').read_text().splitlines()
+        entries=json.loads((here/'gloss.json').read_text())
+        self.assertEqual(len(entries),8)
+        self.assertEqual([x for x in text if x in old.BRANCHES],list(old.BRANCHES))
+        for e in entries:
+            self.assertIn(f"{e['day']} {e['speaker']} {e['text']}",text)
+            self.assertTrue(1<e['depth']<=e['generation']<=8)
+            self.assertTrue(e['parents'])
+            self.assertNotIn(e['text'],e['parents'])
+            self.assertTrue(all(0<=p<=1 for p in e['estimate']))
