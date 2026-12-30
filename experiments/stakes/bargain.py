@@ -1,5 +1,8 @@
 """Turn-taking between two privately informed heirs."""
-from learn import *
+import runpy
+from pathlib import Path
+_training=runpy.run_path(str(Path(__file__).with_name("learn.py")))
+globals().update({k:v for k,v in _training.items() if not k.startswith("_")})
 from meet import surface,pron,name,obj,clause,answer,exhibit,prepare
 from copy import deepcopy
 
