@@ -32,10 +32,10 @@ def test(v,r,path,base):
         b['bag']=[' '.join(b['final'])]*n
         b['empty']=['']*n
         b['reverse']=b['final'][:-1][::-1]+b['final'][-1:]
-    save(path/'heldout.json',books)
         # Remove the event lexicon to expose lexical shortcuts.
         terms={w for verbs,_ in LEX.values() for w in verbs.split()}|set(QUAL.values())
         b['masked']=[' '.join(w for w in split(l) if w not in terms) for l in b['final']]
+    save(path/"heldout.json",books)
     metrics={k:evaluate(r,books,k) for k in ('old','draft','final','reverse','bag','empty','masked')}
     seen=set()
     for name in ('inner','outside'):
