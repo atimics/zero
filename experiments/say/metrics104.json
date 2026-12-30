@@ -1,0 +1,10 @@
+{
+  "records": 128,
+  "food": 128,
+  "swapped": 128,
+  "differentFromLetter": 128,
+  "learnedOrder": 128,
+  "ablatedOrder": 0,
+  "distinct": 98,
+  "openings": 11
+}
