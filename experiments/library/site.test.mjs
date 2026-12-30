@@ -36,3 +36,9 @@ test('incoming and outgoing letters, thread and both histories',()=>{
  assert.notEqual(run(15,'my land').text,run(15,'my land',1).text)
  assert.match(run(15,'what did I ask?',0,[{prompt:'my tea'}]).text,/my tea/)
 })
+test('a name can be recalled only inside its conversation',()=>{
+ const b=data.lives[0][15],o=household(data,0,15,1)
+ const h=[{prompt:'Call me Lark'}]
+ assert.match(reply(data,b,o,'what is my name?',h).text,/Lark/)
+ assert.doesNotMatch(reply(data,b,o,'what is my name?').text,/Lark/)
+})

@@ -172,14 +172,32 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
  let text
  if(mode==='compose'||matches(words,'verse poem sing poetry sonnet compose'))text=compose(data,b,o,prompt,turn)
  else if(/(what did i (say|ask)|repeat my)/i.test(prompt))text=last?'You asked, “'+last.prompt+'”':'This is the first thing you have asked me.'
- else if(generic)text='I am '+b.author+'. '+memory(b,objects[0],words,turn)
+ else if(/what (?:is|'s) my name|who am i/i.test(prompt)){
+  const name=thread.slice().reverse().map(x=>x.prompt.match(/(?:my name is|call me) (\p{L}+)/iu)?.[1]).find(Boolean)
+  text=name?'You asked me to call you '+name+'.':'You have not told me your name.'
+ }else if(/(?:my name is|call me) (\p{L}+)/iu.test(prompt)){
+  const name=prompt.match(/(?:my name is|call me) (\p{L}+)/iu)[1]
+  text=name+'. I will remember that here. I am '+b.author+'.'
+ }else if(generic)text='I am '+b.author+'. '+memory(b,objects[0],words,turn)
  else if(matches(words,'breakfast ate eat supper meal lunch')){
   const meal=b.estate<6?'Bread and water.':b.dispute?'Bread dipped in milk.':'Oats with honey.'
-  text=meal+' '+memory(b,o,words,turn)
+  const guest=o.shared.find(t=>t.event.kind==='marriage')?.partner||o.shared[0]?.partner
+  const lost=guest&&b.history.some(e=>relates(e,b)===guest&&['war','exile','blood'].includes(e.kind))
+  text=meal+' '+(guest?'I used to share the '+o.id+' with '+first(guest)+'. ':'')+
+     (lost?'I still '+detail[o.id][1]+'.':memory(b,o,words,turn))
  }else if(heirloom&&!explicit) return {text:memory(b,heirloom,words,turn),id:heirloom.id}
  else if(explicit||matches(words,'miss remember memory ordinary important keep kept matter breakfast things objects'))text=memory(b,o,words,turn)
  else if(follow&&last){
   const prior=b.history.find(x=>x.year===last.year)||e
+  if(words.includes('why')&&o.shared.length){
+   const earliest=o.shared[0]
+   const event=earliest.event
+   const close=b.history.find(x=>relates(x,b)===earliest.partner&&x.kind==='love')
+   const far=b.history.find(x=>relates(x,b)===earliest.partner&&['war','blood','exile'].includes(x.kind))
+   const trace=[...new Set([close||event,far||o.shared.at(-1).event])].sort((a,c)=>a.year-c.year)
+   text=trace.map(x=>describe(x,b)).join(' ')+' The '+o.id+' is still here.'
+   return {text,id,year:event.year}
+  }
   const next=b.history.find(x=>x.year>prior.year&&relates(x,b)===relates(prior,b))
   if(next)return {text:'In year '+next.year+', '+describe(next,b),id,year:next.year}
   text=memory(b,o,words,turn)
