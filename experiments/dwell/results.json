@@ -1,0 +1,55 @@
+{
+  "lengths": {
+    "1": 42,
+    "2": 45,
+    "3": 21,
+    "4": 10,
+    "5": 4,
+    "6": 4,
+    "7": 2
+  },
+  "distinct": 61,
+  "changedWithoutLength": 41,
+  "known": {
+    "love": {
+      "asked": 124,
+      "silent": 63
+    },
+    "faith": {
+      "asked": 84,
+      "silent": 76
+    },
+    "marriage": {
+      "asked": 92,
+      "silent": 68
+    },
+    "trust": {
+      "asked": 59,
+      "silent": 0
+    },
+    "war": {
+      "asked": 52,
+      "silent": 3
+    },
+    "peace": {
+      "asked": 76,
+      "silent": 17
+    },
+    "doubt": {
+      "asked": 43,
+      "silent": 0
+    },
+    "blood": {
+      "asked": 38,
+      "silent": 11
+    },
+    "mercy": {
+      "asked": 28,
+      "silent": 28
+    },
+    "exile": {
+      "asked": 36,
+      "silent": 20
+    }
+  }
+}

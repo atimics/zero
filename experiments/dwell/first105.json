@@ -1,0 +1,18 @@
+[
+  {
+    "branch": 0,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "seed": 1,
+    "prompt": "What did you have for breakfast?",
+    "text": "I had bread and milk. I kept a chipped cup."
+  },
+  {
+    "branch": 1,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "seed": 1,
+    "prompt": "What did you have for breakfast?",
+    "text": "I had honey and oats. I kept a chipped cup."
+  }
+]

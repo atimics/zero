@@ -27,7 +27,9 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.reload()
     page.get_by_text('Tell me about the letter',exact=True).wait_for()
     page.on("dialog",lambda dialog: dialog.accept())
-    for case in json.loads(subprocess.check_output(['node','experiments/dwell/first.mjs'])):
+    cases=json.loads(Path('experiments/dwell/first105.json').read_text())
+    assert cases==json.loads(subprocess.check_output(['node','experiments/dwell/first.mjs']))
+    for case in cases:
         page.locator('#branch').select_option(index=case['branch'])
         page.locator('#clear').click()
         page.get_by_role('button',name=case['prompt'],exact=True).click()
