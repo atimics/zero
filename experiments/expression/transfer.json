@@ -1,0 +1,21 @@
+{
+ "test": {
+  "lines": 762,
+  "name_normalized_unseen": 639,
+  "fragments_3": 142,
+  "new_content_word": 748,
+  "shakespeare_references": 2323,
+  "fragments_2": 620,
+  "blake_references": 22,
+  "crowley_references": 83
+ },
+ "featured": {
+  "lines": 24,
+  "name_normalized_unseen": 13,
+  "fragments_2": 21,
+  "new_content_word": 24,
+  "shakespeare_references": 71,
+  "fragments_3": 3,
+  "crowley_references": 4
+ }
+}
