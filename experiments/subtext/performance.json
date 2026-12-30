@@ -1,0 +1,1466 @@
+{
+  "events": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "room": "kitchen",
+      "before": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "shut"
+      },
+      "lines": [
+        "I loved you.",
+        "I opened the door."
+      ],
+      "gesture": {
+        "verb": "opened",
+        "item": "door",
+        "result": "open",
+        "motive": "invite",
+        "prep": "",
+        "place": "",
+        "owner": "the",
+        "subject": "i"
+      },
+      "score": 0.8863921791008635,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "opened",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "door",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "answers-20111108100523AA1i7no_ans-0005",
+            32
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      }
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "room": "kitchen",
+      "before": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      },
+      "lines": [
+        "I followed the Hearth.",
+        "You followed the River.",
+        "I set your cup on the table."
+      ],
+      "gesture": {
+        "verb": "set",
+        "item": "cup",
+        "result": "table",
+        "motive": "invite",
+        "prep": "on",
+        "place": "table",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 0.7077635129541203,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "set",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cup",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "table",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-158335-0002",
+            35
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "on",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0013",
+            1
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      }
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "shut"
+      },
+      "lines": [
+        "I fled.",
+        "I lit the lamp in the window."
+      ],
+      "gesture": {
+        "verb": "lit",
+        "item": "lamp",
+        "result": "lit",
+        "motive": "invite",
+        "prep": "in",
+        "place": "window",
+        "owner": "the",
+        "subject": "i"
+      },
+      "score": 0.6176037055513149,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "lit",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "lamp",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            8
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut"
+      }
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "sealed",
+        "answer": "blank"
+      },
+      "lines": [
+        "You sent me a letter.",
+        "I thought you had broken your promise.",
+        "I broke your seal."
+      ],
+      "gesture": {
+        "verb": "broke",
+        "item": "seal",
+        "result": "open",
+        "motive": "seek",
+        "prep": "",
+        "place": "",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 1.598629834254707,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "broke",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "seal",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      }
+    },
+    {
+      "id": 43,
+      "year": 61,
+      "kind": "blood",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      },
+      "lines": [
+        "I hid your letter in the drawer."
+      ],
+      "gesture": {
+        "verb": "hid",
+        "item": "letter",
+        "result": "hidden",
+        "motive": "avoid",
+        "prep": "in",
+        "place": "drawer",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 0.5174500428220883,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "hid",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "drawer",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+            8
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "blank"
+      }
+    },
+    {
+      "id": 45,
+      "year": 63,
+      "kind": "secret",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "blank"
+      },
+      "lines": [
+        "I learned that you had kept your promise.",
+        "I remembered I punished you.",
+        "I began my answer."
+      ],
+      "gesture": {
+        "verb": "began",
+        "item": "answer",
+        "result": "draft",
+        "motive": "repair",
+        "prep": "",
+        "place": "",
+        "owner": "my",
+        "subject": "i"
+      },
+      "score": 3.600774836012898,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "began",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "answer",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "email-enronsent11_01-0096",
+            6
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "my",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+            3
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "draft"
+      }
+    },
+    {
+      "id": 46,
+      "year": 63,
+      "kind": "mercy",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "draft"
+      },
+      "lines": [
+        "I mended your cloak by the window."
+      ],
+      "gesture": {
+        "verb": "mended",
+        "item": "cloak",
+        "result": "whole",
+        "motive": "repair",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 3.5454218519631495,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "mended",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cloak",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "whole",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "draft"
+      }
+    },
+    {
+      "id": 51,
+      "year": 74,
+      "kind": "loss",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "whole",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "draft"
+      },
+      "lines": [
+        "You died.",
+        "I remembered I forgave you.",
+        "I finished my answer."
+      ],
+      "gesture": {
+        "verb": "finished",
+        "item": "answer",
+        "result": "ready",
+        "motive": "repair",
+        "prep": "",
+        "place": "",
+        "owner": "my",
+        "subject": "i"
+      },
+      "score": 1.9878437403806477,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "finished",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "answer",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "email-enronsent11_01-0096",
+            6
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "my",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+            3
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "whole",
+        "door": "shut",
+        "letter": "hidden",
+        "answer": "ready"
+      }
+    }
+  ],
+  "early_discovery": [
+    {
+      "id": 36,
+      "year": 52,
+      "kind": "love",
+      "room": "kitchen",
+      "before": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "shut"
+      },
+      "lines": [
+        "I loved you.",
+        "I opened the door."
+      ],
+      "gesture": {
+        "verb": "opened",
+        "item": "door",
+        "result": "open",
+        "motive": "invite",
+        "prep": "",
+        "place": "",
+        "owner": "the",
+        "subject": "i"
+      },
+      "score": 0.8863921791008635,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "opened",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "door",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "answers-20111108100523AA1i7no_ans-0005",
+            32
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      }
+    },
+    {
+      "id": 37,
+      "year": 53,
+      "kind": "faith",
+      "room": "kitchen",
+      "before": {
+        "cup": "shelf",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      },
+      "lines": [
+        "I followed the Hearth.",
+        "You followed the River.",
+        "I set your cup on the table."
+      ],
+      "gesture": {
+        "verb": "set",
+        "item": "cup",
+        "result": "table",
+        "motive": "invite",
+        "prep": "on",
+        "place": "table",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 0.7077635129541203,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "set",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cup",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "table",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-158335-0002",
+            35
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "on",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0013",
+            1
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "open"
+      }
+    },
+    {
+      "id": 39,
+      "year": 54,
+      "kind": "exile",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "cold",
+        "cloak": "torn",
+        "door": "shut"
+      },
+      "lines": [
+        "I fled.",
+        "I lit the lamp in the window."
+      ],
+      "gesture": {
+        "verb": "lit",
+        "item": "lamp",
+        "result": "lit",
+        "motive": "invite",
+        "prep": "in",
+        "place": "window",
+        "owner": "the",
+        "subject": "i"
+      },
+      "score": 0.6176037055513149,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "lit",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "lamp",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            8
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut"
+      }
+    },
+    {
+      "id": 41,
+      "year": 56,
+      "kind": "letter",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "sealed",
+        "answer": "blank"
+      },
+      "lines": [
+        "You sent me a letter.",
+        "I thought you had broken your promise.",
+        "I broke your seal."
+      ],
+      "gesture": {
+        "verb": "broke",
+        "item": "seal",
+        "result": "open",
+        "motive": "seek",
+        "prep": "",
+        "place": "",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 1.598629834254707,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "broke",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "seal",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      }
+    },
+    {
+      "id": 43,
+      "year": 58,
+      "kind": "secret",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      },
+      "lines": [
+        "I learned that you had kept your promise.",
+        "I read your letter by the window."
+      ],
+      "gesture": {
+        "verb": "read",
+        "item": "letter",
+        "result": "open",
+        "motive": "keep",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "score": 0.08773957445231195,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "read",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      }
+    },
+    {
+      "id": 47,
+      "year": 74,
+      "kind": "loss",
+      "room": "lodging",
+      "before": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      },
+      "lines": [
+        "You died.",
+        "Your cup stood on the table."
+      ],
+      "gesture": {
+        "verb": "stood",
+        "item": "cup",
+        "result": "table",
+        "motive": "wait",
+        "prep": "on",
+        "place": "table",
+        "owner": "your",
+        "subject": "item"
+      },
+      "score": 1.236888926057859,
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "stood",
+          "order": [
+            "nsubj",
+            "@",
+            "obl"
+          ],
+          "source": [
+            "weblog-blogspot.com_dakbangla_20041119231111_ENG_20041119_231111-0031",
+            2
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cup",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20040604210986_ENG_20040604_210986-0035",
+            5
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "table",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-158335-0002",
+            35
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "on",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0013",
+            1
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "after": {
+        "cup": "table",
+        "lamp": "lit",
+        "cloak": "torn",
+        "door": "shut",
+        "letter": "open",
+        "answer": "blank"
+      }
+    }
+  ]
+}
