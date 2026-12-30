@@ -1,0 +1,47 @@
+{
+  "writer doubt": {
+    "n": 3200,
+    "prior": 0.250048,
+    "evidence": 0.172326
+  },
+  "reader_heir punishment": {
+    "n": 2400,
+    "prior": 0.200312,
+    "evidence": 0.061479
+  },
+  "reader_heir mercy": {
+    "n": 2400,
+    "prior": 0.165902,
+    "evidence": 0.057386
+  },
+  "reader_heir affection": {
+    "n": 2400,
+    "prior": 0.077111,
+    "evidence": 0.065045
+  },
+  "reader_heir doubt": {
+    "n": 2400,
+    "prior": 0.250156,
+    "evidence": 0.221293
+  },
+  "writer_heir punishment": {
+    "n": 2400,
+    "prior": 0.200312,
+    "evidence": 0.144051
+  },
+  "writer_heir mercy": {
+    "n": 2400,
+    "prior": 0.165902,
+    "evidence": 0.144842
+  },
+  "writer_heir affection": {
+    "n": 2400,
+    "prior": 0.077111,
+    "evidence": 0.071789
+  },
+  "writer_heir doubt": {
+    "n": 2400,
+    "prior": 0.250156,
+    "evidence": 0.240009
+  }
+}
