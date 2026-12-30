@@ -3,7 +3,7 @@ import threading, tempfile, shutil
 from functools import partial
 from pathlib import Path
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     shutil.copytree('docs',Path(folder)/'zero')
@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.on('request',lambda req: errors.append(req.url) if not req.url.startswith(root) else None)
     page.goto(root)
-    page.wait_for_function("document.querySelector('#status').textContent.includes('Offline library ready')")
+    expect(page.locator('#status')).to_contain_text('Offline library ready',timeout=12000)
     page.context.set_offline(True)
     page.reload()
     page.locator('#prompt').fill('Tell me about the letter')
@@ -36,7 +36,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     assert page.locator('#people button').count()==4
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.locator('footer a').click()
-    page.wait_for_function("document.querySelector('#statusText').textContent.includes('awake')")
+    expect(page.locator('#statusText')).to_contain_text('awake',timeout=12000)
     assert not errors,errors
     print('Offline chat, history, verse, switching, mobile and classic WASM passed')
     browser.close()

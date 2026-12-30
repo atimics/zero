@@ -100,11 +100,11 @@ function memory(b,o,terms,turn){
   notes.push(o.mine.length?'I remember no one else there.':'I cannot place it in my own hands.')
   return notes.join(' ')
  }
- const e=rank(shared,x=>evidence(x.event,b,terms)+Number(danger.includes(x.event.kind))+.01*x.year).event
+ const e=rank(shared,x=>evidence(x.event,b,terms)+Number(kin.includes(x.event.kind))+.01*x.year).event
  const person=relates(e,b)
  const later=b.history.filter(x=>relates(x,b)===person&&x.year>e.year)
  const previous=b.history.filter(x=>relates(x,b)===person&&x.year<e.year)
- const change= later.find(x=>danger.includes(x.kind))||later.at(-1)||previous.find(x=>kin.includes(x.kind))
+ const change= later.find(x=>['war','blood','fire'].includes(x.kind))||later.at(-1)||previous.find(x=>kin.includes(x.kind))
  const ordered=[e,change].filter(Boolean).sort((a,c)=>a.year-c.year)
  notes.push(...ordered.map(x=>describe(x,b)))
  if(change && danger.includes(ordered[1].kind)&&kin.includes(ordered[0].kind))
@@ -131,7 +131,8 @@ function lineScore(data,e,b,l){
 export function compose(data,b,o,prompt,turn){
  const rng=random(b.author+prompt+turn+o.id),pick=a=>a[Math.floor(rng()*a.length)]
  const g=data.grammar,words=split(prompt),used=new Set()
- const candidates=g.imagery.filter(l=>split(l).some(w=>words.includes(w)&&w.length>3))
+ const relevant=new Set([...words.filter(w=>w.length>3 && !matches([w],'about write poem verse tell some from with make give please have this what')),o.id])
+ const candidates=g.imagery.filter(l=>split(l).some(w=>relevant.has(w)))
  const related=b.history.filter(e=>e.actor!==e.target)
  const focus=rank(related,e=>evidence(e,b,words)+3*Number(o.shared.some(t=>t.event===e)))
  const scenes=[...new Set([focus,...o.shared.map(t=>t.event),...related.slice(-2)])].filter(Boolean).slice(0,3)
@@ -148,8 +149,8 @@ export function compose(data,b,o,prompt,turn){
    const fragments=marks.map((m,i)=>i===site?part.join(' '):pick(j%3===1&&candidates.length?candidates:g.imagery))
    const line=cap(fragments.map((f,i)=>f+marks[i]).join(' '))
    const tokens=split(line)
-   let score=.55*lineScore(data,e,b,line)+rng()-.22*Math.abs(tokens.length-8)
-   for(const w of tokens)score+=.2*Math.log1p(lex[w]||0)+(w.length>3&&words.includes(w)?.5:0)
+   let score=-4*(fragments.length-new Set(fragments).size)+.55*lineScore(data,e,b,line)+rng()-.22*Math.abs(tokens.length-8)
+   for(const w of tokens)score+=.2*Math.log1p(lex[w]||0)+(relevant.has(w)?1.6:0)
    for(const f of fragments)if(used.has(f))score-=4
    variants.push({line,fragments,score})
   }
@@ -162,15 +163,20 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
  const words=split(prompt),last=thread.at(-1),turn=thread.length
  const explicit=names.find(id=>matches(words,cue[id]))
  const e=rank(b.history,e=>evidence(e,b,words)+e.year*.0001)
- const generic=matches(words,'hello hi hey greetings introduce')||/who are you/i.test(prompt)
+ const generic=matches(words,'hello hi hey greetings introduce')||/who are you\b/i.test(prompt)
  const follow=/^(why|how so|what (then|else|happened)|tell me more|and|again|when|what about (it|that))\b/i.test(prompt)
  const related=objects.find(x=>x.shared.some(t=>t.event===e))
  const id=explicit||(follow&&last?.id)||(evidence(e,b,words)>0&&related?.id)||objects[0].id
  const o=objects.find(x=>x.id===id)
+ const heirloom=objects.find(obj=>obj.owners.slice(0,-1).some(x=>words.includes(first(x).toLowerCase())))
  let text
  if(mode==='compose'||matches(words,'verse poem sing poetry sonnet compose'))text=compose(data,b,o,prompt,turn)
  else if(/(what did i (say|ask)|repeat my)/i.test(prompt))text=last?'You asked, “'+last.prompt+'”':'This is the first thing you have asked me.'
  else if(generic)text='I am '+b.author+'. '+memory(b,objects[0],words,turn)
+ else if(matches(words,'breakfast ate eat supper meal lunch')){
+  const meal=b.estate<6?'Bread and water.':b.dispute?'Bread dipped in milk.':'Oats with honey.'
+  text=meal+' '+memory(b,o,words,turn)
+ }else if(heirloom&&!explicit) return {text:memory(b,heirloom,words,turn),id:heirloom.id}
  else if(explicit||matches(words,'miss remember memory ordinary important keep kept matter breakfast things objects'))text=memory(b,o,words,turn)
  else if(follow&&last){
   const prior=b.history.find(x=>x.year===last.year)||e
@@ -181,8 +187,8 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
   const person=relates(e,b)
   const pair=b.history.filter(x=>relates(x,b)===person)
   text=describe(e,b)
-  const other=pair.find(x=>x!==e&&danger.includes(x.kind))||pair.find(x=>x!==e&&kin.includes(x.kind))
-  if(other)text+=' '+(other.year<e.year?'Before that, ':'Later, ')+describe(other,b)
+  const other=pair.find(x=>x!==e&&['war','blood','fire'].includes(x.kind))||pair.find(x=>x!==e&&kin.includes(x.kind))
+  if(other)text+=' '+'In year '+other.year+' — '+describe(other,b)
  }else if(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter')){
   text='I wrote for '+(b.role==='future'?'my unborn child':b.recipient)+'.\n\n'+b.final.slice(-2).join('\n')
  }else text='I cannot place that in my memories. Ask me about '+first(relates(b.history.find(x=>x.actor!==x.target),b))+' or the '+id+'.'
