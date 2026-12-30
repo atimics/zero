@@ -4,3 +4,35 @@ import fs from 'node:fs'
 test('ZERO browser runtimes are available', () => {
   for (const name of ['index.html','model.litq8','literary.wasm']) assert.ok(fs.statSync('docs/'+name).size)
 })
+import {household,reply,names,recall} from '../../docs/memory.mjs'
+const data=Object.fromEntries(['lives','reader','diction','grammar','weights'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
+test('all 32 records can talk and write from their own timeline',()=>{
+ for(const [branch,books] of data.lives.entries()){
+  assert.equal(books.length,16)
+  for(const [i,b] of books.entries()){
+   const items=household(data,branch,i,1)
+   assert.equal(items.length,7)
+   for(const o of items){
+    assert.ok(o.traces.every(t=>t.year<=b.year))
+    assert.ok(o.score>0 && o.score<1)
+    const msg=reply(data,b,items,'tell me about the '+o.id)
+    assert.equal(msg.id,o.id)
+    assert.doesNotMatch(msg.text,/undefined|NaN/)
+   }
+   const verse=reply(data,b,items,'the cup',[],'compose').text
+   assert.ok(verse.includes('\n'))
+   assert.doesNotMatch(verse,/undefined|NaN/)
+  }
+ }
+})
+test('same usage, absence can change recall',()=>{
+ const features={shared:.5,uses:.7,absence:0,inheritance:0,recency:.2,conflict:0}
+ assert.ok(recall(data.weights,{...features,absence:1})>recall(data.weights,features))
+})
+test('incoming and outgoing letters, thread and both histories',()=>{
+ const run=(i,p,t=0,h=[])=>reply(data,data.lives[t][i],household(data,t,i,1),p,h)
+ assert.match(run(15,'the letter').text,/I wrote to Maud/)
+ assert.match(run(12,'the letter').text,/Etta wrote to me/)
+ assert.notEqual(run(15,'my land').text,run(15,'my land',1).text)
+ assert.match(run(15,'what did I ask?',0,[{prompt:'my tea'}]).text,/my tea/)
+})

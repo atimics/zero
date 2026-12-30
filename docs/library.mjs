@@ -1,0 +1,132 @@
+import {household,reply,names,labels} from './memory.mjs'
+const $=id=>document.getElementById(id), key='zero.library.v1'
+const draw={
+ cup:'M4 11H24V17Q24 26 14 26T4 17Z M24 13Q34 11 29 19L24 21M3 28H27M10 8Q7 6 11 3M17 8Q20 5 16 2',
+ letter:'M3 7H29V25H3ZM3 7L16 18L29 7M3 25L12 15M29 25L20 15M13 17a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
+ cloak:'M10 8Q16-4 22 8L29 27Q21 31 16 26Q12 31 3 27ZM10 8Q16 14 22 8M16 12L12 27M16 12L20 27',
+ key:'M17 10a7 7 0 1 0-14 0a7 7 0 1 0 14 0M15 15L29 29M21 21L25 17M25 25L29 21M12 9a2 2 0 1 1-4 0a2 2 0 0 1 4 0',
+ comb:'M3 9Q16 3 29 9V14H3ZM4 14V24M7 14V25M10 14V24M13 14V25M16 14V24M19 14V25M22 14V24M25 14V25M28 14V24',
+ needle:'M3 29L23 5Q32-1 27 8ZM24 7Q11 5 9 11T17 20T28 28',
+ spoon:'M20 14C11 9 25-2 29 4S25 19 20 14L5 30Q0 31 3 27Z'
+}
+const node=(tag,text,cls)=>{let el=document.createElement(tag);el.textContent=text??'';if(cls)el.className=cls;return el}
+function button(label,fn,on=false){
+ const el=node('button',label,on?'on':'')
+ el.type='button';el.onclick=fn;el.setAttribute('aria-pressed',String(on));return el
+}
+let state={branch:0,index:15,seed:1,threads:{}},data,mode='chat',objects,selected,book
+const store=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{$('status').textContent='Storage unavailable. Chats are temporary.'}}
+const thread=()=>state.threads[[state.branch,state.index,state.seed,mode].join(':')]??=[]
+const get=async name=>{const res=await fetch('./'+name+'.json');if(!res.ok)throw Error(name);return res.json()}
+const ask=(prompt)=>{
+ if(!prompt.trim())return
+ const h=thread(),result=reply(data,book,objects,prompt.trim(),h,mode)
+ h.push({prompt:prompt.trim(),...result})
+ if(h.length>40)h.shift()
+ selected=result.id
+ $('prompt').value=''
+ store();conversation();inventory()
+}
+function choose(index){
+ state.index=index;book=data.lives[state.branch][index]
+ objects=household(data,state.branch,index,state.seed)
+ selected=thread().at(-1)?.id||objects[0].id
+ store();redraw()
+}
+function conversation(){
+ const log=$('messages'),name=book.author.split(' ')[0]
+ const writing=mode==='compose',reading=mode==='books'
+ $('name').textContent=book.author
+ $('role').textContent=(reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
+ $('clear').hidden=reading
+ document.querySelector('form').hidden=reading
+ $('prompt').placeholder=writing?'Give '+name+' an object or a subject…':'Ask '+name+' about a memory…'
+ const show=(by,text)=>{
+   const el=node('article')
+   el.append(node('small',by,'author'),document.createTextNode(text))
+   log.append(el)
+ }
+ log.replaceChildren()
+ if(reading){
+  show('For '+(book.role==='future'?'an unborn child':book.recipient),book.final.join('\n'))
+  log.append(node('small','ZERO 102 · Unedited first manuscript'))
+  return
+ }
+ const h=thread()
+ if(!h.length){
+   if(writing)show('A new manuscript','Choose a keepsake or name a subject. I will write from what I remember.')
+   else show(name,reply(data,book,objects,'hello').text)
+ }
+ for(const turn of h){log.append(node('article',turn.prompt,'mine'));show(name,turn.text)}
+ const partner=book.history.find(x=>x.actor!==x.target&&x.kind==='love')||book.history.find(x=>x.actor!==x.target)
+ const person=(partner.actor===book.author?partner.target:partner.actor).split(' ')[0]
+ const tips=writing?['A letter left unopened','Love after war','A chipped cup']:
+  [h.length?'What happened next?':'Who is '+person+'?','What did you have for breakfast?','The letter']
+ $('tips').replaceChildren(...tips.map(t=>button(t,()=>ask(t))))
+ log.scrollTop=log.scrollHeight
+}
+function inventory(){
+ $('items').replaceChildren(...names.map(id=>{
+  const el=button(id,()=>{selected=id;inventory()},selected===id)
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+  svg.setAttribute('viewBox','0 0 32 32')
+  const path=document.createElementNS(svg.namespaceURI,'path')
+  for(const [k,v] of Object.entries({d:draw[id],stroke:'currentColor','stroke-width':1.45,'stroke-linejoin':'round','stroke-linecap':'round',fill:'none'}))path.setAttribute(k,v)
+  svg.append(path);el.prepend(svg);return el
+ }))
+ const o=objects.find(x=>x.id===selected)
+ const rec=$('record')
+ rec.replaceChildren(node('h3',labels[o.id]),node('small','Recall score · '+Math.round(100*o.score)+'%'),
+   node('p',o.owners.join(' → ')),node('small',o.mine.length+' encounters · '+o.shared.length+' shared'))
+ for(const t of o.shared.slice(-3))rec.append(node('p','Year '+t.year+' · '+t.partner+' · '+t.event.kind))
+ rec.append(button((mode==='compose'?'Write about':'Ask about')+' the '+o.id+' →',()=>{
+   if(mode==='books')switchTo('chat')
+   ask((mode==='compose'?'Write about':'Tell me about')+' the '+o.id+'.')
+   if(innerWidth<1000)$('name').scrollIntoView({block:'start'})
+ }))
+}
+function redraw(){
+ const lives=data.lives[state.branch]
+ $('branch').selectedIndex=state.branch;$('date').textContent='Year '+book.year
+ $('ages').replaceChildren(...['I','II','III','IV'].map((n,i)=>{
+  const btn=button(n,()=>choose(i*4+state.index%4),Math.floor(state.index/4)===i)
+  btn.title='Year '+lives[i*4].year;return btn
+ }))
+ const group=lives.map((b,i)=>({b,i})).filter(x=>x.b.year===book.year)
+ $('people').replaceChildren(...group.map(({b,i})=>{
+  const el=button(b.author.split(' ')[0],()=>choose(i),state.index===i)
+  el.prepend(node('span',b.author[0],'avatar'));el.title=b.author;return el
+ }))
+ $('simulate').textContent='↻  Simulate keepsakes · '+state.seed
+ conversation();inventory()
+}
+function switchTo(next){
+ mode=next
+ for(const b of document.querySelectorAll('nav button')){
+  b.classList.toggle('on',b.dataset.mode===mode)
+  b.setAttribute('aria-pressed',String(b.dataset.mode===mode))
+ }
+ $('prompt').value='';redraw()
+}
+const dialog=document.querySelector('dialog')
+$('about').onclick=()=>dialog.showModal()
+$('close').onclick=()=>dialog.close()
+async function init(){
+ const files=['lives','diction','grammar','weights','reader']
+ data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
+ try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
+ $('branch').onchange=()=>{state.branch=$('branch').selectedIndex;choose(state.index)}
+ $('simulate').onclick=()=>{state.seed++;choose(state.index)}
+ $('clear').onclick=()=>{if(thread().length&&confirm('Clear this conversation on this device?')){thread().length=0;choose(state.index)}}
+ $('reset').onclick=()=>{if(confirm('Erase all Living Library chats and local simulations?')){state={index:15,branch:0,seed:1,threads:{}};choose(15)}}
+ for(const b of document.querySelectorAll('nav button'))b.onclick=()=>switchTo(b.dataset.mode)
+ document.querySelector('form').onsubmit=e=>{e.preventDefault();ask($('prompt').value)}
+ $('prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(e.target.value)}}
+ choose(state.index)
+ $('prompt').disabled=$('send').disabled=false
+ if('serviceWorker' in navigator){
+  try{await navigator.serviceWorker.register('./offline.js',{scope:'./'});await navigator.serviceWorker.ready
+  $('status').textContent='Offline library ready.'}catch{$('status').textContent='Offline cache unavailable.'}
+ }
+}
+init().catch(err=>{$('name').textContent='Could not open the library. Reload to try again.';console.error(err)})
