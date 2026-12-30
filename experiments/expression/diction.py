@@ -84,7 +84,10 @@ def acquire(books,tags):
             p=w.index(actor)+1
             while p<len(w) and 'RB' in tags.get(w[p],{}): p+=1
             if p==len(w): continue
-            prep=w[p+1] if p+1<len(w) and 'IN' in tags.get(w[p+1],{}) else ''
+            target=('me' if e['target']==b['author'] else 'you' if e['target']==b['recipient']
+                    else e['target'].split()[0].lower())
+            prep=next((x for x,y in zip(w[p+1:],w[p+2:]) if y==target and
+                       max(tags.get(x,{'?':1}),key=tags.get(x,{'?':1}).get) in ('IN','TO')),'')
             gov[e['kind']][(w[p],prep)]+=1
     return {k:[(w,prep,n) for (w,prep),n in c.most_common() if n>=max(c.values())*.15]
             for k,c in gov.items()}
@@ -95,7 +98,7 @@ def extract(rows,tags):
     seen=set()
     for words,side,work,no in rows:
         w=tuple(words)
-        if w in seen: continue
+        if w in seen or set(w)&{'not','never','nor',"ne'er","n't"}: continue
         seen.add(w)
         labels=[max(tags.get(x,{'?':1}),key=tags.get(x,{'?':1}).get) for x in w]
         sub=[j for j,x in enumerate(w) if x in SUB]
@@ -108,9 +111,32 @@ def extract(rows,tags):
                 if all(j in (a,b,v) or labels[j] in ('RB','CC','UH') for j in range(len(w))):
                     patterns.append((w,side,work,no,a,b,v))
         if len(w)<3 or set(w)&(SUB|OBJ|{'you','his','their','her','our','thine'}):continue
-        if labels[-1] not in ('NN','NNS','JJ','VBN','RB','VBG'): continue
+        if labels[-1] not in ('NN','NNS','JJ','VBN','VBG'): continue
+        if labels[0] in ('VB','VBD','VBP','VBZ','CC','MD'):continue
         if not any(t in ('NN','NNS') for t in labels):continue
         if not any(t in ('IN','DT','PRP$','VBP','VBD','VBZ','VBG','JJ') for t in labels):continue
         if any(x.endswith("'s") or x in ('which','who','that','what','where','why','if') for x in w):continue
         images.append((w,side,work,no))
     return patterns,images
+
+def arrangements():
+    """Empirical verse-line layouts. Store lengths, pauses and the role site only."""
+    layouts=[]
+    for name in ('shakespeare','blake','crowley'):
+        doc=(ROOT.parent/'corpus'/(name+'.txt')).read_text()
+        for i,line in enumerate(doc.splitlines(),1):
+            line=line.strip()
+            if not line or line.isupper() or '[' in line or len(line)>100:continue
+            chunks=re.split(r'([,;:!?—.]+)',line)
+            pauses=chunks[1::2]
+            groups=[split(s) for s in chunks[::2]]
+            if not groups[-1]: groups.pop()
+            if not groups or any(not g or len(g)>6 for g in groups):continue
+            if len(groups)>3 or sum(map(len,groups))>13:continue
+            sites=[j for j,g in enumerate(groups) if set(g)&SUB and set(g)&(OBJ|{'you'})]
+            if len(sites)!=1:continue
+            terminal=pauses[-1] if len(pauses)==len(groups) else ''
+            if terminal not in ('.','!','?'):continue
+            if any(p not in (',',';',':','—') for p in pauses[:-1]):continue
+            layouts.append([sites[0],list(map(len,groups)),pauses,name,i])
+    return layouts

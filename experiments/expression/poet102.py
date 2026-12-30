@@ -8,9 +8,13 @@ class Bard:
         self.gov=acquire(json.loads((base/'inner-books.json').read_text()),self.tags)
         rows=json.load(gzip.open(path/'phrases.gz'))
         self.patterns,self.images=extract(rows,self.tags)
+        self.layouts=arrangements()
+        self.short=set()
         self.deny=set()
         for name in ('shakespeare','crowley','blake'):
-            w=split((ROOT.parent/'corpus'/(name+'.txt')).read_text())
+            doc=(ROOT.parent/'corpus'/(name+'.txt')).read_text()
+            self.short.update(tuple(split(l)) for l in doc.splitlines() if len(l)<75)
+            w=split(doc)
             self.deny.update(zip(w,w[1:],w[2:],w[3:],w[4:]))
         self.learned=defaultdict(Counter)
         self.reader=None
@@ -35,6 +39,10 @@ class Bard:
             for e,line in zip(b['plan'],b['final']):
                 self.learned[e['kind']].update(w for w in split(line) if w in self.index)
 
+    @lru_cache(None)
+    def salient(self,k):
+        return [i for x,_ in self.associations[k].most_common(18) for i in self.index.get(x,())]
+
     def phrase(self,e,b,rng):
         k=e['kind']
         subject='i' if e['actor']==b['author'] else e['actor'].split()[0]
@@ -44,16 +52,16 @@ class Bard:
         out=list(w)
         verb,prep,_=rng.choice(self.gov[k])
         # A metaphorical reading can retain a literary predicate.
-        if rng.random()<.27 and ('VBD' in self.tags.get(w[v],{}) or
+        if e['actor']!=e['target'] and rng.random()<.32 and ('VBD' in self.tags.get(w[v],{}) or
                                  ('year' not in e and 'VB' in self.tags.get(w[v],{}))):
             verb,prep=w[v],''
         out[a]=subject
         out[v]=verb
         if e['actor']==e['target']:
-            nouns=[x for x in self.anchors[k] if 'NN' in self.tags.get(x,{})]
+            nouns=[x for x in self.anchors[k] if 'NN' in self.tags.get(x,{}) and x!=k]
             if nouns:
                 noun=max(nouns,key=self.anchors[k].get)
-                mods=[x for x,vv in self.anchors[k].items() if vv>.6 and x!=verb and
+                mods=[x for x,vv in self.anchors[k].items() if vv>.6 and x not in (verb,noun) and
                       ('JJ' in self.tags.get(x,{}) or x.endswith('ed'))]
                 out[t:t+1]=[rng.choice(mods),noun] if mods else [noun]
             else: del out[t]
@@ -64,29 +72,44 @@ class Bard:
     def pool(self,e,b,r,rng,exposure):
         k=e['kind']
         topic=self.associations[k]
-        relevant=[i for x,_ in topic.most_common(18) for i in self.index.get(x,())]
+        relevant=self.salient(k)
         options={}
-        for j in range(36):
+        for j in range(26):
             source=(exposure if j%3==1 else relevant if j%3==2 else None)
-            ix=rng.choice(source) if source else rng.randrange(len(self.images))
-            image,where,work,no=self.images[ix]
+            site,lengths,pauses,work,no=rng.choice(self.layouts)
+            trace=[[work,no]]
+            image=[]
+            parts=[]
+            matches=0
             clause,side,origin=self.phrase(e,b,rng)
             if not clause:continue
-            front=side=='end' if side!=where else rng.random()<.5
-            parts=(image,clause) if front else (clause,image)
+            for position in range(len(lengths)):
+                if position==site:
+                    part=clause
+                    trace.append(origin)
+                    where=side
+                else:
+                    ix=rng.choice(source) if source else rng.randrange(len(self.images))
+                    part,where,book,num=self.images[ix]
+                    trace.append([book,num])
+                    image.extend(part)
+                    source=None
+                parts.append(part)
+                matches+=int((where=='start')==(position==0))-.3*abs(len(part)-lengths[position])
             seq=[w.lower() for part in parts for w in part]
-            if banned(seq,self.deny):continue
+            if banned(seq,self.deny) or tuple(seq) in self.short:continue
             if len(set(seq))<len(seq)-1:continue
-            text=', '.join(' '.join('I' if x=='i' else x for x in p) for p in parts)
-            line=text[0].upper()+text[1:]+'.'
+            text=' '.join(' '.join('I' if x=='i' else x for x in p)+mark for p,mark in zip(parts,pauses))
+            line=text[0].upper()+text[1:]
             content=[x for x in image if x in self.index]
-            value=.48*(side!=where)+rng.random()*.92-.18*abs(meter(seq)-10)
-            value+=max((topic[x] for x in content),default=0)*1.15
-            value+=sum(.23*math.log1p(r.words[x]) for x in content)
+            value=.43*matches/len(parts)+rng.random()*.95-.16*abs(meter(seq)-10)
+            value+=max((topic[x] for x in content if x not in clause),default=0)*1.15
+            value+=sum(.34*math.log1p(r.words[x]) for x in content)
             value+=sum(.11*math.log1p(r.pairs[p]) for p in zip(image,image[1:]))
             value+=sum(.09*math.log1p(self.learned[k][x]) for x in content)
             value-=.55*int(len(set(seq))<len(seq))
-            options[line]=(value,[origin,[work,no]])
+            value-=.66*max(0,len(parts)-2)
+            options[line]=(value,trace)
         if not options: raise ValueError(k)
         return options
 
@@ -122,8 +145,8 @@ def generate(v,keys):
         for case,events in samples.history99(seed):
             for b in century(v,events,case)['books']:yield dict(seed=seed,**b)
 
-def train(base,path):
-    for name,offset in [('inner',0),('outer',32)]:
+def train(base,path,streams):
+    for name,offset in streams:
         v=Bard(base,path)
         v.training=True
         allbooks=[]
@@ -140,5 +163,5 @@ def train(base,path):
         (path/f'{name}-train.json').write_text(json.dumps(allbooks))
 
 if __name__=='__main__':
-    base,samples.weather,path=map(Path,sys.argv[1:])
-    train(base,path)
+    base,samples.weather,path=map(Path,sys.argv[1:4])
+    train(base,path,[(n,i) for n,i in [('inner',0),('outer',32)] if len(sys.argv)==4 or n==sys.argv[4]])
