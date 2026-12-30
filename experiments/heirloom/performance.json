@@ -1,0 +1,3228 @@
+{
+  "events": [
+    {
+      "year": 52,
+      "kind": "love",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I loved you.",
+        "I opened the door."
+      ],
+      "gesture": {
+        "verb": "opened",
+        "item": "door",
+        "result": "open",
+        "motive": "invite",
+        "prep": "",
+        "place": "",
+        "owner": "the",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "opened",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "door",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "answers-20111108100523AA1i7no_ans-0005",
+            32
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.7757060853994266,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 53,
+      "kind": "faith",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 1,
+          "wear": 0.006,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 1,
+          "wear": 0.036,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 1,
+          "wear": 0.018,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I followed the Hearth.",
+        "You followed the River.",
+        "I set your cup on the table."
+      ],
+      "gesture": {
+        "verb": "set",
+        "item": "cup",
+        "result": "table",
+        "motive": "invite",
+        "prep": "on",
+        "place": "table",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "set",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cup",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "table",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-158335-0002",
+            35
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "on",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0013",
+            1
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.635527568260608,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 1,
+          "wear": 0.031,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "table",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 1,
+          "wear": 0.036,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 1,
+          "wear": 0.018,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 54,
+      "kind": "exile",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 2,
+          "wear": 0.03706,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 2,
+          "wear": 0.072,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 2,
+          "wear": 0.036,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I fled.",
+        "I lit the lamp in the window."
+      ],
+      "gesture": {
+        "verb": "lit",
+        "item": "lamp",
+        "result": "lit",
+        "motive": "invite",
+        "prep": "in",
+        "place": "window",
+        "owner": "the",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "lit",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "lamp",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            8
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.4450828296932131,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 2,
+          "wear": 0.03706,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 2,
+          "wear": 0.072,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 2,
+          "wear": 0.061,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "lit",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 56,
+      "kind": "letter",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 4,
+          "wear": 0.04906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 4,
+          "wear": 0.144,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 4,
+          "wear": 0.097,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "sealed",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "You sent me a letter.",
+        "I thought you had broken your promise.",
+        "I broke your seal."
+      ],
+      "gesture": {
+        "verb": "broke",
+        "item": "seal",
+        "result": "open",
+        "motive": "seek",
+        "prep": "",
+        "place": "",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "broke",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "seal",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        }
+      ],
+      "score": 1.6520744850204703,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 4,
+          "wear": 0.04906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 4,
+          "wear": 0.144,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 4,
+          "wear": 0.097,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 0,
+          "wear": 0.025,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 61,
+      "kind": "blood",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 9,
+          "wear": 0.07906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 9,
+          "wear": 0.324,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 9,
+          "wear": 0.187,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 5,
+          "wear": 0.135,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 5,
+          "wear": 0.125,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I hid your letter in the drawer."
+      ],
+      "gesture": {
+        "verb": "hid",
+        "item": "letter",
+        "result": "hidden",
+        "motive": "avoid",
+        "prep": "in",
+        "place": "drawer",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "hid",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "drawer",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+            8
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.3138166581669515,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 9,
+          "wear": 0.07906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 9,
+          "wear": 0.324,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 9,
+          "wear": 0.187,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 5,
+          "wear": 0.16,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 5,
+          "wear": 0.125,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 63,
+      "kind": "secret",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 11,
+          "wear": 0.09106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 11,
+          "wear": 0.396,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 11,
+          "wear": 0.223,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 7,
+          "wear": 0.182,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 7,
+          "wear": 0.175,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I learned that you had kept your promise.",
+        "I remembered I punished you.",
+        "I began my answer."
+      ],
+      "gesture": {
+        "verb": "began",
+        "item": "answer",
+        "result": "draft",
+        "motive": "repair",
+        "prep": "",
+        "place": "",
+        "owner": "my",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "began",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "answer",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "email-enronsent11_01-0096",
+            6
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "my",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+            3
+          ]
+        }
+      ],
+      "score": 3.7499499429395473,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 11,
+          "wear": 0.09106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 11,
+          "wear": 0.396,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 11,
+          "wear": 0.223,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 7,
+          "wear": 0.182,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 7,
+          "wear": 0.2,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "draft",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 63,
+      "kind": "mercy",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 11,
+          "wear": 0.09106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 11,
+          "wear": 0.396,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 11,
+          "wear": 0.223,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 7,
+          "wear": 0.182,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 7,
+          "wear": 0.2,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "draft",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I finished my answer."
+      ],
+      "gesture": {
+        "verb": "finished",
+        "item": "answer",
+        "result": "ready",
+        "motive": "repair",
+        "prep": "",
+        "place": "",
+        "owner": "my",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "finished",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "answer",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "email-enronsent11_01-0096",
+            6
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "my",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0029",
+            3
+          ]
+        }
+      ],
+      "score": 3.2327926617281304,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 11,
+          "wear": 0.09106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 11,
+          "wear": 0.396,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 11,
+          "wear": 0.223,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 7,
+          "wear": 0.182,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 7,
+          "wear": 0.225,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 74,
+      "kind": "loss",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 22,
+          "wear": 0.15706,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 22,
+          "wear": 0.792,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 22,
+          "wear": 0.421,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 18,
+          "wear": 0.303,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 18,
+          "wear": 0.5,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "You died.",
+        "I remembered I forgave you.",
+        "I mended your worn cloak by the window."
+      ],
+      "gesture": {
+        "verb": "mended",
+        "item": "cloak",
+        "result": "whole",
+        "motive": "repair",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "mended",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cloak",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "worn",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 5.285461623139225,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 22,
+          "wear": 0.15706,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 22,
+          "wear": 0.452,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 1
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 22,
+          "wear": 0.421,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 18,
+          "wear": 0.303,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 18,
+          "wear": 0.5,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 76,
+      "kind": "legacy",
+      "person": "Mera Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.524,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 1
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.325,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.55,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "Mera took Willem's faded letter from the drawer."
+      ],
+      "gesture": {
+        "verb": "took",
+        "item": "letter",
+        "result": "open",
+        "motive": "seek",
+        "prep": "from",
+        "place": "drawer",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "took",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "NNP",
+          "head": "Mera",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+            2
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "Willem's",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            10
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "faded",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "drawer",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+            8
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "from",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            9
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.9028228117934475,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.524,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 1
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.35,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.55,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 76,
+      "kind": "legacy",
+      "person": "Corin Gannet",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.524,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "torn",
+          "repairs": 1
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.35,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.55,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "Corin mended Willem's patched cloak by the window."
+      ],
+      "gesture": {
+        "verb": "mended",
+        "item": "cloak",
+        "result": "whole",
+        "motive": "repair",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "mended",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "NNP",
+          "head": "Corin",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+            2
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cloak",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "Willem's",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            10
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "patched",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": -0.43652902639298985,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.184,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "whole",
+          "repairs": 2
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.35,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.55,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "ready",
+          "repairs": 0
+        }
+      }
+    }
+  ],
+  "early_discovery": [
+    {
+      "year": 52,
+      "kind": "love",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I loved you.",
+        "I opened the door."
+      ],
+      "gesture": {
+        "verb": "opened",
+        "item": "door",
+        "result": "open",
+        "motive": "invite",
+        "prep": "",
+        "place": "",
+        "owner": "the",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "opened",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "door",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "answers-20111108100523AA1i7no_ans-0005",
+            32
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.7757060853994266,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 53,
+      "kind": "faith",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 1,
+          "wear": 0.006,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 1,
+          "wear": 0.036,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 1,
+          "wear": 0.018,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I followed the Hearth.",
+        "You followed the River.",
+        "I set your cup on the table."
+      ],
+      "gesture": {
+        "verb": "set",
+        "item": "cup",
+        "result": "table",
+        "motive": "invite",
+        "prep": "on",
+        "place": "table",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "set",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cup",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "table",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-158335-0002",
+            35
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "on",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0013",
+            1
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.635527568260608,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 1,
+          "wear": 0.031,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "table",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 1,
+          "wear": 0.036,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 1,
+          "wear": 0.018,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 54,
+      "kind": "exile",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 2,
+          "wear": 0.03706,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 2,
+          "wear": 0.072,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 2,
+          "wear": 0.036,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I fled.",
+        "I lit the lamp in the window."
+      ],
+      "gesture": {
+        "verb": "lit",
+        "item": "lamp",
+        "result": "lit",
+        "motive": "invite",
+        "prep": "in",
+        "place": "window",
+        "owner": "the",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "lit",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "lamp",
+          "order": [
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            8
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.4450828296932131,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 2,
+          "wear": 0.03706,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 2,
+          "wear": 0.072,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 2,
+          "wear": 0.061,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "lit",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 56,
+      "kind": "letter",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 4,
+          "wear": 0.04906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 4,
+          "wear": 0.144,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 4,
+          "wear": 0.097,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "sealed",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "You sent me a letter.",
+        "I thought you had broken your promise.",
+        "I broke your seal."
+      ],
+      "gesture": {
+        "verb": "broke",
+        "item": "seal",
+        "result": "open",
+        "motive": "seek",
+        "prep": "",
+        "place": "",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "broke",
+          "order": [
+            "nsubj",
+            "@",
+            "obj"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0018",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "seal",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        }
+      ],
+      "score": 1.6520744850204703,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 4,
+          "wear": 0.04906,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 4,
+          "wear": 0.144,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 4,
+          "wear": 0.097,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 0,
+          "wear": 0.025,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 0,
+          "wear": 0.0,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 58,
+      "kind": "secret",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 6,
+          "wear": 0.06106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 6,
+          "wear": 0.216,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 6,
+          "wear": 0.133,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 2,
+          "wear": 0.069,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 2,
+          "wear": 0.05,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "I learned that you had kept your promise.",
+        "I wore your cloak in the rain."
+      ],
+      "gesture": {
+        "verb": "wore",
+        "item": "cloak",
+        "result": "whole",
+        "motive": "keep",
+        "prep": "in",
+        "place": "rain",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "wore",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cloak",
+          "order": [
+            "nmod:poss",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0039",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "rain",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+            8
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": -0.08618406314238064,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 6,
+          "wear": 0.06106,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 6,
+          "wear": 0.241,
+          "owner": "Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "whole",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 6,
+          "wear": 0.133,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 2,
+          "wear": 0.069,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 2,
+          "wear": 0.05,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 74,
+      "kind": "loss",
+      "person": "Rose Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 22,
+          "wear": 0.15706,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 22,
+          "wear": 0.817,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 22,
+          "wear": 0.421,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 18,
+          "wear": 0.421,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 18,
+          "wear": 0.45,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "You died.",
+        "I read your faded letter by the window."
+      ],
+      "gesture": {
+        "verb": "read",
+        "item": "letter",
+        "result": "open",
+        "motive": "keep",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "read",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "PRP",
+          "head": "i",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0009",
+            18
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "your",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            8
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "faded",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 2.7470019431218726,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 22,
+          "wear": 0.15706,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 22,
+          "wear": 0.817,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 22,
+          "wear": 0.421,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 18,
+          "wear": 0.446,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 18,
+          "wear": 0.45,
+          "owner": "Rose Rillbank",
+          "holder": "Rose Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 76,
+      "kind": "legacy",
+      "person": "Mera Rillbank",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.889,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.49,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "open",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.5,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "Mera hid Willem's faded letter in the drawer."
+      ],
+      "gesture": {
+        "verb": "hid",
+        "item": "letter",
+        "result": "hidden",
+        "motive": "avoid",
+        "prep": "in",
+        "place": "drawer",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "hid",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "NNP",
+          "head": "Mera",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+            2
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "letter",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "Willem's",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            10
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "faded",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "drawer",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0020",
+            8
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "in",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            19
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 0.7542881961445154,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.889,
+          "owner": "estate Willem Gannet",
+          "holder": "Rose Rillbank",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.515,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.5,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    },
+    {
+      "year": 76,
+      "kind": "legacy",
+      "person": "Corin Gannet",
+      "before": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.889,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "torn",
+          "repairs": 0
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.515,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.5,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      },
+      "lines": [
+        "Corin mended Willem's worn cloak by the window."
+      ],
+      "gesture": {
+        "verb": "mended",
+        "item": "cloak",
+        "result": "whole",
+        "motive": "repair",
+        "prep": "by",
+        "place": "window",
+        "owner": "your",
+        "subject": "i"
+      },
+      "trace": [
+        {
+          "pos": "VBD",
+          "head": "mended",
+          "order": [
+            "nsubj",
+            "@",
+            "obj",
+            "obl"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20030911085700_ENG_20030911_085700-0007",
+            2
+          ]
+        },
+        {
+          "pos": "NNP",
+          "head": "Corin",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0015",
+            2
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "cloak",
+          "order": [
+            "nmod:poss",
+            "amod",
+            "@"
+          ],
+          "source": [
+            "weblog-typepad.com_ripples_20040407125600_ENG_20040407_125600-0004",
+            10
+          ]
+        },
+        {
+          "pos": "PRP$",
+          "head": "Willem's",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0007",
+            10
+          ]
+        },
+        {
+          "pos": "JJ",
+          "head": "worn",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            5
+          ]
+        },
+        {
+          "pos": "NN",
+          "head": "window",
+          "order": [
+            "case",
+            "det",
+            "@"
+          ],
+          "source": [
+            "reviews-117115-0009",
+            16
+          ]
+        },
+        {
+          "pos": "IN",
+          "head": "by",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0004",
+            7
+          ]
+        },
+        {
+          "pos": "DT",
+          "head": "the",
+          "order": [
+            "@"
+          ],
+          "source": [
+            "weblog-juancole.com_juancole_20051126063000_ENG_20051126_063000-0001",
+            14
+          ]
+        }
+      ],
+      "score": 1.1054769377465565,
+      "after": {
+        "cup": {
+          "uid": "Willem Gannet:52:cup:0",
+          "age": 24,
+          "wear": 0.16906,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "shelf",
+          "repairs": 0
+        },
+        "cloak": {
+          "uid": "Willem Gannet:52:cloak:1",
+          "age": 24,
+          "wear": 0.549,
+          "owner": "Corin Gannet",
+          "holder": "Corin Gannet",
+          "state": "whole",
+          "repairs": 1
+        },
+        "lamp": {
+          "uid": "Rose Rillbank:52:lamp:2",
+          "age": 24,
+          "wear": 0.457,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "cold",
+          "repairs": 0
+        },
+        "letter": {
+          "uid": "Willem Gannet:56:letter:3",
+          "age": 20,
+          "wear": 0.515,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "hidden",
+          "repairs": 0
+        },
+        "answer": {
+          "uid": "Rose Rillbank:56:answer:4",
+          "age": 20,
+          "wear": 0.5,
+          "owner": "Mera Rillbank",
+          "holder": "Mera Rillbank",
+          "state": "blank",
+          "repairs": 0
+        }
+      }
+    }
+  ]
+}
