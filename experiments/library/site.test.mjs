@@ -5,7 +5,7 @@ test('ZERO browser runtimes are available', () => {
   for (const name of ['index.html','model.litq8','literary.wasm']) assert.ok(fs.statSync('docs/'+name).size)
 })
 import {household,reply,names,recall} from '../../docs/memory.mjs'
-const data=Object.fromEntries(['lives','reader','diction','grammar','weights'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
+const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
 test('all 32 records can talk and write from their own timeline',()=>{
  for(const [branch,books] of data.lives.entries()){
   assert.equal(books.length,16)

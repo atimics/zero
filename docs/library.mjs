@@ -54,7 +54,7 @@ function conversation(){
  }
  const h=thread()
  if(!h.length){
-   if(writing)show('A new manuscript','Choose a keepsake or name a subject. I will write from what I remember.')
+   if(writing)show('A new manuscript','Choose a keepsake or name a subject.')
    else show(name,reply(data,book,objects,'hello').text)
  }
  for(const turn of h){log.append(node('article',turn.prompt,'mine'));show(name,turn.text)}
@@ -112,7 +112,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader']
+ const files=['lives','diction','grammar','weights','reader','spoken','context']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('branch').onchange=()=>{state.branch=$('branch').selectedIndex;choose(state.index)}

@@ -1,6 +1,6 @@
 # ZERO: small language-model experiments
 
-[Open The Living Library](https://atimics.github.io/zero/) · [Local chat and training notes](experiments/library/README.md)
+[Open The Living Library](https://atimics.github.io/zero/) · [Household memory](experiments/library/README.md) · [Conversational model](experiments/say/README.md)
 
 Explore the [Gutenberg subword model card](docs/subword/MODEL_CARD.md) and
 [comparison demo](docs/subword/index.html). Run `python scripts/serve_subword_demo.py`

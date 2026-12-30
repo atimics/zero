@@ -1,3 +1,4 @@
+import {speak} from './say.mjs'
 // Inference is deterministic for a household, turn, voice and question.
 export const names = ['cup','letter','cloak','key','comb','needle','spoon']
 const split = s => s.toLowerCase().match(/[a-z]+(?:'[a-z]+)*/g) || []
@@ -19,32 +20,14 @@ const topics = {
  peace:'truce reconcile reconciled peace',trust:'trust believed believe',doubt:'distrust doubt doubted',
  letter:'write wrote sent letter read',estate:'inheritance inherit inherited family estate land dispute property'
 }
-const actions={love:'loved',war:'fought',marriage:'married',letter:'wrote to',peace:'made peace with',
-  blood:'wounded',mercy:'spared',faith:'differed in faith from',fire:'turned fire against',
-  trust:'believed',doubt:'doubted',exile:'went into exile',poor:'inherited very little land',
-  secure:'inherited land without a dispute',contested:'inherited disputed land'}
 export const labels={cup:'A chipped cup',letter:'A folded letter',cloak:'A wool cloak',
  key:'An iron key',comb:'A wooden comb',needle:'A bent needle',spoon:'A worn spoon'}
-const detail={
- cup:['turn the chip away from my mouth','set it by the other place at the table'],
- letter:['put my thumb on the fold','trace the strokes of the handwriting'],
- cloak:['fold the worn side inward','shake the rain from the hem'],
- key:['feel the teeth in my pocket','listen for the bolt in the door'],
- comb:['draw it through my hair','lift a strand from between the teeth'],
- needle:['hold the eye up to the light','pull the thread tight with my teeth'],
- spoon:['run a finger over the worn edge','hear it tap twice against the bowl']
-}
 function random(seed) {
  let n=2166136261
  for(const c of seed) n=Math.imul(n^c.charCodeAt(0),16777619)
  return ()=>((n=(Math.imul(n,1664525)+1013904223)>>>0)/4294967296)
 }
 function relates(e,b){return e.actor===b.author?e.target:e.actor}
-function describe(e,b){
- const subject=e.actor===b.author?'I':first(e.actor)
- const target=e.target===b.author?'me':first(e.target)
- return subject+' '+actions[e.kind]+(e.actor===e.target?'':' '+target)+'.'
-}
 export function recall(model,features){
  return 1/(1+Math.exp(-Object.entries(model.weights).reduce((s,[k,w])=>s+w*features[k],model.bias)))
 }
@@ -89,27 +72,6 @@ function evidence(e,b,terms){
  const other=first(relates(e,b)).toLowerCase()
  const k=['poor','secure','contested'].includes(e.kind)?'estate':e.kind
  return 4*Number(terms.includes(other))+7*Number(matches(terms,topics[k]||k))
-}
-function memory(b,o,terms,turn){
- const shared=o.shared,notes=[]
- const use=detail[o.id][turn%2]
- const past=o.owners.slice(0,-1)
- if(past.length)notes.push(first(past.at(-1))+' kept this '+o.id+' before me.')
- if(o.mine.length)notes.push('I '+use+'.')
- if(!shared.length){
-  notes.push(o.mine.length?'I remember no one else there.':'I cannot place it in my own hands.')
-  return notes.join(' ')
- }
- const e=rank(shared,x=>evidence(x.event,b,terms)+Number(kin.includes(x.event.kind))+.01*x.year).event
- const person=relates(e,b)
- const later=b.history.filter(x=>relates(x,b)===person&&x.year>e.year)
- const previous=b.history.filter(x=>relates(x,b)===person&&x.year<e.year)
- const change= later.find(x=>['war','blood','fire'].includes(x.kind))||later.at(-1)||previous.find(x=>kin.includes(x.kind))
- const ordered=[e,change].filter(Boolean).sort((a,c)=>a.year-c.year)
- notes.push(...ordered.map(x=>describe(x,b)))
- if(change && danger.includes(ordered[1].kind)&&kin.includes(ordered[0].kind))
-   notes.push('I still '+detail[o.id][(turn+1)%2]+'.')
- return notes.join(' ')
 }
 function lineScore(data,e,b,l){
  const w=split(l),R=data.reader
@@ -169,46 +131,19 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
  const id=explicit||(follow&&last?.id)||(evidence(e,b,words)>0&&related?.id)||objects[0].id
  const o=objects.find(x=>x.id===id)
  const heirloom=objects.find(obj=>obj.owners.slice(0,-1).some(x=>words.includes(first(x).toLowerCase())))
- let text
- if(mode==='compose'||matches(words,'verse poem sing poetry sonnet compose'))text=compose(data,b,o,prompt,turn)
- else if(/(what did i (say|ask)|repeat my)/i.test(prompt))text=last?'You asked, “'+last.prompt+'”':'This is the first thing you have asked me.'
- else if(/what (?:is|'s) my name|who am i/i.test(prompt)){
-  const name=thread.slice().reverse().map(x=>x.prompt.match(/(?:my name is|call me) (\p{L}+)/iu)?.[1]).find(Boolean)
-  text=name?'You asked me to call you '+name+'.':'You have not told me your name.'
- }else if(/(?:my name is|call me) (\p{L}+)/iu.test(prompt)){
-  const name=prompt.match(/(?:my name is|call me) (\p{L}+)/iu)[1]
-  text=name+'. I will remember that here. I am '+b.author+'.'
- }else if(generic)text='I am '+b.author+'. '+memory(b,objects[0],words,turn)
- else if(matches(words,'breakfast ate eat supper meal lunch')){
-  const meal=b.estate<6?'Bread and water.':b.dispute?'Bread dipped in milk.':'Oats with honey.'
-  const guest=o.shared.find(t=>t.event.kind==='marriage')?.partner||o.shared[0]?.partner
-  const lost=guest&&b.history.some(e=>relates(e,b)===guest&&['war','exile','blood'].includes(e.kind))
-  text=meal+' '+(guest?'I used to share the '+o.id+' with '+first(guest)+'. ':'')+
-     (lost?'I still '+detail[o.id][1]+'.':memory(b,o,words,turn))
- }else if(heirloom&&!explicit) return {text:memory(b,heirloom,words,turn),id:heirloom.id}
- else if(explicit||matches(words,'miss remember memory ordinary important keep kept matter breakfast things objects'))text=memory(b,o,words,turn)
- else if(follow&&last){
-  const prior=b.history.find(x=>x.year===last.year)||e
-  if(words.includes('why')&&o.shared.length){
-   const earliest=o.shared[0]
-   const event=earliest.event
-   const close=b.history.find(x=>relates(x,b)===earliest.partner&&x.kind==='love')
-   const far=b.history.find(x=>relates(x,b)===earliest.partner&&['war','blood','exile'].includes(x.kind))
-   const trace=[...new Set([close||event,far||o.shared.at(-1).event])].sort((a,c)=>a.year-c.year)
-   text=trace.map(x=>describe(x,b)).join(' ')+' The '+o.id+' is still here.'
-   return {text,id,year:event.year}
-  }
-  const next=b.history.find(x=>x.year>prior.year&&relates(x,b)===relates(prior,b))
-  if(next)return {text:'In year '+next.year+', '+describe(next,b),id,year:next.year}
-  text=memory(b,o,words,turn)
- }else if(evidence(e,b,words)){
-  const person=relates(e,b)
-  const pair=b.history.filter(x=>relates(x,b)===person)
-  text=describe(e,b)
-  const other=pair.find(x=>x!==e&&['war','blood','fire'].includes(x.kind))||pair.find(x=>x!==e&&kin.includes(x.kind))
-  if(other)text+=' '+'In year '+other.year+' — '+describe(other,b)
- }else if(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter')){
-  text='I wrote for '+(b.role==='future'?'my unborn child':b.recipient)+'.\n\n'+b.final.slice(-2).join('\n')
- }else text='I cannot place that in my memories. Ask me about '+first(relates(b.history.find(x=>x.actor!==x.target),b))+' or the '+id+'.'
- return {text,id,year:explicit?o.shared.at(-1)?.year:e.year}
+ if(mode==='compose'||matches(words,'verse poem sing poetry sonnet compose'))
+   return {text:compose(data,b,o,prompt,turn),id,year:e.year}
+ const identify=/(?:my name is|call me) (\p{L}+)/iu
+ const priorName=[{prompt},...thread.slice().reverse()].map(x=>x.prompt.match(identify)?.[1]).find(Boolean)
+ const identity=identify.test(prompt)||/what(?: is|'s) my name|who am i/i.test(prompt)
+ const echo=/(what did i (say|ask)|repeat my)/i.test(prompt)&&last?.prompt
+ const askMeal=matches(words,'breakfast ate eat supper meal lunch')
+ const matched=evidence(e,b,words)>0
+ const target=explicit||matched||follow?o:heirloom||o
+ const about=explicit&&!(matched&&e.kind==='letter'&&explicit==='letter')||
+    matches(words,'miss remember memory ordinary important keep kept matter things objects')
+ const recipient=!matched&&!explicit&&(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter'))
+ return speak(data,b,target,e,{askMeal,follow,previous:last,explicit:about,matched,greeting:generic,
+   heir:heirloom&&!matched&&!follow,priorName,echo,identity,recipient},
+   random(JSON.stringify([b.author,b.year,turn,prompt.toLowerCase()])))
 }
