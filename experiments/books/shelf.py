@@ -37,6 +37,14 @@ class Volume(Thing):
     leaves:list=field(default_factory=list)
     parent:str=None
     notes:list=field(default_factory=list)
+    author:str=None
+    lines:tuple=()
+    margins:list=field(default_factory=list)
+
+    def text(self,p):
+        if p not in self.leaves: raise ValueError('missing page')
+        return self.lines[p] if self.author else pages(self.title)[p]
+
     def mark(self):
         return 'frayed' if self.wear>=.28 else None
 
@@ -47,7 +55,9 @@ class Reader:
     pairs:Counter=field(default_factory=Counter)
     read:list=field(default_factory=list)
     def learn(self,b,p,t):
-        seq=tokens(b.title,p)
+        seq=list(tokens(b.title,p)) if not b.author else re.findall("[a-z]+",b.text(p).lower())
+        for _,_,leaf,line in b.margins:
+            if leaf==p: seq.extend(re.findall("[a-z]+",line.lower()))
         self.words.update(seq)
         self.pairs.update(zip(seq,seq[1:]))
         self.read.append((t,b.uid,p))
@@ -98,9 +108,29 @@ class Shelf:
         uid=f'vol-{len(self.books)}'
         b=Volume(uid,'book',self.t,who,who,title=title,leaves=leaves,
                  parent=source.uid if source else None)
+        if source:
+            b.author,b.lines=source.author,source.lines
+            b.margins=[note for note in source.margins if note[2] in leaves]
         self.books[uid]=b
         self.move(b,who,who,'copy' if source else 'bind')
         return b
+
+    def publish(self,who,lines):
+        if who not in self.active.values() or not lines: raise ValueError('no author or pages')
+        uid=f'vol-{len(self.books)}'
+        b=Volume(uid,'book',self.t,who,who,title=uid,author=who,lines=tuple(lines),
+                 leaves=list(range(len(lines))))
+        self.books[uid]=b
+        self.move(b,who,who,'publish')
+        return b
+
+    def annotate(self,who,b,p,line):
+        self.check(who,b)
+        if p not in b.leaves or not any(uid==b.uid and page==p
+                for _,uid,page in self.people[who].read):
+            raise ValueError('unread or missing page')
+        b.margins.append((self.t,who,p,line))
+        self.log.append((self.t,'annotate',who,b.uid,p,line))
 
     def check(self,who,b):
         if (self.books.get(b.uid) is not b or b.retired is not None or
@@ -130,8 +160,8 @@ class Shelf:
         self.log.append((self.t,'read',who,b.uid,p))
         if b.wear>=1: b.retired=self.t
 
-def replay(events,seed,until=76,access=True,lose_copies=False):
-    s=Shelf(access)
+def replay(events,seed,until=76,access=True,lose_copies=False,*,on_year=None,shelf=None):
+    s=Shelf(access) if shelf is None else shelf
     titles=list(WORKS)
     random.Random(seed).shuffle(titles)
     yearly=defaultdict(list)
@@ -187,4 +217,5 @@ def replay(events,seed,until=76,access=True,lose_copies=False):
                     if b.retired is None: s.read(who,b,p)
                 if access and b.retired is None:
                     b.notes.append((year,who,b.leaves[min(start+2,len(b.leaves)-1)]))
+        if on_year is not None: on_year(s,yearly[year])
     return s
