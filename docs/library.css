@@ -119,3 +119,14 @@ nav{gap:clamp(12px,2vw,30px)}
 .blind button,.folio>button{border:1px solid var(--teal);padding:8px 14px;border-radius:4px;font:500 13px system-ui}
 .blind button:hover,.folio>button:hover{background:var(--teal);color:white}
 .folio>button{margin-top:auto}
+.press-intro{margin-top:15px;font-style:italic;color:var(--dim)}
+.press .folio>small{margin-bottom:20px}
+.press .marginal{margin-top:auto;font:14px/1.8 system-ui;padding:13px 0}
+.press .marginal small,.press details small{margin:9px 0 6px;letter-spacing:1.3px}
+.press .folio details{margin-top:0}
+.reference{color:var(--rust);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ca9c86}
+.catalogue{display:flex;flex-wrap:wrap;gap:3px 14px}
+.withhold,.comparison{margin-top:18px}
+.withhold{padding:6px 12px;border:1px solid currentColor;border-radius:4px}
+@media(max-width:930px){.bar{flex-wrap:wrap;height:auto;padding-top:12px}nav{order:3;height:42px;width:100%;gap:0;justify-content:space-between}}
+@media(max-width:510px){nav{display:grid;grid-template-columns:repeat(4,1fr);height:76px}nav button{font-size:12px}}

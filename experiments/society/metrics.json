@@ -1,0 +1,33 @@
+{
+  "trainingPublications": 1024,
+  "trained": {
+    "texts": 256,
+    "events": 660,
+    "credit": 1.2513268993781361,
+    "trustPerText": 1.563909965538917,
+    "copies": 574,
+    "reconciliation": 190,
+    "suppressed": 5,
+    "descendantReadings": 889
+  },
+  "initial": {
+    "texts": 256,
+    "events": 637,
+    "credit": 1.136708310595888,
+    "trustPerText": 1.4039153126247648,
+    "copies": 527,
+    "reconciliation": 169,
+    "suppressed": 21,
+    "descendantReadings": 826
+  },
+  "shuffled": {
+    "texts": 256,
+    "events": 611,
+    "credit": 1.1165595723881714,
+    "trustPerText": 1.3097437968964132,
+    "copies": 503,
+    "reconciliation": 149,
+    "suppressed": 24,
+    "descendantReadings": 815
+  }
+}
