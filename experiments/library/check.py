@@ -66,6 +66,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=1280,height=720))
     page.locator('#branch').select_option(index=0)
     readings=json.loads(subprocess.check_output(['node','experiments/attention/first.mjs']))
+    assert readings==json.loads(Path("experiments/attention/first109.json").read_text())
     page.locator('[data-mode=notice]').click()
     for case in readings:
         page.locator('#branch').select_option(index=case['branch'])
