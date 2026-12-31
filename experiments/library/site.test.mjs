@@ -5,7 +5,7 @@ test('ZERO browser runtimes are available', () => {
   for (const name of ['index.html','model.litq8','literary.wasm']) assert.ok(fs.statSync('docs/'+name).size)
 })
 import {household,reply,names,recall} from '../../docs/memory.mjs'
-const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell','links','interior'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
+const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell','links','interior','prose'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
 test('all 32 records can talk and write from their own timeline',()=>{
  for(const [branch,books] of data.lives.entries()){
   assert.equal(books.length,16)
@@ -100,4 +100,23 @@ test('a guest must have attended, non-existent milk cannot be recalled',()=>{
    assert.ok(items.find(o=>o.id==='cup').days[guest.morning].present)
   }
  }
+})
+
+import {writePage} from '../../docs/page.mjs'
+test('page uses one absence with only earlier company and declines without absence',()=>{
+ const texts=new Set()
+ for(const books of data.lives)for(const b of books.slice(0,15)){
+  const days=encode(b,1,data.interior)
+  assert.equal(writePage(data,b,days.map(d=>({...d,lapse:false})),1),null)
+  const p=writePage(data,b,days,1)
+  if(!p){assert.ok(!days.some(d=>d.lapse));continue}
+  assert.ok(days[p.t].lapse&&!days[p.t].present)
+  for(const x of p.paragraphs){
+   if(x.section==='company')assert.ok(x.t<p.t&&days[x.t].present&&days[x.t].guest===days[p.t].guest)
+   else assert.equal(x.t,p.t)
+  }
+  assert.doesNotMatch(p.text,/undefined|NaN|null|\bknifes\b/)
+  texts.add(p.text)
+ }
+ assert.ok(texts.size>=8)
 })

@@ -1,0 +1,181 @@
+[
+  {
+    "branch": 0,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "listener": "visitor",
+    "seed": 1,
+    "t": 230,
+    "paragraphs": [
+      {
+        "section": "setting",
+        "t": 230,
+        "text": "I laid a second place opposite mine this morning. The other plate covered the knot in the wood, and I placed the other knife along the worn edge. I cut the bread in two. The first slice went to Maud’s place.",
+        "facts": [
+          "count",
+          "mark",
+          "alignment",
+          "division",
+          "portion"
+        ]
+      },
+      {
+        "section": "company",
+        "t": 146,
+        "text": "I remember one morning in March. Maud sat by the hearth. The thin light touched Maud’s hands across the table, and the milk was cool. I turned the cup in my hands and felt safe there.",
+        "facts": [
+          "memory",
+          "seat",
+          "sun",
+          "food",
+          "turn",
+          "safety"
+        ]
+      },
+      {
+        "section": "habit",
+        "t": 230,
+        "text": "We had shared this table for seventeen years, and Maud had fought me. On two other mornings, I had laid Maud’s place. My hand knew the distance across the table, and I drew back my hand. I listened for Maud’s step. My hands trembled over the table.",
+        "facts": [
+          "routine",
+          "history",
+          "frequency",
+          "habit",
+          "reach",
+          "listening",
+          "hands"
+        ]
+      },
+      {
+        "section": "waiting",
+        "t": 230,
+        "text": "Maud’s chair remained empty, and I waited for thirty-seven minutes. The latch clicked in the silence, and I looked up towards the door. No one came. The long shadow moved across Maud’s place.",
+        "facts": [
+          "return",
+          "duration",
+          "sound",
+          "startle",
+          "arrival",
+          "shadow"
+        ]
+      },
+      {
+        "section": "meal",
+        "t": 230,
+        "text": "I lifted the cup to my mouth. The rim felt smooth against my lip. By then, the milk had grown cold. A thin skin formed on the milk, and the bread was hard. I finished my slice alone.",
+        "facts": [
+          "contact",
+          "smooth",
+          "cooling",
+          "taste",
+          "texture",
+          "eating"
+        ]
+      },
+      {
+        "section": "clearing",
+        "t": 230,
+        "text": "I washed my knife. Maud’s knife remained clean. I put the clean knife back in the drawer and saved the other slice for Maud. A wet crescent marked Maud’s place, and I wiped the table with my sleeve. The knot appeared again.",
+        "facts": [
+          "wash",
+          "unused",
+          "dry",
+          "save",
+          "trace",
+          "wiping",
+          "mark"
+        ]
+      }
+    ],
+    "text": "I laid a second place opposite mine this morning. The other plate covered the knot in the wood, and I placed the other knife along the worn edge. I cut the bread in two. The first slice went to Maud’s place.\n\nI remember one morning in March. Maud sat by the hearth. The thin light touched Maud’s hands across the table, and the milk was cool. I turned the cup in my hands and felt safe there.\n\nWe had shared this table for seventeen years, and Maud had fought me. On two other mornings, I had laid Maud’s place. My hand knew the distance across the table, and I drew back my hand. I listened for Maud’s step. My hands trembled over the table.\n\nMaud’s chair remained empty, and I waited for thirty-seven minutes. The latch clicked in the silence, and I looked up towards the door. No one came. The long shadow moved across Maud’s place.\n\nI lifted the cup to my mouth. The rim felt smooth against my lip. By then, the milk had grown cold. A thin skin formed on the milk, and the bread was hard. I finished my slice alone.\n\nI washed my knife. Maud’s knife remained clean. I put the clean knife back in the drawer and saved the other slice for Maud. A wet crescent marked Maud’s place, and I wiped the table with my sleeve. The knot appeared again."
+  },
+  {
+    "branch": 1,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "listener": "visitor",
+    "seed": 1,
+    "t": 230,
+    "paragraphs": [
+      {
+        "section": "company",
+        "t": 146,
+        "text": "I remember one morning in March. Maud sat by the hearth, and the thin light reached Maud’s hands across the table. The oats were warm, and I turned the cup in my hands. I felt safe there.",
+        "facts": [
+          "memory",
+          "seat",
+          "sun",
+          "food",
+          "turn",
+          "safety"
+        ]
+      },
+      {
+        "section": "setting",
+        "t": 230,
+        "text": "I laid a second place opposite mine this morning. The other bowl hid the knot in the wood. I placed the other spoon along the worn edge and divided the oats in two. The first spoonful went to Maud’s place.",
+        "facts": [
+          "count",
+          "mark",
+          "alignment",
+          "division",
+          "portion"
+        ]
+      },
+      {
+        "section": "habit",
+        "t": 230,
+        "text": "We had shared this table for seventeen years, and Maud had fought me. On two other mornings, I had set Maud’s place. My hand knew the distance across the table. I drew back my hand and listened for Maud’s step.",
+        "facts": [
+          "routine",
+          "history",
+          "frequency",
+          "habit",
+          "reach",
+          "listening"
+        ]
+      },
+      {
+        "section": "waiting",
+        "t": 230,
+        "text": "Maud’s chair stood empty. I waited for thirty-seven minutes. The latch clicked in the silence. I looked up towards the door, but no one came. The long shadow crept across Maud’s place, and Maud’s spoonful lay untouched.",
+        "facts": [
+          "return",
+          "duration",
+          "sound",
+          "startle",
+          "arrival",
+          "shadow",
+          "untouched"
+        ]
+      },
+      {
+        "section": "meal",
+        "t": 230,
+        "text": "I raised the cup to my mouth. The rim felt smooth against my lip. By then, the oats were cool. The honey clung to the back of the spoon, and the oats had grown thick. I finished my share alone.",
+        "facts": [
+          "contact",
+          "smooth",
+          "cooling",
+          "taste",
+          "texture",
+          "eating"
+        ]
+      },
+      {
+        "section": "clearing",
+        "t": 230,
+        "text": "I rinsed my spoon, but Maud’s spoon remained clean. I put the clean spoon back in the drawer and moved Maud’s bowl. A wet crescent marked Maud’s place. The knot appeared again.",
+        "facts": [
+          "wash",
+          "unused",
+          "dry",
+          "lifting",
+          "trace",
+          "mark"
+        ]
+      }
+    ],
+    "text": "I remember one morning in March. Maud sat by the hearth, and the thin light reached Maud’s hands across the table. The oats were warm, and I turned the cup in my hands. I felt safe there.\n\nI laid a second place opposite mine this morning. The other bowl hid the knot in the wood. I placed the other spoon along the worn edge and divided the oats in two. The first spoonful went to Maud’s place.\n\nWe had shared this table for seventeen years, and Maud had fought me. On two other mornings, I had set Maud’s place. My hand knew the distance across the table. I drew back my hand and listened for Maud’s step.\n\nMaud’s chair stood empty. I waited for thirty-seven minutes. The latch clicked in the silence. I looked up towards the door, but no one came. The long shadow crept across Maud’s place, and Maud’s spoonful lay untouched.\n\nI raised the cup to my mouth. The rim felt smooth against my lip. By then, the oats were cool. The honey clung to the back of the spoon, and the oats had grown thick. I finished my share alone.\n\nI rinsed my spoon, but Maud’s spoon remained clean. I put the clean spoon back in the drawer and moved Maud’s bowl. A wet crescent marked Maud’s place. The knot appeared again."
+  }
+]
