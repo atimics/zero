@@ -1,0 +1,301 @@
+[
+  {
+    "branch": 0,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "listener": "visitor",
+    "seed": 1,
+    "t": 239,
+    "last": 225,
+    "depth": "page",
+    "object": "plate",
+    "count": 3840,
+    "trace": [
+      {
+        "object": "plate",
+        "once": 0.9918148580729574,
+        "often": 0.9538378445304015,
+        "depth": "page"
+      },
+      {
+        "object": "comb",
+        "once": 0.9911724113192714,
+        "often": 0.9483950619230797,
+        "depth": "page"
+      },
+      {
+        "object": "pillow",
+        "once": 0.9791794992676861,
+        "often": 0.8071245747208127,
+        "depth": "page"
+      },
+      {
+        "object": "cup",
+        "once": 0.9780398091807947,
+        "often": 0.8053080690315049,
+        "depth": "page"
+      },
+      {
+        "object": "book",
+        "once": 0.9419580262248902,
+        "often": 0.5994073049845141,
+        "depth": "page"
+      },
+      {
+        "object": "cloak",
+        "once": 0.9483584035492657,
+        "often": 0.5860383533228642,
+        "depth": "page"
+      },
+      {
+        "object": "knife",
+        "once": 0.9503417760476974,
+        "often": 0.5790339250345622,
+        "depth": "page"
+      },
+      {
+        "object": "needle",
+        "once": 0.9314289825006709,
+        "often": 0.4646053475421284,
+        "depth": "sentence"
+      },
+      {
+        "object": "pen",
+        "once": 0.9350867298416431,
+        "often": 0.43476887128766695,
+        "depth": "sentence"
+      },
+      {
+        "object": "candle",
+        "once": 0.8858990032102289,
+        "often": 0.2618551387195267,
+        "depth": "sentence"
+      }
+    ],
+    "paragraphs": [
+      {
+        "t": 14,
+        "text": "I remember one March, and we sat together. My plate was beside Maud’s plate, and the thin light lay across the oak table. I turned the cup in my hands. For seventeen years, we shared this table.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 225,
+        "text": "I remember one morning in October. Maud sat by the hearth and emptied the plate. I emptied mine and felt safe there. The glaze had grown dull with use.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 226,
+        "text": "I emptied my plate in November. Maud’s plate remained untouched, and I waited for five minutes.",
+        "facts": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "Maud had fought me. I remember the light in December. The thin light fell across the oak table, and the window stood open. I turned the cup in my hands and waited for thirty-eight minutes.",
+        "facts": [
+          "history",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "The milk was cold, and the bread was hard.",
+        "facts": [
+          "0",
+          "1"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "I used my comb. Maud’s comb was clean. I turned my pillow. Maud’s pillow remained smooth.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "I emptied my plate. My plate was empty. Maud’s plate was untouched. I knew its place on the table.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "text": "I remember one March, and we sat together. My plate was beside Maud’s plate, and the thin light lay across the oak table. I turned the cup in my hands. For seventeen years, we shared this table.\n\nI remember one morning in October. Maud sat by the hearth and emptied the plate. I emptied mine and felt safe there. The glaze had grown dull with use.\n\nI emptied my plate in November. Maud’s plate remained untouched, and I waited for five minutes.\n\nMaud had fought me. I remember the light in December. The thin light fell across the oak table, and the window stood open. I turned the cup in my hands and waited for thirty-eight minutes.\n\nThe milk was cold, and the bread was hard.\n\nI used my comb. Maud’s comb was clean. I turned my pillow. Maud’s pillow remained smooth.\n\nI emptied my plate. My plate was empty. Maud’s plate was untouched. I knew its place on the table."
+  },
+  {
+    "branch": 1,
+    "author": "Mera Rillbank",
+    "year": 95,
+    "listener": "visitor",
+    "seed": 1,
+    "t": 239,
+    "last": 225,
+    "depth": "page",
+    "object": "bowl",
+    "count": 3840,
+    "trace": [
+      {
+        "object": "bowl",
+        "once": 0.9918148580729574,
+        "often": 0.9538378445304015,
+        "depth": "page"
+      },
+      {
+        "object": "comb",
+        "once": 0.9911724113192714,
+        "often": 0.9483950619230797,
+        "depth": "page"
+      },
+      {
+        "object": "pillow",
+        "once": 0.9791794992676861,
+        "often": 0.8071245747208127,
+        "depth": "page"
+      },
+      {
+        "object": "cup",
+        "once": 0.9780398091807947,
+        "often": 0.8053080690315049,
+        "depth": "page"
+      },
+      {
+        "object": "book",
+        "once": 0.9419580262248902,
+        "often": 0.5994073049845141,
+        "depth": "page"
+      },
+      {
+        "object": "cloak",
+        "once": 0.9483584035492657,
+        "often": 0.5860383533228642,
+        "depth": "page"
+      },
+      {
+        "object": "spoon",
+        "once": 0.9503417760476974,
+        "often": 0.5790339250345622,
+        "depth": "page"
+      },
+      {
+        "object": "needle",
+        "once": 0.9314289825006709,
+        "often": 0.4646053475421284,
+        "depth": "sentence"
+      },
+      {
+        "object": "pen",
+        "once": 0.9350867298416431,
+        "often": 0.43476887128766695,
+        "depth": "sentence"
+      },
+      {
+        "object": "candle",
+        "once": 0.8858990032102289,
+        "often": 0.2618551387195267,
+        "depth": "sentence"
+      }
+    ],
+    "paragraphs": [
+      {
+        "t": 14,
+        "text": "I remember one March, and we sat together. My bowl was beside Maud’s bowl, and the thin light lay across the oak table. I turned the cup in my hands. For seventeen years, we shared this table.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 225,
+        "text": "I remember one morning in October. Maud sat by the hearth and emptied the bowl. I emptied mine and felt safe there. The glaze had grown dull with use.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 226,
+        "text": "I emptied my bowl in November. Maud’s bowl remained untouched, and I waited for five minutes.",
+        "facts": [
+          "0",
+          "1",
+          "2"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "Maud had fought me. I remember the light in December. The thin light fell across the oak table, and the window stood open. I turned the cup in my hands and waited for thirty-eight minutes.",
+        "facts": [
+          "history",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "The oats were cold and thick.",
+        "facts": [
+          "0"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "I used my comb. Maud’s comb remained clean, and I turned my pillow. Maud’s pillow was smooth.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "t": 239,
+        "text": "I emptied my bowl. My bowl was empty. Maud’s bowl was untouched. I knew its place on the table.",
+        "facts": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "text": "I remember one March, and we sat together. My bowl was beside Maud’s bowl, and the thin light lay across the oak table. I turned the cup in my hands. For seventeen years, we shared this table.\n\nI remember one morning in October. Maud sat by the hearth and emptied the bowl. I emptied mine and felt safe there. The glaze had grown dull with use.\n\nI emptied my bowl in November. Maud’s bowl remained untouched, and I waited for five minutes.\n\nMaud had fought me. I remember the light in December. The thin light fell across the oak table, and the window stood open. I turned the cup in my hands and waited for thirty-eight minutes.\n\nThe oats were cold and thick.\n\nI used my comb. Maud’s comb remained clean, and I turned my pillow. Maud’s pillow was smooth.\n\nI emptied my bowl. My bowl was empty. Maud’s bowl was untouched. I knew its place on the table."
+  }
+]

@@ -5,7 +5,7 @@ const first=s=>s.split(' ')[0]
 const months='January February March April May June July August September October November December'.split(' ')
 const units='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ')
 const tens='zero ten twenty thirty forty fifty sixty seventy eighty ninety'.split(' ')
-function number(n){
+export function number(n){
  if(n<20)return units[n]
  if(n>=100)return String(n)
  return tens[Math.floor(n/10)]+(n%10?'-'+units[n%10]:'')
@@ -145,7 +145,7 @@ function sample(row,rng,choices=Object.keys(row)){
  let n=rng()*w.reduce((a,b)=>a+b,0)
  return choices.find((k,i)=>(n-=w[i])<0)??choices[0]
 }
-function paragraph(data,g,rng,used){
+export function paragraph(data,g,rng,used){
  const m=data.prose
  const byKind=new Map()
  for(const item of g.items){

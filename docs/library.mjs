@@ -1,3 +1,4 @@
+import {notice} from './notice.mjs'
 import {writePage} from './page.mjs'
 import {audiences} from './say.mjs'
 import {household,reply,names,labels} from './memory.mjs'
@@ -18,7 +19,7 @@ function button(label,fn,on=false){
 }
 let state={branch:0,index:15,seed:1,threads:{}},data,mode='chat',objects,selected,book
 const store=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{$('status').textContent='Storage unavailable. Chats are temporary.'}}
-const audience=()=>mode==='chat'||mode==='page'?state.listener:'visitor'
+const audience=()=>['chat','page','notice'].includes(mode)?state.listener:'visitor'
 const thread=()=>{
  const id=[state.branch,state.index,state.seed,mode]
  if(audience()!=='visitor')id.push(audience())
@@ -43,9 +44,9 @@ function choose(index){
 }
 function conversation(){
  const log=$('messages'),name=book.author.split(' ')[0]
- const writing=mode==='compose',paging=mode==='page',reading=mode==='books'
+ const writing=mode==='compose',noticing=mode==='notice',paging=mode==='page'||noticing,reading=mode==='books'
  $('name').textContent=book.author
- $('role').textContent=(paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
+ $('role').textContent=(noticing?'What returns':paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
  $('clear').hidden=reading||paging
  document.querySelector('form').hidden=reading||paging
  $('prompt').placeholder=writing?'Give '+name+' an object or a subject…':'Ask '+name+' about a memory…'
@@ -59,6 +60,33 @@ function conversation(){
  log.classList.toggle('leaf',paging)
  if(paging){
   const days=objects.find(o=>o.id==='cup').days
+  if(noticing){
+   const picker=node('select'),out=node('div')
+   picker.setAttribute('aria-label','Choose a morning')
+   picker.add(new Option('Across twenty years','all'))
+   for(const day of days)picker.add(new Option('Year '+day.year+' · Month '+day.month,day.t))
+   function read(){
+    const at=picker.value==='all'?null:Number(picker.value)
+    const result=notice(data,book,days,state.seed,audience(),at)
+    out.replaceChildren()
+    if(!result||!result.text)out.append(node('small','[Silence]'))
+    if(!result)return
+    for(const p of result.paragraphs)out.append(node('p',p.text))
+    const note=node('details'),d=days[result.t]
+    note.append(node('summary','What drew attention · Year '+d.year+' · Month '+d.month))
+    note.append(node('div','Estimated chance of the same interruption on at least three of the next six mornings.'))
+    for(const r of result.trace)note.append(node('div',r.object+' · '+Math.round(100*r.often)+'% · '+r.depth))
+    const last=days[result.last]
+    note.append(node('div','Last shared use · Year '+last.year+' · Month '+last.month))
+    note.append(diary(days,result.t))
+    out.append(note)
+   }
+   picker.onchange=read
+   log.append(picker,out)
+   read()
+   log.scrollTop=0
+   return
+  }
   const page=writePage(data,book,days,state.seed,audience())
   if(!page)log.append(node('small','No remembered breakfast with an empty second place.'))
   else {
@@ -167,14 +195,14 @@ function inventory(){
  for(const t of o.shared.slice(-3))rec.append(node('p','Year '+t.year+' · '+t.partner+' · '+t.event.kind))
  if(o.days)rec.append(diary(o.days,thread().at(-1)?.morning??239))
  rec.append(button((mode==='compose'?'Write about':'Ask about')+' the '+o.id+' →',()=>{
-   if(mode==='books'||mode==='page')switchTo('chat')
+   if(['books','page','notice'].includes(mode))switchTo('chat')
    ask((mode==='compose'?'Write about':'Tell me about')+' the '+o.id+'.')
    if(innerWidth<1000)$('name').scrollIntoView({block:'start'})
  }))
 }
 function redraw(){
  const lives=data.lives[state.branch]
- $('audience').hidden=mode!=='chat'&&mode!=='page'
+ $('audience').hidden=!['chat','page','notice'].includes(mode)
  $('listener').replaceChildren(...audiences(book).map(id=>{
    const label=id==='visitor'?'A visitor':id==='child'?'A future child':id
    return new Option(label,id,false,id===state.listener)
@@ -204,7 +232,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose','attention']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('listener').onchange=()=>{
