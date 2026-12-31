@@ -1,0 +1,26 @@
+{
+  "trainingTexts": 120,
+  "first": {
+    "equal": false,
+    "overlap": 0.34782608695652173,
+    "guesses": [
+      1,
+      1
+    ]
+  },
+  "pairs": 24,
+  "tally": [
+    {
+      "correct": 23,
+      "ties": 0,
+      "accuracy": 0.9583333333333334
+    },
+    {
+      "correct": 23,
+      "ties": 0,
+      "accuracy": 0.9583333333333334
+    }
+  ],
+  "identical": 0,
+  "meanOverlap": 0.20837445633602247
+}
