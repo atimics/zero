@@ -139,3 +139,8 @@ nav{gap:clamp(12px,2vw,30px)}
 @media(max-width:1150px){nav{gap:9px}}
 @media(max-width:1000px){.bar{flex-wrap:wrap;height:auto;padding-top:12px}nav{order:3;height:42px;width:100%;gap:0;justify-content:space-between}}
 @media(max-width:570px){nav{display:grid;grid-template-columns:repeat(4,1fr);height:76px}nav button{font-size:12px}}
+.hatch-tabs{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 4px;font:500 14px system-ui}
+.hatch-tabs button{padding:5px 0;border-bottom:2px solid transparent}
+.hatch-tabs [aria-pressed=true]{color:var(--rust);border-color:currentColor}
+.hatch.folio,.hatch .folio{overflow-wrap:anywhere}
+@media(max-width:650px){nav{display:grid;grid-template-columns:repeat(3,1fr);height:102px;gap:0}nav button{font-size:12px}}

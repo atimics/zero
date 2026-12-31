@@ -64,7 +64,7 @@ function language(data,c,seed,author,nest){
  }
  return {actor:c.subject,words,nested:false}
 }
-function typeset(data,claims,seed,author,shelf){
+export function typeset(data,claims,seed,author,shelf){
  const pages=[],m=data.prose
  const style=shelf.reduce((n,p)=>n+(p.text.match(/, /g)??[]).length,0)/Math.max(1,shelf.length)
  let lines=[],prior='^'
@@ -94,7 +94,7 @@ function typeset(data,claims,seed,author,shelf){
  }
  return pages
 }
-function print(pages,skip){
+export function print(pages,skip){
  return pages.map(lines=>lines.map(group=>{
   const [a,b]=group.filter(x=>x.c!==skip)
   if(!a)return ''

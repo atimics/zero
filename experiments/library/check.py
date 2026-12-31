@@ -126,6 +126,21 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=375,height=812))
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.set_viewport_size(dict(width=1280,height=720))
+    hatch=json.loads(subprocess.check_output(['node','experiments/hatch/first.mjs']))
+    assert hatch==json.loads(Path('experiments/hatch/first113.json').read_text())
+    page.locator('[data-mode=hatch]').click()
+    for voice in ['dragon','ember','tide','goblin','notice']:
+        page.locator(f'.hatch-tabs button[value={voice}]').click()
+        for j,ed in enumerate(hatch):
+            leaf=page.locator('.hatch .folio').nth(j)
+            words=ed['notices'][15]['text'] if voice=='notice' else ed['years'][3]['texts'][voice]
+            assert leaf.locator('p').all_text_contents()==words.split('\n\n')
+            if voice=='notice':
+                leaf.locator('summary').click()
+                expect(leaf.locator('details')).to_contain_text(ed['years'][3]['state']['rescuer'])
+    page.set_viewport_size(dict(width=375,height=812))
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.set_viewport_size(dict(width=1280,height=720))
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3

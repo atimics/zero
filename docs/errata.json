@@ -1,0 +1,34 @@
+{
+  "model": {
+    "bias": 0.6127424420484184,
+    "cost": -0.9926873360751047,
+    "attested": 0.37709496107775164,
+    "undatedOnly": -1.558010014839356,
+    "agreement": 0.13846367442371454,
+    "split": -0.014876847378560692,
+    "official": -0.11128346561055924
+  },
+  "stats": {
+    "training": 612,
+    "trainable": 586,
+    "test": 315,
+    "available": {
+      "published": 309,
+      "accurate": 287,
+      "cost": 200.9724,
+      "utility": 64.0276
+    },
+    "learned": {
+      "published": 261,
+      "accurate": 256,
+      "cost": 159.5973,
+      "utility": 91.4027
+    },
+    "silent": {
+      "published": 0,
+      "accurate": 0,
+      "cost": 0,
+      "utility": 0
+    }
+  }
+}
