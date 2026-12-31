@@ -120,3 +120,39 @@ test('page uses one absence with only earlier company and declines without absen
  }
  assert.ok(texts.size>=8)
 })
+
+import {calendar,attend,forecast} from '../../docs/routines.mjs'
+import {notice} from '../../docs/notice.mjs'
+test('notice has no access to future recall, names or preferred objects',()=>{
+ data.attention=JSON.parse(fs.readFileSync('docs/attention.json'))
+ const b=data.lives[0][12],days=encode(b,1,data.interior)
+ const rows=[...calendar(b,days,1)]
+ const t=rows.findIndex((rs,i)=>i>20&&rs.filter(r=>r.broken).length>=2)
+ assert.ok(t>0)
+ const r=attend(data.attention,rows[t])
+ const cut=days.slice(0,t+1).map(d=>({...d,recall:null}))
+ assert.deepEqual(attend(data.attention,[...calendar(b,cut,1)].at(-1)),r)
+ const swapped=attend(data.attention,rows[t].map(row=>({...row,item:['x']})).reverse())
+ assert.deepEqual(swapped.map(x=>x.score),r.map(x=>x.score))
+ const a=r[0],z=r.at(-1)
+ assert.ok(a.score>z.score)
+ assert.equal(attend(data.attention,[{...a,x:z.x},{...z,x:a.x}])[0].id,z.id)
+ assert.equal(notice(data,b,days,1,'visitor',0),null)
+ assert.deepEqual(notice(data,b,days,1,'visitor',t),notice(data,b,cut,1,'visitor',t))
+ const depths=new Set()
+ for(const day of rows)for(const row of day)if(row.broken)depths.add(forecast(data.attention,row).depth)
+ assert.equal(depths.size,3)
+})
+test('notice carries the selected evidence into the prose',()=>{
+ data.attention=JSON.parse(fs.readFileSync('docs/attention.json'))
+ for(const books of data.lives)for(const b of books.slice(0,15)){
+  const days=encode(b,1,data.interior)
+  const page=notice(data,b,days,1)
+  if(!page)continue
+  assert.ok(page.last<page.t)
+  assert.ok(page.paragraphs.every(p=>p.t<=page.t))
+  if(page.depth==='silence')assert.equal(page.text,'')
+  else assert.ok(page.text.includes(page.object))
+  assert.doesNotMatch(page.text,/undefined|NaN|null/)
+ }
+})

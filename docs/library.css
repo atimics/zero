@@ -94,3 +94,8 @@ footer{flex-wrap:wrap;gap:10px}footer span{width:100%}.mobile{display:inline}
 .leaf p{max-width:62ch;margin:0 auto 1em}
 .leaf p:first-of-type::first-letter{float:left;color:var(--rust);font-size:3.2em;line-height:.95;padding:.04em .1em 0 0}
 @media(max-width:760px){nav{gap:0;justify-content:space-between}nav button{font-size:12px}}
+nav{gap:clamp(12px,2vw,30px)}
+.leaf details{border-top:1px solid var(--line);padding:12px 0;font:14px/1.65 system-ui;color:var(--teal)}
+.leaf details summary{cursor:pointer}
+.leaf details div:first-of-type{margin-bottom:.65rem}
+@media(max-width:760px){nav{gap:0}nav button{font-size:clamp(10px,3.1vw,13px)}}
