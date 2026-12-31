@@ -112,6 +112,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=1280,height=720))
     page.locator('#ages button').last.click()
     river=json.loads(subprocess.check_output(['node','experiments/river/first.mjs']))
+    assert river==[json.loads(Path(f"experiments/river/first112-{i}.json").read_text()) for i in range(2)]
     page.locator('[data-mode=river]').click()
     for j,edition in enumerate(river):
         leaf=page.locator('.river .folio').nth(j)
