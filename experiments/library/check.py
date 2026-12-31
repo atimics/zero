@@ -111,6 +111,21 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.set_viewport_size(dict(width=1280,height=720))
     page.locator('#ages button').last.click()
+    river=json.loads(subprocess.check_output(['node','experiments/river/first.mjs']))
+    assert river==[json.loads(Path(f"experiments/river/first112-{i}.json").read_text()) for i in range(2)]
+    page.locator('[data-mode=river]').click()
+    for j,edition in enumerate(river):
+        leaf=page.locator('.river .folio').nth(j)
+        w=edition['works'][15]
+        assert leaf.locator('p').all_text_contents()==w['text'].split('\n\n')
+        expect(leaf.locator('.reaction')).to_have_count(4)
+        leaf.locator('summary').first.click()
+        leaf.locator('select').select_option(index=1)
+        expect(leaf.locator('.audit')).to_contain_text(w['evidence'][1]['words'])
+        leaf.locator('summary').last.click()
+    page.set_viewport_size(dict(width=375,height=812))
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.set_viewport_size(dict(width=1280,height=720))
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3

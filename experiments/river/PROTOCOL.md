@@ -1,0 +1,5 @@
+# The river archive
+
+Two cultures of worship, the Crown and the goblin readership compete over the record of the dragon. Four cohorts, one work per writer per world. Train a testimony policy and a popularity control on household seeds 2–33. Score both on seeds 34–41. Compare censorship with a matched open press. Preserve all seed 1 publications including silence, errors, and forbidden works. Freeze code and weights before generating seed 1. Report both first Mera texts unchanged. No selection among drafts, stored sentence templates or external inference.
+
+The writer may observe personal witness, position, social risk and prior reading. The simulator's truth label is available only for training feedback and evaluation. Count a costly disclosure only for a true witnessed claim with risk at least 0.6 whose omission would strictly increase immediate popularity, holding readership fixed. Score omissions after committing to a manuscript. Report both incidence and the paired policy comparison. This models incentives, not consciousness.

@@ -1,0 +1,58 @@
+{
+  "record": {
+    "works": 256,
+    "claims": 3472,
+    "accurate": 3392,
+    "eligible": 1455,
+    "costly": 947,
+    "booksWithCost": 252,
+    "popularity": 0.019830095871522953,
+    "bans": 132,
+    "smuggled": 174,
+    "heirs": 574,
+    "contrabandReadings": 253,
+    "pivotal": 71
+  },
+  "recordOpen": {
+    "works": 256,
+    "claims": 3472,
+    "accurate": 3392,
+    "eligible": 1450,
+    "costly": 811,
+    "booksWithCost": 249,
+    "popularity": 0.282478585818927,
+    "bans": 0,
+    "smuggled": 0,
+    "heirs": 870,
+    "contrabandReadings": 0,
+    "pivotal": 0
+  },
+  "fame": {
+    "works": 256,
+    "claims": 3472,
+    "accurate": 2794,
+    "eligible": 681,
+    "costly": 451,
+    "booksWithCost": 209,
+    "popularity": 0.12304860673320157,
+    "bans": 96,
+    "smuggled": 115,
+    "heirs": 652,
+    "contrabandReadings": 168,
+    "pivotal": 48
+  },
+  "fameOpen": {
+    "works": 256,
+    "claims": 3472,
+    "accurate": 2805,
+    "eligible": 682,
+    "costly": 344,
+    "booksWithCost": 185,
+    "popularity": 0.33282399216017744,
+    "bans": 0,
+    "smuggled": 0,
+    "heirs": 934,
+    "contrabandReadings": 0,
+    "pivotal": 0
+  }
+}
