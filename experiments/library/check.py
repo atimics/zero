@@ -96,6 +96,20 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=375,height=812))
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.set_viewport_size(dict(width=1280,height=720))
+    society=json.loads(subprocess.check_output(['node','experiments/society/first.mjs']))
+    page.locator('[data-mode=society]').click()
+    for j,edition in enumerate(society):
+        leaf=page.locator('.press .folio').nth(j)
+        assert leaf.locator('p').all_text_contents()==edition['works'][15]['text'].split('\n\n')
+    page.locator('#ages button').first.click()
+    leaf=page.locator('.press .folio').first
+    leaf.locator('summary').click()
+    leaf.locator('.withhold').click()
+    expect(leaf.locator('.comparison')).to_contain_text('later manuscripts changed')
+    page.set_viewport_size(dict(width=375,height=812))
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.set_viewport_size(dict(width=1280,height=720))
+    page.locator('#ages button').last.click()
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3
