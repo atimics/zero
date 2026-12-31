@@ -97,6 +97,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.set_viewport_size(dict(width=1280,height=720))
     society=json.loads(subprocess.check_output(['node','experiments/society/first.mjs']))
+    assert society==json.loads(Path("experiments/society/first111.json").read_text())
     page.locator('[data-mode=society]').click()
     for j,edition in enumerate(society):
         leaf=page.locator('.press .folio').nth(j)

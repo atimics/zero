@@ -1,0 +1,3606 @@
+[
+  {
+    "branch": 0,
+    "seed": 1,
+    "works": [
+      {
+        "author": "Ansel Peverell",
+        "year": 20,
+        "text": "I wrote to Gillen in January. We shared the pillow. I remembered Gillen’s hands. The pillow was worn.\n\nThe seam needed mending. I saved the pillow. I mended the pillow.\n\nThe oats were warm. I set a second place. Gillen’s chair was empty.\n\nI unfolded the towel. I felt safe.",
+        "read": [],
+        "events": [
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.016739513182256527,
+            "before": 0.9832604868177435,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "reconcile",
+            "delta": 0.7937536348146386,
+            "before": -0.06563525377772748,
+            "after": 0.7281183810369111,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.783538502516384,
+            "before": -0.08471716793719679,
+            "after": 0.6988213345791873,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9914276340883653,
+        "citation": null,
+        "sources": [
+          [
+            60,
+            "letter"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            121,
+            "pillow"
+          ],
+          [
+            121,
+            "pillow"
+          ],
+          [
+            122,
+            "pillow"
+          ],
+          [
+            136,
+            "table"
+          ],
+          [
+            145,
+            "table"
+          ],
+          [
+            145,
+            "table"
+          ],
+          [
+            169,
+            "towel"
+          ],
+          [
+            175,
+            "table"
+          ]
+        ],
+        "descendants": 12,
+        "credit": 1.5514276340883653
+      },
+      {
+        "author": "Gillen Gannet",
+        "year": 20,
+        "text": "I trusted Ansel, and Ansel wrote to me. I mended the apron.\n\nThe quilt was worn five years later. I spread the quilt.\n\nWe shared the apron, and Ansel touched it. The oats were cold, and Ansel’s chair was empty. I felt safe.\n\nI avoided the apron. We shared the quilt, and Ansel touched it. The seam needed mending. I mended the quilt.",
+        "read": [
+          "Ansel Peverell"
+        ],
+        "events": [
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "copy",
+            "delta": 0.13492076227187288,
+            "before": 0.8650792377281271,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.9228889318415895,
+            "before": 0.07711106815841048,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.913538502516384,
+            "before": -0.04746348987333476,
+            "after": 0.8660750126430492,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9937344375077102,
+        "citation": null,
+        "sources": [
+          [
+            60,
+            "trust"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            80,
+            "apron"
+          ],
+          [
+            143,
+            "quilt"
+          ],
+          [
+            146,
+            "quilt"
+          ],
+          [
+            161,
+            "apron"
+          ],
+          [
+            161,
+            "apron"
+          ],
+          [
+            169,
+            "table"
+          ],
+          [
+            169,
+            "table"
+          ],
+          [
+            170,
+            "table"
+          ],
+          [
+            188,
+            "apron"
+          ],
+          [
+            193,
+            "quilt"
+          ],
+          [
+            193,
+            "quilt"
+          ],
+          [
+            204,
+            "quilt"
+          ],
+          [
+            205,
+            "quilt"
+          ]
+        ],
+        "descendants": 10,
+        "credit": 1.5537344375077102
+      },
+      {
+        "author": "Lyra Rillbank",
+        "year": 20,
+        "text": "We shared the towel. The oats were warm.\n\nWe shared the blanket. The wool felt rough. I set a second place. The towel was worn.\n\nI avoided the towel. I avoided the blanket. The oats were cool. I unfolded the towel.\n\nThe blanket lay in the chest, and I hid the blanket. I hid the towel.\n\nI mended the towel.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.8228035621903836,
+            "before": -0.07205837754998355,
+            "after": 0.7507451846404001,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "copy",
+            "delta": 0.7839741451945156,
+            "before": 0.21602585480548442,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "reconcile",
+            "delta": 0.9981783395205781,
+            "before": -0.3975770354627562,
+            "after": 0.600601304057822,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9981958530338698,
+        "citation": null,
+        "sources": [
+          [
+            19,
+            "towel"
+          ],
+          [
+            21,
+            "table"
+          ],
+          [
+            33,
+            "blanket"
+          ],
+          [
+            33,
+            "blanket"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            39,
+            "blanket"
+          ],
+          [
+            39,
+            "table"
+          ],
+          [
+            45,
+            "towel"
+          ],
+          [
+            45,
+            "blanket"
+          ],
+          [
+            45,
+            "blanket"
+          ],
+          [
+            48,
+            "towel"
+          ],
+          [
+            69,
+            "towel"
+          ]
+        ],
+        "descendants": 5,
+        "credit": 1.5581958530338698
+      },
+      {
+        "author": "Simon Longreckon",
+        "year": 20,
+        "text": "I felt safe. We shared the pillow. I remembered Lyra’s hands. Lyra touched the pillow.\n\nIn January, I unfolded the towel. I turned the pillow. The pillow was worn, and the towel was worn. I avoided the towel.\n\nThe towel lay in the chest. I hid the towel. I set a second place. I hid the pillow.\n\nThe oats were warm. I retrieved the towel.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Simon Longreckon",
+            "action": "lend",
+            "delta": 0.37104252799879756,
+            "before": -0.5825893094381129,
+            "after": -0.21154678143931538,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "copy",
+            "delta": 0.8212278232583776,
+            "before": 0.17877217674162238,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.8148046994861216,
+            "before": 0.18519530051387847,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.985709691858835,
+        "citation": null,
+        "sources": [
+          [
+            27,
+            "table"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            36,
+            "towel"
+          ],
+          [
+            37,
+            "pillow"
+          ],
+          [
+            38,
+            "pillow"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            41,
+            "towel"
+          ],
+          [
+            41,
+            "towel"
+          ],
+          [
+            41,
+            "table"
+          ],
+          [
+            42,
+            "pillow"
+          ],
+          [
+            42,
+            "table"
+          ],
+          [
+            77,
+            "towel"
+          ]
+        ],
+        "descendants": 6,
+        "credit": 1.545709691858835
+      },
+      {
+        "author": "Alma Peverell",
+        "year": 45,
+        "text": "We shared the pillow. I felt safe and set a second place. I turned the cup. I saved the pillow.\n\nI avoided the pillow. I missed Sera. The shawl was worn. I avoided the shawl.\n\nThe pillow lay in the chest. I hid the pillow.\n\nI retrieved the shawl. The fringe needed mending nine years later. I mended the shawl.\n\nSimon wrote of the pillow.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "copy",
+            "delta": 0.34231091831810767,
+            "before": 0.24129468544195865,
+            "after": 0.5836056037600663,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Sera Rillbank",
+            "action": "copy",
+            "delta": 0.9473185860970991,
+            "before": 0.042256794576533134,
+            "after": 0.9895753806736322,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "reconcile",
+            "delta": 1.0532859302964062,
+            "before": -0.053285930296406145,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9970150648905663,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            19,
+            "pillow"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            38,
+            "table"
+          ],
+          [
+            38,
+            "cup"
+          ],
+          [
+            40,
+            "pillow"
+          ],
+          [
+            41,
+            "pillow"
+          ],
+          [
+            41,
+            "pillow"
+          ],
+          [
+            42,
+            "shawl"
+          ],
+          [
+            42,
+            "shawl"
+          ],
+          [
+            45,
+            "pillow"
+          ],
+          [
+            45,
+            "pillow"
+          ],
+          [
+            75,
+            "shawl"
+          ],
+          [
+            186,
+            "shawl"
+          ],
+          [
+            187,
+            "shawl"
+          ],
+          [
+            239,
+            "pillow"
+          ]
+        ],
+        "descendants": 7,
+        "credit": 1.5570150648905665
+      },
+      {
+        "author": "Brin Gannet",
+        "year": 45,
+        "text": "Simon wrote of the pillow. Nell loved me.\n\nI hid the pillow six years later and retrieved it. The water was cold, and I set a second place. Nell’s chair was empty. I remembered Nell’s hands.\n\nWe shared the pillow. I avoided the blanket.\n\nWe shared the blanket, and the binding needed mending. I mended the blanket and retrieved it. I avoided the pillow.\n\nI gave away the pillow.",
+        "read": [
+          "Alma Peverell",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "copy",
+            "delta": 0,
+            "before": 1,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "reconcile",
+            "delta": 0.8513008842449635,
+            "before": -0.015383443306200206,
+            "after": 0.8359174409387633,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.8556714786941143,
+            "before": -0.03511416639201343,
+            "after": 0.8205573123021008,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9931549256118933,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            0,
+            "pillow"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            84,
+            "pillow"
+          ],
+          [
+            85,
+            "pillow"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            127,
+            "pillow"
+          ],
+          [
+            127,
+            "pillow"
+          ],
+          [
+            135,
+            "blanket"
+          ],
+          [
+            156,
+            "blanket"
+          ],
+          [
+            164,
+            "blanket"
+          ],
+          [
+            165,
+            "blanket"
+          ],
+          [
+            171,
+            "blanket"
+          ],
+          [
+            176,
+            "pillow"
+          ],
+          [
+            224,
+            "pillow"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.5531549256118935
+      },
+      {
+        "author": "Nell Longreckon",
+        "year": 45,
+        "text": "Simon wrote of the towel. I hid the towel, and the towel lay in the chest.\n\nI remembered Brin’s hands five years later. I avoided the towel.\n\nI set a second place. Brin’s chair was empty, and I felt safe.\n\nThe hem needed mending. I mended the towel.\n\nThe blanket was worn. I retrieved the blanket.\n\nWe shared the blanket, and I folded it.",
+        "read": [
+          "Alma Peverell",
+          "Brin Gannet",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "copy",
+            "delta": 0.15917676341848774,
+            "before": 0.8408232365815123,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "copy",
+            "delta": 0.8326371213700623,
+            "before": 0.16736287862993776,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.9206714786941143,
+            "before": -0.6483311808959581,
+            "after": 0.27234029779815616,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.988862171867699,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            29,
+            "towel"
+          ],
+          [
+            29,
+            "towel"
+          ],
+          [
+            98,
+            "towel"
+          ],
+          [
+            102,
+            "towel"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            124,
+            "table"
+          ],
+          [
+            148,
+            "towel"
+          ],
+          [
+            149,
+            "towel"
+          ],
+          [
+            180,
+            "blanket"
+          ],
+          [
+            191,
+            "blanket"
+          ],
+          [
+            215,
+            "blanket"
+          ],
+          [
+            219,
+            "blanket"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.548862171867699
+      },
+      {
+        "author": "Sera Rillbank",
+        "year": 45,
+        "text": "I inherited the family land. Nell fought me. I loved Alma.\n\nWe shared the brush in January. Alma touched the brush. I felt safe and set a second place. The oats were cold.\n\nThe brush was worn. I avoided the brush. The ribbon was worn, and I lost the ribbon.\n\nI trusted Alma. The handle needed mending, and I mended the brush.",
+        "read": [
+          "Alma Peverell",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Sera Rillbank",
+            "action": "copy",
+            "delta": 0.4545645963819698,
+            "before": 0.019891670250685257,
+            "after": 0.47445626663265505,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.6700572402542457,
+            "before": -0.44250515674138446,
+            "after": 0.22755208351286127,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "copy",
+            "delta": 0.7718182744458317,
+            "before": 0.2250031165126711,
+            "after": 0.9968213909585029,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9885010449276282,
+        "citation": null,
+        "sources": [
+          [
+            0,
+            "secure"
+          ],
+          [
+            12,
+            "war"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            24,
+            "brush"
+          ],
+          [
+            24,
+            "brush"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            50,
+            "brush"
+          ],
+          [
+            50,
+            "brush"
+          ],
+          [
+            61,
+            "ribbon"
+          ],
+          [
+            61,
+            "ribbon"
+          ],
+          [
+            120,
+            "trust"
+          ],
+          [
+            159,
+            "brush"
+          ],
+          [
+            160,
+            "brush"
+          ]
+        ],
+        "descendants": 6,
+        "credit": 1.5485010449276282
+      },
+      {
+        "author": "Rose Rillbank",
+        "year": 70,
+        "text": "The brush lay in the chest. Willem wrote to me, and I doubted Willem.\n\nI opened the chest and retrieved the brush. I remembered Willem’s hands twelve years later. We shared the towel, and I avoided it. I mended the towel.\n\nI used the brush. Lyra wrote of the towel. The wood felt warm.",
+        "read": [
+          "Alma Peverell",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Willem Gannet",
+            "year": 70,
+            "via": "Rose Rillbank",
+            "action": "lend",
+            "delta": 0.2862851456133648,
+            "before": 0.04251633277206124,
+            "after": 0.32880147838542606,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Vesper Peverell",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "reconcile",
+            "delta": 0.5910869540250859,
+            "before": -0.027700255229137837,
+            "after": 0.563386698795948,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Tobin Longreckon",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.7372920340750907,
+            "before": -1,
+            "after": -0.2627079659249093,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9798850006299399,
+        "citation": "Lyra Rillbank",
+        "sources": [
+          [
+            37,
+            "brush"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            60,
+            "doubt"
+          ],
+          [
+            78,
+            "brush"
+          ],
+          [
+            78,
+            "brush"
+          ],
+          [
+            223,
+            "towel"
+          ],
+          [
+            223,
+            "towel"
+          ],
+          [
+            226,
+            "towel"
+          ],
+          [
+            230,
+            "towel"
+          ],
+          [
+            238,
+            "brush"
+          ],
+          [
+            239,
+            "towel"
+          ],
+          [
+            239,
+            "brush"
+          ]
+        ],
+        "descendants": 3,
+        "credit": 1.39988500062994
+      },
+      {
+        "author": "Tobin Longreckon",
+        "year": 70,
+        "text": "Nell wrote of the towel. I married Vesper.\n\nWe shared the towel. Vesper touched the towel, while I remembered Vesper’s hands.\n\nI mended the pillow and saved it. The hem needed mending. I set a second place. I avoided the towel.\n\nThe chip caught my lip in May. I hid the pillow.\n\nI unfolded the towel. I made peace with Vesper.",
+        "read": [
+          "Rose Rillbank",
+          "Alma Peverell",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "9-0",
+            "author": "Tobin Longreckon",
+            "reader": "Vesper Peverell",
+            "year": 70,
+            "via": "Tobin Longreckon",
+            "action": "copy",
+            "delta": 0.2864289022722636,
+            "before": 0.7135710977277364,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "9-0",
+            "author": "Tobin Longreckon",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.7138085342119447,
+            "before": -1,
+            "after": -0.2861914657880553,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.8976987032078939,
+        "citation": "Nell Longreckon",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            36,
+            "marriage"
+          ],
+          [
+            68,
+            "towel"
+          ],
+          [
+            68,
+            "towel"
+          ],
+          [
+            68,
+            "towel"
+          ],
+          [
+            87,
+            "pillow"
+          ],
+          [
+            92,
+            "pillow"
+          ],
+          [
+            120,
+            "towel"
+          ],
+          [
+            121,
+            "table"
+          ],
+          [
+            123,
+            "towel"
+          ],
+          [
+            124,
+            "cup"
+          ],
+          [
+            129,
+            "pillow"
+          ],
+          [
+            155,
+            "towel"
+          ],
+          [
+            216,
+            "peace"
+          ]
+        ],
+        "descendants": 1,
+        "credit": 1.037698703207894
+      },
+      {
+        "author": "Vesper Peverell",
+        "year": 70,
+        "text": "Nell wrote of the towel. Tobin touched the towel. We shared the pillow, and Tobin touched it. I wrote to Tobin.\n\nI mended the towel. I turned the pillow. The towel was worn, and I avoided the towel.\n\nI hid the towel. I retrieved the pillow.\n\nI mended the pillow in August. I retrieved the towel.",
+        "read": [
+          "Rose Rillbank",
+          "Tobin Longreckon",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Tobin Longreckon",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.2748210360439679,
+            "before": 0.7251789639560321,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Willem Gannet",
+            "year": 70,
+            "via": "Tobin Longreckon",
+            "action": "reconcile",
+            "delta": 0.6927510963021777,
+            "before": -0.018670416022650897,
+            "after": 0.6740806802795268,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "read",
+            "delta": 0.7212224173754813,
+            "before": 0.2628807459631935,
+            "after": 0.9841031633386748,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9826326542082726,
+        "citation": "Nell Longreckon",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            49,
+            "towel"
+          ],
+          [
+            56,
+            "pillow"
+          ],
+          [
+            56,
+            "pillow"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            91,
+            "towel"
+          ],
+          [
+            122,
+            "pillow"
+          ],
+          [
+            123,
+            "towel"
+          ],
+          [
+            123,
+            "towel"
+          ],
+          [
+            139,
+            "towel"
+          ],
+          [
+            171,
+            "pillow"
+          ],
+          [
+            187,
+            "pillow"
+          ],
+          [
+            218,
+            "towel"
+          ]
+        ],
+        "descendants": 2,
+        "credit": 1.2626326542082726
+      },
+      {
+        "author": "Willem Gannet",
+        "year": 70,
+        "text": "I unfolded the towel in April. I avoided the towel. The towel was worn. I hid the towel.\n\nI hid the shawl. I retrieved the towel.\n\nI mended the towel. I retrieved the shawl.\n\nI wore the shawl. We shared the shawl, and the fringe needed mending.\n\nAnsel wrote of the towel.",
+        "read": [
+          "Rose Rillbank",
+          "Vesper Peverell",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "11-0",
+            "author": "Willem Gannet",
+            "reader": "Vesper Peverell",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "copy",
+            "delta": 0.7035388236772268,
+            "before": 0.29548130347859114,
+            "after": 0.9990201271558179,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "11-0",
+            "author": "Willem Gannet",
+            "reader": "Tobin Longreckon",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.9666967807943001,
+            "before": 0.03330321920569986,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "11-0",
+            "author": "Willem Gannet",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Tobin Longreckon",
+            "action": "copy",
+            "delta": 0.6629804224014404,
+            "before": 0.33701957759855955,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9952785927030384,
+        "citation": "Ansel Peverell",
+        "sources": [
+          [
+            39,
+            "towel"
+          ],
+          [
+            44,
+            "towel"
+          ],
+          [
+            44,
+            "towel"
+          ],
+          [
+            46,
+            "towel"
+          ],
+          [
+            48,
+            "shawl"
+          ],
+          [
+            110,
+            "towel"
+          ],
+          [
+            130,
+            "towel"
+          ],
+          [
+            145,
+            "shawl"
+          ],
+          [
+            205,
+            "shawl"
+          ],
+          [
+            215,
+            "shawl"
+          ],
+          [
+            217,
+            "shawl"
+          ],
+          [
+            239,
+            "towel"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.5552785927030386
+      },
+      {
+        "author": "Corin Gannet",
+        "year": 95,
+        "text": "I inherited little. Etta wrote to me five years later. I trusted Etta.\n\nI folded the blanket, and the blanket was worn. I hid the blanket.\n\nI retrieved the blanket. I mended the blanket.\n\nI avoided the pillow. The seam needed mending, and I mended the pillow.\n\nWe shared the blanket. I remembered Etta’s hands. We shared the pillow, and Etta touched it.\n\nAnsel wrote of the pillow.",
+        "read": [
+          "Willem Gannet",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Etta Peverell",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "copy",
+            "delta": 0.16461455835934335,
+            "before": 0.8353854416406566,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Etta Peverell",
+            "action": "reconcile",
+            "delta": 0.7430488120336085,
+            "before": -0.05976413641590625,
+            "after": 0.6832846756177022,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "read",
+            "delta": 0.42535244129868677,
+            "before": 0.028455934971570968,
+            "after": 0.4538083762702577,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9649357117516082,
+        "citation": "Ansel Peverell",
+        "sources": [
+          [
+            0,
+            "poor"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            60,
+            "trust"
+          ],
+          [
+            97,
+            "blanket"
+          ],
+          [
+            98,
+            "blanket"
+          ],
+          [
+            98,
+            "blanket"
+          ],
+          [
+            110,
+            "blanket"
+          ],
+          [
+            130,
+            "blanket"
+          ],
+          [
+            186,
+            "pillow"
+          ],
+          [
+            193,
+            "pillow"
+          ],
+          [
+            194,
+            "pillow"
+          ],
+          [
+            218,
+            "blanket"
+          ],
+          [
+            227,
+            "pillow"
+          ],
+          [
+            227,
+            "pillow"
+          ],
+          [
+            227,
+            "pillow"
+          ],
+          [
+            239,
+            "pillow"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9649357117516082
+      },
+      {
+        "author": "Etta Peverell",
+        "year": 95,
+        "text": "Corin loved me. The oats were warm, and I set a second place. Corin’s chair was empty. The oats were cool.\n\nI felt safe in January. I wrote to Corin.\n\nI wore the scarf. I carried the basket.\n\nWe shared the basket. Corin made peace with me. I mended the scarf.",
+        "read": [
+          "Corin Gannet",
+          "Rose Rillbank",
+          "Vesper Peverell",
+          "Willem Gannet",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Corin Gannet",
+            "year": 95,
+            "via": "Etta Peverell",
+            "action": "copy",
+            "delta": 0.028151475640543433,
+            "before": 0.9718485243594566,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "reconcile",
+            "delta": 0.8536283254305832,
+            "before": -0.022510458352044224,
+            "after": 0.831117867078539,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "reconcile",
+            "delta": 0.5603524412986868,
+            "before": -0.008797743092291057,
+            "after": 0.5515546982063957,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9816901188038176,
+        "citation": null,
+        "sources": [
+          [
+            12,
+            "love"
+          ],
+          [
+            30,
+            "table"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            36,
+            "table"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            97,
+            "scarf"
+          ],
+          [
+            102,
+            "basket"
+          ],
+          [
+            174,
+            "basket"
+          ],
+          [
+            216,
+            "peace"
+          ],
+          [
+            220,
+            "scarf"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9816901188038176
+      },
+      {
+        "author": "Maud Longreckon",
+        "year": 95,
+        "text": "I inherited disputed land. I loved Mera.\n\nI married Mera. Eight years later, I remembered Mera’s hands. I mended the blanket. I retrieved the brush.\n\nI mended the brush. I saved the blanket.\n\nWe shared the brush. Mera touched the brush.\n\nI folded the blanket, and the blanket was worn. I avoided the blanket. I used the brush. I hid the brush.\n\nNell wrote of the blanket.",
+        "read": [
+          "Corin Gannet",
+          "Etta Peverell",
+          "Rose Rillbank",
+          "Tobin Longreckon",
+          "Vesper Peverell",
+          "Willem Gannet",
+          "Alma Peverell",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "14-0",
+            "author": "Maud Longreckon",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Maud Longreckon",
+            "action": "copy",
+            "delta": 0.590299857868813,
+            "before": 0.03814655708442105,
+            "after": 0.6284464149532341,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.6752330486432264,
+        "citation": "Nell Longreckon",
+        "sources": [
+          [
+            0,
+            "contested"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            36,
+            "marriage"
+          ],
+          [
+            133,
+            "blanket"
+          ],
+          [
+            139,
+            "blanket"
+          ],
+          [
+            145,
+            "brush"
+          ],
+          [
+            169,
+            "brush"
+          ],
+          [
+            186,
+            "blanket"
+          ],
+          [
+            206,
+            "brush"
+          ],
+          [
+            206,
+            "brush"
+          ],
+          [
+            229,
+            "blanket"
+          ],
+          [
+            230,
+            "blanket"
+          ],
+          [
+            230,
+            "blanket"
+          ],
+          [
+            230,
+            "brush"
+          ],
+          [
+            235,
+            "brush"
+          ],
+          [
+            239,
+            "blanket"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.6752330486432264
+      },
+      {
+        "author": "Mera Rillbank",
+        "year": 95,
+        "text": "I wrote to Maud. We shared the pillow seven years later. I retrieved the pillow.\n\nI mended the towel. The seam needed mending. I mended the pillow. I hid the towel.\n\nWe shared the towel, and I unfolded it. I avoided the towel. I avoided the pillow, and the pillow was worn. Alma wrote of the pillow.",
+        "read": [
+          "Corin Gannet",
+          "Etta Peverell",
+          "Maud Longreckon",
+          "Rose Rillbank",
+          "Willem Gannet",
+          "Alma Peverell",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "copy",
+            "delta": 0.41255353593267496,
+            "before": 0.12798905366011748,
+            "after": 0.5405425895927924,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Corin Gannet",
+            "year": 95,
+            "via": "Maud Longreckon",
+            "action": "lend",
+            "delta": 0.7735553584573791,
+            "before": 0.22644464154262095,
+            "after": 1,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Etta Peverell",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "copy",
+            "delta": 0.7151802924927324,
+            "before": 0.2848197075072676,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9823723063670121,
+        "citation": "Alma Peverell",
+        "sources": [
+          [
+            60,
+            "letter"
+          ],
+          [
+            147,
+            "pillow"
+          ],
+          [
+            156,
+            "pillow"
+          ],
+          [
+            174,
+            "towel"
+          ],
+          [
+            206,
+            "pillow"
+          ],
+          [
+            207,
+            "pillow"
+          ],
+          [
+            208,
+            "towel"
+          ],
+          [
+            223,
+            "towel"
+          ],
+          [
+            228,
+            "towel"
+          ],
+          [
+            231,
+            "towel"
+          ],
+          [
+            233,
+            "pillow"
+          ],
+          [
+            233,
+            "pillow"
+          ],
+          [
+            239,
+            "pillow"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9823723063670121
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "seed": 1,
+    "works": [
+      {
+        "author": "Ansel Peverell",
+        "year": 20,
+        "text": "I wrote to Gillen in January. We shared the pillow. I remembered Gillen’s hands. The pillow was worn.\n\nThe seam needed mending. I saved the pillow. I mended the pillow.\n\nThe oats were warm. I set a second place. Gillen’s chair was empty.\n\nI unfolded the towel. I felt safe.",
+        "read": [],
+        "events": [
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.016739513182256527,
+            "before": 0.9832604868177435,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "reconcile",
+            "delta": 0.7937536348146386,
+            "before": -0.06563525377772748,
+            "after": 0.7281183810369111,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "0-0",
+            "author": "Ansel Peverell",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.783538502516384,
+            "before": -0.08471716793719679,
+            "after": 0.6988213345791873,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9914276340883653,
+        "citation": null,
+        "sources": [
+          [
+            60,
+            "letter"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            120,
+            "pillow"
+          ],
+          [
+            121,
+            "pillow"
+          ],
+          [
+            121,
+            "pillow"
+          ],
+          [
+            122,
+            "pillow"
+          ],
+          [
+            136,
+            "table"
+          ],
+          [
+            145,
+            "table"
+          ],
+          [
+            145,
+            "table"
+          ],
+          [
+            169,
+            "towel"
+          ],
+          [
+            175,
+            "table"
+          ]
+        ],
+        "descendants": 12,
+        "credit": 1.5514276340883653
+      },
+      {
+        "author": "Gillen Gannet",
+        "year": 20,
+        "text": "I trusted Ansel, and Ansel wrote to me. I mended the apron.\n\nThe quilt was worn five years later. I spread the quilt.\n\nWe shared the apron, and Ansel touched it. The oats were cold, and Ansel’s chair was empty. I felt safe.\n\nI avoided the apron. We shared the quilt, and Ansel touched it. The seam needed mending. I mended the quilt.",
+        "read": [
+          "Ansel Peverell"
+        ],
+        "events": [
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "copy",
+            "delta": 0.13492076227187288,
+            "before": 0.8650792377281271,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.9228889318415895,
+            "before": 0.07711106815841048,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "1-0",
+            "author": "Gillen Gannet",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.913538502516384,
+            "before": -0.04746348987333476,
+            "after": 0.8660750126430492,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9937344375077102,
+        "citation": null,
+        "sources": [
+          [
+            60,
+            "trust"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            80,
+            "apron"
+          ],
+          [
+            143,
+            "quilt"
+          ],
+          [
+            146,
+            "quilt"
+          ],
+          [
+            161,
+            "apron"
+          ],
+          [
+            161,
+            "apron"
+          ],
+          [
+            169,
+            "table"
+          ],
+          [
+            169,
+            "table"
+          ],
+          [
+            170,
+            "table"
+          ],
+          [
+            188,
+            "apron"
+          ],
+          [
+            193,
+            "quilt"
+          ],
+          [
+            193,
+            "quilt"
+          ],
+          [
+            204,
+            "quilt"
+          ],
+          [
+            205,
+            "quilt"
+          ]
+        ],
+        "descendants": 10,
+        "credit": 1.5537344375077102
+      },
+      {
+        "author": "Lyra Rillbank",
+        "year": 20,
+        "text": "We shared the towel. The oats were warm.\n\nWe shared the blanket. The wool felt rough. I set a second place. The towel was worn.\n\nI avoided the towel. I avoided the blanket. The oats were cool. I unfolded the towel.\n\nThe blanket lay in the chest, and I hid the blanket. I hid the towel.\n\nI mended the towel.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "reconcile",
+            "delta": 0.8228035621903836,
+            "before": -0.07205837754998355,
+            "after": 0.7507451846404001,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Gillen Gannet",
+            "action": "copy",
+            "delta": 0.7839741451945156,
+            "before": 0.21602585480548442,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "2-0",
+            "author": "Lyra Rillbank",
+            "reader": "Simon Longreckon",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "reconcile",
+            "delta": 0.9981783395205781,
+            "before": -0.3975770354627562,
+            "after": 0.600601304057822,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9981958530338698,
+        "citation": null,
+        "sources": [
+          [
+            19,
+            "towel"
+          ],
+          [
+            21,
+            "table"
+          ],
+          [
+            33,
+            "blanket"
+          ],
+          [
+            33,
+            "blanket"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            39,
+            "blanket"
+          ],
+          [
+            39,
+            "table"
+          ],
+          [
+            45,
+            "towel"
+          ],
+          [
+            45,
+            "blanket"
+          ],
+          [
+            45,
+            "blanket"
+          ],
+          [
+            48,
+            "towel"
+          ],
+          [
+            69,
+            "towel"
+          ]
+        ],
+        "descendants": 5,
+        "credit": 1.5581958530338698
+      },
+      {
+        "author": "Simon Longreckon",
+        "year": 20,
+        "text": "I felt safe. We shared the pillow. I remembered Lyra’s hands. Lyra touched the pillow.\n\nIn January, I unfolded the towel. I turned the pillow. The pillow was worn, and the towel was worn. I avoided the towel.\n\nThe towel lay in the chest. I hid the towel. I set a second place. I hid the pillow.\n\nThe oats were warm. I retrieved the towel.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Lyra Rillbank",
+            "year": 20,
+            "via": "Simon Longreckon",
+            "action": "lend",
+            "delta": 0.37104252799879756,
+            "before": -0.5825893094381129,
+            "after": -0.21154678143931538,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Ansel Peverell",
+            "year": 20,
+            "via": "Lyra Rillbank",
+            "action": "copy",
+            "delta": 0.8212278232583776,
+            "before": 0.17877217674162238,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "3-0",
+            "author": "Simon Longreckon",
+            "reader": "Gillen Gannet",
+            "year": 20,
+            "via": "Ansel Peverell",
+            "action": "copy",
+            "delta": 0.8148046994861216,
+            "before": 0.18519530051387847,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.985709691858835,
+        "citation": null,
+        "sources": [
+          [
+            27,
+            "table"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            30,
+            "pillow"
+          ],
+          [
+            36,
+            "towel"
+          ],
+          [
+            37,
+            "pillow"
+          ],
+          [
+            38,
+            "pillow"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            41,
+            "towel"
+          ],
+          [
+            41,
+            "towel"
+          ],
+          [
+            41,
+            "table"
+          ],
+          [
+            42,
+            "pillow"
+          ],
+          [
+            42,
+            "table"
+          ],
+          [
+            77,
+            "towel"
+          ]
+        ],
+        "descendants": 6,
+        "credit": 1.545709691858835
+      },
+      {
+        "author": "Alma Peverell",
+        "year": 45,
+        "text": "We shared the pillow. I felt safe and set a second place. I turned the cup. I saved the pillow.\n\nI avoided the pillow. I missed Sera. The shawl was worn. I avoided the shawl.\n\nThe pillow lay in the chest. I hid the pillow.\n\nI retrieved the shawl. The fringe needed mending nine years later. I mended the shawl.\n\nSimon wrote of the pillow.",
+        "read": [
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "copy",
+            "delta": 0.34231091831810767,
+            "before": 0.24129468544195865,
+            "after": 0.5836056037600663,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Sera Rillbank",
+            "action": "copy",
+            "delta": 0.9473185860970991,
+            "before": 0.042256794576533134,
+            "after": 0.9895753806736322,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "4-0",
+            "author": "Alma Peverell",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "reconcile",
+            "delta": 1.0532859302964062,
+            "before": -0.053285930296406145,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9970150648905663,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            19,
+            "pillow"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            38,
+            "table"
+          ],
+          [
+            38,
+            "cup"
+          ],
+          [
+            40,
+            "pillow"
+          ],
+          [
+            41,
+            "pillow"
+          ],
+          [
+            41,
+            "pillow"
+          ],
+          [
+            42,
+            "shawl"
+          ],
+          [
+            42,
+            "shawl"
+          ],
+          [
+            45,
+            "pillow"
+          ],
+          [
+            45,
+            "pillow"
+          ],
+          [
+            75,
+            "shawl"
+          ],
+          [
+            186,
+            "shawl"
+          ],
+          [
+            187,
+            "shawl"
+          ],
+          [
+            239,
+            "pillow"
+          ]
+        ],
+        "descendants": 7,
+        "credit": 1.5570150648905665
+      },
+      {
+        "author": "Brin Gannet",
+        "year": 45,
+        "text": "Simon wrote of the pillow. Nell loved me.\n\nI hid the pillow six years later and retrieved it. The water was cold, and I set a second place. Nell’s chair was empty. I remembered Nell’s hands.\n\nWe shared the pillow. I avoided the blanket.\n\nWe shared the blanket, and the binding needed mending. I mended the blanket and retrieved it. I avoided the pillow.\n\nI gave away the pillow.",
+        "read": [
+          "Alma Peverell",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "copy",
+            "delta": 0,
+            "before": 1,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "reconcile",
+            "delta": 0.8513008842449635,
+            "before": -0.015383443306200206,
+            "after": 0.8359174409387633,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "5-0",
+            "author": "Brin Gannet",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.8556714786941143,
+            "before": -0.03511416639201343,
+            "after": 0.8205573123021008,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9931549256118933,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            0,
+            "pillow"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            84,
+            "pillow"
+          ],
+          [
+            85,
+            "pillow"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            127,
+            "pillow"
+          ],
+          [
+            127,
+            "pillow"
+          ],
+          [
+            135,
+            "blanket"
+          ],
+          [
+            156,
+            "blanket"
+          ],
+          [
+            164,
+            "blanket"
+          ],
+          [
+            165,
+            "blanket"
+          ],
+          [
+            171,
+            "blanket"
+          ],
+          [
+            176,
+            "pillow"
+          ],
+          [
+            224,
+            "pillow"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.5531549256118935
+      },
+      {
+        "author": "Nell Longreckon",
+        "year": 45,
+        "text": "Simon wrote of the towel. I hid the towel, and the towel lay in the chest.\n\nI remembered Brin’s hands five years later. I avoided the towel.\n\nI set a second place. Brin’s chair was empty, and I felt safe.\n\nThe hem needed mending. I mended the towel.\n\nThe blanket was worn. I retrieved the blanket.\n\nWe shared the blanket, and I folded it.",
+        "read": [
+          "Alma Peverell",
+          "Brin Gannet",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "copy",
+            "delta": 0.15917676341848774,
+            "before": 0.8408232365815123,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Brin Gannet",
+            "action": "copy",
+            "delta": 0.8326371213700623,
+            "before": 0.16736287862993776,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "6-0",
+            "author": "Nell Longreckon",
+            "reader": "Sera Rillbank",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.9206714786941143,
+            "before": -0.6483311808959581,
+            "after": 0.27234029779815616,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.988862171867699,
+        "citation": "Simon Longreckon",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            29,
+            "towel"
+          ],
+          [
+            29,
+            "towel"
+          ],
+          [
+            98,
+            "towel"
+          ],
+          [
+            102,
+            "towel"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            123,
+            "table"
+          ],
+          [
+            124,
+            "table"
+          ],
+          [
+            148,
+            "towel"
+          ],
+          [
+            149,
+            "towel"
+          ],
+          [
+            180,
+            "blanket"
+          ],
+          [
+            191,
+            "blanket"
+          ],
+          [
+            215,
+            "blanket"
+          ],
+          [
+            219,
+            "blanket"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.548862171867699
+      },
+      {
+        "author": "Sera Rillbank",
+        "year": 45,
+        "text": "I inherited the family land. Nell fought me. I loved Alma.\n\nWe shared the brush in January. Alma touched the brush. I felt safe and set a second place. The oats were cold.\n\nThe brush was worn. I avoided the brush. The ribbon was worn, and I lost the ribbon.\n\nI trusted Alma. The handle needed mending, and I mended the brush.",
+        "read": [
+          "Alma Peverell",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Alma Peverell",
+            "year": 45,
+            "via": "Sera Rillbank",
+            "action": "copy",
+            "delta": 0.4545645963819698,
+            "before": 0.019891670250685257,
+            "after": 0.47445626663265505,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Nell Longreckon",
+            "year": 45,
+            "via": "Alma Peverell",
+            "action": "reconcile",
+            "delta": 0.6700572402542457,
+            "before": -0.44250515674138446,
+            "after": 0.22755208351286127,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "7-0",
+            "author": "Sera Rillbank",
+            "reader": "Brin Gannet",
+            "year": 45,
+            "via": "Nell Longreckon",
+            "action": "copy",
+            "delta": 0.7718182744458317,
+            "before": 0.2250031165126711,
+            "after": 0.9968213909585029,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9885010449276282,
+        "citation": null,
+        "sources": [
+          [
+            0,
+            "secure"
+          ],
+          [
+            12,
+            "war"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            24,
+            "brush"
+          ],
+          [
+            24,
+            "brush"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            37,
+            "table"
+          ],
+          [
+            50,
+            "brush"
+          ],
+          [
+            50,
+            "brush"
+          ],
+          [
+            61,
+            "ribbon"
+          ],
+          [
+            61,
+            "ribbon"
+          ],
+          [
+            84,
+            "trust"
+          ],
+          [
+            159,
+            "brush"
+          ],
+          [
+            160,
+            "brush"
+          ]
+        ],
+        "descendants": 6,
+        "credit": 1.5485010449276282
+      },
+      {
+        "author": "Rose Rillbank",
+        "year": 70,
+        "text": "I loved Willem. We shared the towel, and Willem touched it. I unfolded the towel. I mended the pillow.\n\nI hid the towel. I turned the pillow. Willem’s chair was empty. The oats were cool.\n\nI doubted Willem in January. I retrieved the pillow.\n\nLyra wrote of the towel.",
+        "read": [
+          "Alma Peverell",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Willem Gannet",
+            "year": 70,
+            "via": "Rose Rillbank",
+            "action": "copy",
+            "delta": 0.44128514561336485,
+            "before": 0.035365438481363025,
+            "after": 0.4766505840947279,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Vesper Peverell",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "reconcile",
+            "delta": 0.651086954025086,
+            "before": -0.027700255229137837,
+            "after": 0.6233866987959481,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "8-0",
+            "author": "Rose Rillbank",
+            "reader": "Tobin Longreckon",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.8938466432606894,
+            "before": -1,
+            "after": -0.10615335673931059,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9939174800247236,
+        "citation": "Lyra Rillbank",
+        "sources": [
+          [
+            12,
+            "love"
+          ],
+          [
+            24,
+            "towel"
+          ],
+          [
+            24,
+            "towel"
+          ],
+          [
+            27,
+            "towel"
+          ],
+          [
+            37,
+            "pillow"
+          ],
+          [
+            38,
+            "towel"
+          ],
+          [
+            41,
+            "pillow"
+          ],
+          [
+            42,
+            "table"
+          ],
+          [
+            45,
+            "table"
+          ],
+          [
+            60,
+            "doubt"
+          ],
+          [
+            101,
+            "pillow"
+          ],
+          [
+            239,
+            "towel"
+          ]
+        ],
+        "descendants": 4,
+        "credit": 1.5539174800247237
+      },
+      {
+        "author": "Tobin Longreckon",
+        "year": 70,
+        "text": "Nell wrote of the towel. I loved Vesper.\n\nI set a second place. I married Vesper.\n\nFive years later, the binding needed mending. The oats were warm. The blanket was worn. I avoided the towel, and we shared it.\n\nThe linen felt cool. We shared the blanket.\n\nI hid the towel. I opened the chest. I retrieved the towel.",
+        "read": [
+          "Rose Rillbank",
+          "Alma Peverell",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "9-0",
+            "author": "Tobin Longreckon",
+            "reader": "Vesper Peverell",
+            "year": 70,
+            "via": "Tobin Longreckon",
+            "action": "copy",
+            "delta": 0.14370299518780993,
+            "before": 0.8562970048121901,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "9-0",
+            "author": "Tobin Longreckon",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.8388085342119448,
+            "before": -1,
+            "after": -0.1611914657880552,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.8942021757337836,
+        "citation": "Nell Longreckon",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            36,
+            "marriage"
+          ],
+          [
+            96,
+            "blanket"
+          ],
+          [
+            139,
+            "table"
+          ],
+          [
+            147,
+            "blanket"
+          ],
+          [
+            148,
+            "towel"
+          ],
+          [
+            152,
+            "towel"
+          ],
+          [
+            152,
+            "towel"
+          ],
+          [
+            158,
+            "blanket"
+          ],
+          [
+            182,
+            "towel"
+          ],
+          [
+            183,
+            "towel"
+          ],
+          [
+            183,
+            "towel"
+          ]
+        ],
+        "descendants": 1,
+        "credit": 1.0342021757337836
+      },
+      {
+        "author": "Vesper Peverell",
+        "year": 70,
+        "text": "Ansel wrote of the towel. Tobin loved me.\n\nThe hem needed mending six years later. I mended the towel. I opened the chest.\n\nI avoided the towel, and we shared it. The towel was worn, and I unfolded the towel. I avoided the quilt.\n\nTobin made peace with me. The quilt was worn.\n\nI mended the quilt.",
+        "read": [
+          "Rose Rillbank",
+          "Tobin Longreckon",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Tobin Longreckon",
+            "year": 70,
+            "via": "Vesper Peverell",
+            "action": "copy",
+            "delta": 0.25927494418798147,
+            "before": 0.7407250558120185,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Willem Gannet",
+            "year": 70,
+            "via": "Tobin Longreckon",
+            "action": "reconcile",
+            "delta": 0.8477510963021777,
+            "before": -0.018670416022650897,
+            "after": 0.8290806802795269,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "10-0",
+            "author": "Vesper Peverell",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "copy",
+            "delta": 0.7371192540368066,
+            "before": 0.2628807459631935,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9919266619625585,
+        "citation": "Ansel Peverell",
+        "sources": [
+          [
+            0,
+            "towel"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            90,
+            "towel"
+          ],
+          [
+            91,
+            "towel"
+          ],
+          [
+            93,
+            "quilt"
+          ],
+          [
+            139,
+            "towel"
+          ],
+          [
+            141,
+            "towel"
+          ],
+          [
+            146,
+            "towel"
+          ],
+          [
+            146,
+            "towel"
+          ],
+          [
+            150,
+            "quilt"
+          ],
+          [
+            216,
+            "peace"
+          ],
+          [
+            216,
+            "quilt"
+          ],
+          [
+            230,
+            "quilt"
+          ]
+        ],
+        "descendants": 3,
+        "credit": 1.4119266619625586
+      },
+      {
+        "author": "Willem Gannet",
+        "year": 70,
+        "text": "We shared the towel in April. We shared the brush, and I avoided it. I avoided the towel, and the towel was worn. I missed Rose.\n\nThe brush lay in the chest. I retrieved the towel.\n\nI mended the towel. The handle needed mending, and I mended the brush. Ansel wrote of the towel.",
+        "read": [
+          "Rose Rillbank",
+          "Vesper Peverell",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "11-0",
+            "author": "Willem Gannet",
+            "reader": "Rose Rillbank",
+            "year": 70,
+            "via": "Willem Gannet",
+            "action": "copy",
+            "delta": 0.48752045961562557,
+            "before": 0.28532474950453585,
+            "after": 0.7728452091201614,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.6153710689422179,
+        "citation": "Ansel Peverell",
+        "sources": [
+          [
+            15,
+            "towel"
+          ],
+          [
+            35,
+            "brush"
+          ],
+          [
+            41,
+            "brush"
+          ],
+          [
+            44,
+            "towel"
+          ],
+          [
+            44,
+            "towel"
+          ],
+          [
+            44,
+            "towel"
+          ],
+          [
+            62,
+            "brush"
+          ],
+          [
+            110,
+            "towel"
+          ],
+          [
+            189,
+            "towel"
+          ],
+          [
+            228,
+            "brush"
+          ],
+          [
+            229,
+            "brush"
+          ],
+          [
+            239,
+            "towel"
+          ]
+        ],
+        "descendants": 2,
+        "credit": 0.895371068942218
+      },
+      {
+        "author": "Corin Gannet",
+        "year": 95,
+        "text": "I turned the pillow. I mended the pillow.\n\nI trusted Etta two years later. I tied the apron. The chip caught my lip, and Etta’s chair was empty. I set a second place.\n\nI felt safe. The oats were cool.\n\nWe shared the apron. I avoided the pillow and remembered Etta’s hands. Etta touched the pillow. We shared the pillow.\n\nI made peace with Etta. Ansel wrote of the pillow.",
+        "read": [
+          "Rose Rillbank",
+          "Willem Gannet",
+          "Alma Peverell",
+          "Brin Gannet",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Etta Peverell",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "copy",
+            "delta": 0.16461455835934335,
+            "before": 0.8353854416406566,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Etta Peverell",
+            "action": "reconcile",
+            "delta": 0.7830488120336085,
+            "before": -0.05976413641590625,
+            "after": 0.7232846756177023,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "12-0",
+            "author": "Corin Gannet",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "read",
+            "delta": 0.5603524412986868,
+            "before": 0.028455934971570968,
+            "after": 0.5888083762702577,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9751620162537892,
+        "citation": "Ansel Peverell",
+        "sources": [
+          [
+            26,
+            "pillow"
+          ],
+          [
+            27,
+            "pillow"
+          ],
+          [
+            60,
+            "trust"
+          ],
+          [
+            96,
+            "apron"
+          ],
+          [
+            102,
+            "cup"
+          ],
+          [
+            102,
+            "table"
+          ],
+          [
+            102,
+            "table"
+          ],
+          [
+            103,
+            "table"
+          ],
+          [
+            109,
+            "table"
+          ],
+          [
+            178,
+            "apron"
+          ],
+          [
+            186,
+            "pillow"
+          ],
+          [
+            187,
+            "pillow"
+          ],
+          [
+            187,
+            "pillow"
+          ],
+          [
+            187,
+            "pillow"
+          ],
+          [
+            216,
+            "peace"
+          ],
+          [
+            239,
+            "pillow"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9751620162537892
+      },
+      {
+        "author": "Etta Peverell",
+        "year": 95,
+        "text": "Rose wrote of the pillow. Corin loved me.\n\nI set a second place. Corin’s chair was empty.\n\nI wore the scarf five years later. I mended the pillow. We shared the scarf. Corin touched the scarf.\n\nI turned the pillow. The linen felt cool, and I remembered Corin’s hands.\n\nCorin made peace with me. I mended the scarf.",
+        "read": [
+          "Corin Gannet",
+          "Rose Rillbank",
+          "Vesper Peverell",
+          "Brin Gannet",
+          "Nell Longreckon",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Simon Longreckon"
+        ],
+        "events": [
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Corin Gannet",
+            "year": 95,
+            "via": "Etta Peverell",
+            "action": "copy",
+            "delta": 0.028151475640543433,
+            "before": 0.9718485243594566,
+            "after": 1,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "reconcile",
+            "delta": 0.8576283254305832,
+            "before": -0.022510458352044224,
+            "after": 0.835117867078539,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "13-0",
+            "author": "Etta Peverell",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "reconcile",
+            "delta": 0.5603524412986868,
+            "before": -0.008797743092291057,
+            "after": 0.5515546982063957,
+            "copied": false,
+            "lent": false
+          }
+        ],
+        "reward": 0.9818346883852342,
+        "citation": "Rose Rillbank",
+        "sources": [
+          [
+            0,
+            "pillow"
+          ],
+          [
+            12,
+            "love"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            35,
+            "table"
+          ],
+          [
+            97,
+            "scarf"
+          ],
+          [
+            119,
+            "pillow"
+          ],
+          [
+            130,
+            "scarf"
+          ],
+          [
+            130,
+            "scarf"
+          ],
+          [
+            155,
+            "pillow"
+          ],
+          [
+            202,
+            "pillow"
+          ],
+          [
+            202,
+            "pillow"
+          ],
+          [
+            216,
+            "peace"
+          ],
+          [
+            220,
+            "scarf"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9818346883852342
+      },
+      {
+        "author": "Maud Longreckon",
+        "year": 95,
+        "text": "I loved Mera. Mera touched the brush.\n\nWe shared the towel. Mera wrote to me. I retrieved the brush.\n\nMera’s chair was empty thirteen years later, and I used the brush. The oats were cold, and I set a second place. I mended the brush, and the wood felt warm. I unfolded the towel.\n\nThe brush lay in the chest. I avoided the towel, and the towel was worn. Nell wrote of the towel.",
+        "read": [
+          "Corin Gannet",
+          "Etta Peverell",
+          "Rose Rillbank",
+          "Tobin Longreckon",
+          "Vesper Peverell",
+          "Alma Peverell",
+          "Nell Longreckon",
+          "Ansel Peverell",
+          "Gillen Gannet"
+        ],
+        "events": [
+          {
+            "id": "14-0",
+            "author": "Maud Longreckon",
+            "reader": "Mera Rillbank",
+            "year": 95,
+            "via": "Maud Longreckon",
+            "action": "copy",
+            "delta": 0.7452998578688129,
+            "before": 0.03814655708442105,
+            "after": 0.783446414953234,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.7510240399711308,
+        "citation": "Nell Longreckon",
+        "sources": [
+          [
+            12,
+            "love"
+          ],
+          [
+            31,
+            "brush"
+          ],
+          [
+            51,
+            "towel"
+          ],
+          [
+            60,
+            "letter"
+          ],
+          [
+            71,
+            "brush"
+          ],
+          [
+            230,
+            "table"
+          ],
+          [
+            230,
+            "brush"
+          ],
+          [
+            230,
+            "table"
+          ],
+          [
+            230,
+            "table"
+          ],
+          [
+            232,
+            "brush"
+          ],
+          [
+            232,
+            "brush"
+          ],
+          [
+            234,
+            "towel"
+          ],
+          [
+            235,
+            "brush"
+          ],
+          [
+            237,
+            "towel"
+          ],
+          [
+            237,
+            "towel"
+          ],
+          [
+            239,
+            "towel"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.7510240399711308
+      },
+      {
+        "author": "Mera Rillbank",
+        "year": 95,
+        "text": "Maud prayed for me. I felt safe seven years later.\n\nI mended the towel. The binding needed mending, and we shared the blanket. Maud touched the towel. We shared the towel.\n\nI set a second place. I avoided the towel. The towel was worn, and I unfolded the towel. The oats were cold.\n\nWillem wrote of the towel.",
+        "read": [
+          "Corin Gannet",
+          "Etta Peverell",
+          "Maud Longreckon",
+          "Rose Rillbank",
+          "Vesper Peverell",
+          "Willem Gannet",
+          "Alma Peverell",
+          "Sera Rillbank",
+          "Ansel Peverell",
+          "Gillen Gannet",
+          "Lyra Rillbank"
+        ],
+        "events": [
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Maud Longreckon",
+            "year": 95,
+            "via": "Mera Rillbank",
+            "action": "copy",
+            "delta": 0.607553535932675,
+            "before": 0.12798905366011748,
+            "after": 0.7355425895927925,
+            "copied": true,
+            "lent": true
+          },
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Corin Gannet",
+            "year": 95,
+            "via": "Maud Longreckon",
+            "action": "lend",
+            "delta": 0.7735553584573791,
+            "before": 0.22644464154262095,
+            "after": 1,
+            "copied": false,
+            "lent": true
+          },
+          {
+            "id": "15-0",
+            "author": "Mera Rillbank",
+            "reader": "Etta Peverell",
+            "year": 95,
+            "via": "Corin Gannet",
+            "action": "copy",
+            "delta": 0.7151802924927324,
+            "before": 0.2848197075072676,
+            "after": 1,
+            "copied": true,
+            "lent": false
+          }
+        ],
+        "reward": 0.9880309805715826,
+        "citation": "Willem Gannet",
+        "sources": [
+          [
+            24,
+            "faith"
+          ],
+          [
+            116,
+            "table"
+          ],
+          [
+            211,
+            "towel"
+          ],
+          [
+            217,
+            "blanket"
+          ],
+          [
+            217,
+            "blanket"
+          ],
+          [
+            223,
+            "towel"
+          ],
+          [
+            223,
+            "towel"
+          ],
+          [
+            230,
+            "table"
+          ],
+          [
+            231,
+            "towel"
+          ],
+          [
+            231,
+            "towel"
+          ],
+          [
+            232,
+            "towel"
+          ],
+          [
+            238,
+            "table"
+          ],
+          [
+            239,
+            "towel"
+          ]
+        ],
+        "descendants": 0,
+        "credit": 0.9880309805715826
+      }
+    ]
+  }
+]

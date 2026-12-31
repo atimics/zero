@@ -1,0 +1,28 @@
+[
+  {
+    "branch": 0,
+    "withheld": "Alma Peverell",
+    "remaining": 11,
+    "changed": [
+      "Sera Rillbank",
+      "Rose Rillbank",
+      "Tobin Longreckon",
+      "Vesper Peverell",
+      "Willem Gannet",
+      "Corin Gannet",
+      "Etta Peverell",
+      "Maud Longreckon",
+      "Mera Rillbank"
+    ],
+    "alternativeCitation": "Willem Gannet"
+  },
+  {
+    "branch": 1,
+    "withheld": "Willem Gannet",
+    "remaining": 4,
+    "changed": [
+      "Mera Rillbank"
+    ],
+    "alternativeCitation": "Vesper Peverell"
+  }
+]
