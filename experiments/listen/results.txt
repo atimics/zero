@@ -16,3 +16,4 @@
   mercy: 4,
   mercyHits: 4
 } {}
+{ records: 32, changedSelection: 29, changedWithoutLinks: 19 }

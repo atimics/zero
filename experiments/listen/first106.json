@@ -1,0 +1,190 @@
+[
+  {
+    "branch": 0,
+    "listener": "visitor",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. I keep a chipped cup. I shared the cup with Maud.",
+        "voiced": [
+          "food",
+          "object:cup",
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "Maud married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "listener": "child",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. Rose kept the cup.",
+        "voiced": [
+          "food",
+          "owner:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "listener": "Maud Longreckon",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. I shared the cup with you.",
+        "voiced": [
+          "food",
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "You married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to you.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "visitor",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. I keep a chipped cup. I shared the cup with Maud.",
+        "voiced": [
+          "food",
+          "object:cup",
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "Maud married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "child",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. Rose kept the cup.",
+        "voiced": [
+          "food",
+          "owner:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "Maud Longreckon",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. I shared the cup with you.",
+        "voiced": [
+          "food",
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "You married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to you.",
+        "voiced": [
+          "event:4"
+        ]
+      }
+    ]
+  }
+]

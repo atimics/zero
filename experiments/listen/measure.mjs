@@ -30,3 +30,20 @@ for(const [label,run] of [['105',before.reply],['106',reply]]){
  }
  console.log(label,metrics,misses)
 }
+const neutral={...data,links:Object.fromEntries(Object.keys(data.links).map(k=>[k,{}]))}
+const audit={records:0,changedSelection:0,changedWithoutLinks:0}
+for(const [t,books] of data.lives.entries())for(const [i,b] of books.entries()){
+ const items=household(data,t,i,1)
+ const trace=(d,l)=>{
+  const h=[]
+  for(const prompt of ['What did you have for breakfast?','Why did you keep it?','What happened next?'])
+   h.push({prompt,...reply(d,b,items,prompt,h,'chat',l)})
+  return JSON.stringify(h.map(x=>[x.voiced,x.focus]))
+ }
+ const roles=audiences(b)
+ const runs=roles.map(l=>trace(data,l))
+ audit.records++
+ audit.changedSelection+=+(new Set(runs).size>1)
+ audit.changedWithoutLinks+=+roles.some((l,j)=>runs[j]!==trace(neutral,l))
+}
+console.log(audit)
