@@ -1,0 +1,3040 @@
+[
+  [
+    {
+      "year": 20,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:dragon:120",
+              "source": 2591
+            },
+            "author": "dragon",
+            "text": "I mourned the first shepherd. I accepted the heart-scale. My first hatchling broke the shell.\n\nI granted the Ashkeepers passage.\n\nHope made the scale.",
+            "route": [
+              "dragon",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "hope",
+            "id": "20:dragon:120",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "20:dragon:30",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "debt",
+                "id": "20:dragon:30",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "20:dragon:129",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "20:dragon:120",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "20:dragon:148",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "20:dragon:201",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 20,
+              "word": "scale",
+              "sense": "hope"
+            }
+          ],
+          "body": "I mourned the first shepherd. I accepted the heart-scale. My first hatchling broke the shell.\n\nI granted the Ashkeepers passage.",
+          "line": "Hope made the scale."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:ember:118",
+              "source": 16
+            },
+            "author": "ember",
+            "text": "I opened the book of coals. I saw that our rivals rang the drowned bell. I foretold an empty nest.\n\nI remembered that the White Ash brothers renounced the book of coals.\n\nThe scale broke warning.",
+            "route": [
+              "ember",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "20:ember:118",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "20:ember:6",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "20:ember:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "20:ember:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "20:ember:118",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "defiance",
+                "id": "20:ember:155",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "doubt",
+                "id": "20:ember:170",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "I opened the book of coals. I saw that our rivals rang the drowned bell. I foretold an empty nest.\n\nI remembered that the White Ash brothers renounced the book of coals.",
+          "line": "The scale broke warning."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:goblin:116",
+              "source": 35
+            },
+            "author": "goblin",
+            "text": "The river erased our oldest deeds. I noticed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Flint daughters registered the right of passage.\n\nThe scale saw discovery.",
+            "route": [
+              "goblin",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "discovery",
+            "id": "20:goblin:116",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "law",
+                "id": "20:goblin:4",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "20:goblin:64",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "passage",
+                "id": "20:goblin:116",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "discovery",
+                "id": "20:goblin:116",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "20:goblin:132",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "memory",
+                "id": "20:goblin:195",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 20,
+              "word": "scale",
+              "sense": "discovery"
+            }
+          ],
+          "body": "The river erased our oldest deeds. I noticed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Flint daughters registered the right of passage.",
+          "line": "The scale saw discovery."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:tide:118",
+              "source": 113
+            },
+            "author": "tide",
+            "text": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow.\n\nWarning hid the scale.",
+            "route": [
+              "tide",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "20:tide:118",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "discovery",
+                "id": "20:tide:6",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "20:tide:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "20:tide:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "20:tide:118",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "20:tide:140",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "20:tide:201",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "tide",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow.",
+          "line": "Warning hid the scale."
+        }
+      }
+    },
+    {
+      "year": 45,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:dragon:30",
+              "source": 16
+            },
+            "author": "dragon",
+            "text": "I remembered Gillen. I demanded the winter meat for my young.\n\nI accepted the heart-scale. My first hatchling broke the shell.\n\nThe river made debt.",
+            "route": [
+              "dragon",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "debt",
+            "id": "45:dragon:30",
+            "previous": "debt",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "45:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "debt",
+                "id": "45:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "45:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "45:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "45:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "defiance",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "45:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            },
+            {
+              "reader": "dragon",
+              "year": 45,
+              "word": "river",
+              "sense": "debt"
+            }
+          ],
+          "body": "I remembered Gillen. I demanded the winter meat for my young.\n\nI accepted the heart-scale. My first hatchling broke the shell.",
+          "line": "The river made debt."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:ember:113",
+              "source": 1934
+            },
+            "author": "ember",
+            "text": "I inherited the book of coals. I saw that our rivals rang the drowned bell.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.\n\nWarning broke the river.",
+            "route": [
+              "ember",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "warning",
+            "id": "45:ember:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "45:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "45:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "45:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "45:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "45:ember:140",
+                "previous": "defiance",
+                "borrowed": "tide",
+                "guess": "defiance",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "preservation",
+                "id": "45:ember:170",
+                "previous": "doubt",
+                "borrowed": null,
+                "guess": "doubt",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            }
+          ],
+          "body": "I inherited the book of coals. I saw that our rivals rang the drowned bell.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.",
+          "line": "Warning broke the river."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:goblin:64",
+              "source": 1661
+            },
+            "author": "goblin",
+            "text": "The Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. The Reed sons registered the right of passage.\n\nLoss marked the river.",
+            "route": [
+              "goblin",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "loss",
+            "id": "45:goblin:64",
+            "previous": "loss",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "45:goblin:13",
+                "previous": "law",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "45:goblin:64",
+                "previous": "loss",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "discovery",
+                "id": "45:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "passage",
+                "id": "45:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "45:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "45:goblin:201",
+                "previous": "memory",
+                "borrowed": "tide",
+                "guess": "memory",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 45,
+              "word": "river",
+              "sense": "loss"
+            }
+          ],
+          "body": "The Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. The Reed sons registered the right of passage.",
+          "line": "Loss marked the river."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:tide:113",
+              "source": 26
+            },
+            "author": "tide",
+            "text": "I remembered that our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. The goblin ferrymen rescued the stranded children.\n\nWarning made the river.",
+            "route": [
+              "tide",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "warning",
+            "id": "45:tide:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "45:tide:6",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "45:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "45:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "45:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "purity",
+                "id": "45:tide:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "45:tide:201",
+                "previous": "mercy",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "tide",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            }
+          ],
+          "body": "I remembered that our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. The goblin ferrymen rescued the stranded children.",
+          "line": "Warning made the river."
+        }
+      }
+    },
+    {
+      "year": 70,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:dragon:201",
+              "source": 45
+            },
+            "author": "dragon",
+            "text": "I demanded the winter meat for my young and buried my smallest child. My first hatchling broke the shell.\n\nI suppose that the goblin council rescued the stranded children.\n\nProtection feared ink.",
+            "route": [
+              "dragon",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "protection",
+            "id": "70:dragon:201",
+            "previous": "protection",
+            "borrowed": null,
+            "guess": "protection",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "hunger",
+                "id": "70:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "grief",
+                "id": "70:dragon:46",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "70:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "70:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "70:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "70:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            }
+          ],
+          "body": "I demanded the winter meat for my young and buried my smallest child. My first hatchling broke the shell.\n\nI suppose that the goblin council rescued the stranded children.",
+          "line": "Protection feared ink."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:ember:201",
+              "source": 35
+            },
+            "author": "ember",
+            "text": "I foretold an empty nest. I consecrated the cradle of fire.\n\nI saw that the White Ash brothers renounced the book of coals. The royal guard rescued the stranded children.\n\nInk accepted protection.",
+            "route": [
+              "ember",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "protection",
+            "id": "70:ember:201",
+            "previous": "preservation",
+            "borrowed": "dragon",
+            "guess": "doubt",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "70:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "70:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "70:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "70:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "70:ember:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "70:ember:201",
+                "previous": "preservation",
+                "borrowed": "dragon",
+                "guess": "doubt",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 20,
+              "word": "scale",
+              "sense": "discovery"
+            },
+            {
+              "reader": "ember",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            }
+          ],
+          "body": "I foretold an empty nest. I consecrated the cradle of fire.\n\nI saw that the White Ash brothers renounced the book of coals. The royal guard rescued the stranded children.",
+          "line": "Ink accepted protection."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:goblin:195",
+              "source": 16
+            },
+            "author": "goblin",
+            "text": "I remembered that the Reed sons gave the keys to the Copper sisters. Our tunnels reached the roost chimney.\n\nI filed the names of the missing. The goblin council rescued the stranded children.\n\nMemory guarded ink.",
+            "route": [
+              "goblin",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "memory",
+            "id": "70:goblin:195",
+            "previous": "mercy",
+            "borrowed": null,
+            "guess": "mercy",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "70:goblin:13",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "inheritance",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "inheritance",
+                "id": "70:goblin:13",
+                "previous": "loss",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "discovery",
+                "id": "70:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "passage",
+                "id": "70:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "70:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "memory",
+                "id": "70:goblin:195",
+                "previous": "mercy",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            },
+            {
+              "reader": "dragon",
+              "year": 45,
+              "word": "river",
+              "sense": "debt"
+            },
+            {
+              "reader": "goblin",
+              "year": 70,
+              "word": "ink",
+              "sense": "memory"
+            }
+          ],
+          "body": "I remembered that the Reed sons gave the keys to the Copper sisters. Our tunnels reached the roost chimney.\n\nI filed the names of the missing. The goblin council rescued the stranded children.",
+          "line": "Memory guarded ink."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:tide:201",
+              "source": 1934
+            },
+            "author": "tide",
+            "text": "I foretold an empty nest. I washed the firstborn’s shadow.\n\nThe Salt sisters renounced the book of soundings. I heard that the goblin council rescued the stranded children.\n\nInk burned mercy.",
+            "route": [
+              "tide",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "mercy",
+            "id": "70:tide:201",
+            "previous": "mercy",
+            "borrowed": "goblin",
+            "guess": "mercy",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "70:tide:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "70:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "70:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "70:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "70:tide:140",
+                "previous": "purity",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "70:tide:201",
+                "previous": "mercy",
+                "borrowed": "goblin",
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            },
+            {
+              "reader": "tide",
+              "year": 70,
+              "word": "ink",
+              "sense": "mercy"
+            }
+          ],
+          "body": "I foretold an empty nest. I washed the firstborn’s shadow.\n\nThe Salt sisters renounced the book of soundings. I heard that the goblin council rescued the stranded children.",
+          "line": "Ink burned mercy."
+        }
+      }
+    },
+    {
+      "year": 95,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:dragon:120",
+              "source": 1400
+            },
+            "author": "dragon",
+            "text": "I demanded the winter meat for my young and buried my smallest child. I refused the heart-scale.\n\nI set fire to the shrine.\n\nRefusal meant the scale.",
+            "route": [
+              "dragon",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "refusal",
+            "id": "95:dragon:120",
+            "previous": "hope",
+            "borrowed": null,
+            "guess": "hope",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "95:dragon:30",
+                "previous": "hunger",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "95:dragon:46",
+                "previous": "grief",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "distrust",
+                "id": "95:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "refusal",
+                "id": "95:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "ruin",
+                "id": "95:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "95:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 95,
+              "word": "scale",
+              "sense": "refusal"
+            }
+          ],
+          "body": "I demanded the winter meat for my young and buried my smallest child. I refused the heart-scale.\n\nI set fire to the shrine.",
+          "line": "Refusal meant the scale."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:ember:118",
+              "source": 1934
+            },
+            "author": "ember",
+            "text": "I inherited the book of coals. Our rivals rang the drowned bell, and I foretold an empty nest.\n\nI copied the prophecy of fire.\n\nWarning filled the scale.",
+            "route": [
+              "ember",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "95:ember:118",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "95:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "95:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "95:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "95:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "worship",
+                "id": "95:ember:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "95:ember:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            },
+            {
+              "reader": "tide",
+              "year": 70,
+              "word": "ink",
+              "sense": "mercy"
+            },
+            {
+              "reader": "ember",
+              "year": 95,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "I inherited the book of coals. Our rivals rang the drowned bell, and I foretold an empty nest.\n\nI copied the prophecy of fire.",
+          "line": "Warning filled the scale."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:goblin:116",
+              "source": 45
+            },
+            "author": "goblin",
+            "text": "The river erased the lower tablets. I observed that our tunnels reached the roost chimney. The Ashkeepers guarded the empty roost.\n\nThe Chalk brothers registered the right of passage.\n\nThe scale made discovery.",
+            "route": [
+              "goblin",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "discovery",
+            "id": "95:goblin:116",
+            "previous": "passage",
+            "borrowed": null,
+            "guess": "discovery",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "95:goblin:13",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "inheritance",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "95:goblin:64",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "passage",
+                "id": "95:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "discovery",
+                "id": "95:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "95:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "loss",
+                "id": "95:goblin:195",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            },
+            {
+              "reader": "goblin",
+              "year": 95,
+              "word": "scale",
+              "sense": "discovery"
+            }
+          ],
+          "body": "The river erased the lower tablets. I observed that our tunnels reached the roost chimney. The Ashkeepers guarded the empty roost.\n\nThe Chalk brothers registered the right of passage.",
+          "line": "The scale made discovery."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:tide:113",
+              "source": 2591
+            },
+            "author": "tide",
+            "text": "Our priests rang the drowned bell, and I foretold an empty nest. I washed the vacant cradle.\n\nThe Tide sisters rescued the stranded children.\n\nWarning closed the scale.",
+            "route": [
+              "tide",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "95:tide:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "hope",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "95:tide:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "95:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "95:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "95:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "95:tide:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "95:tide:201",
+                "previous": "mercy",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 20,
+              "word": "scale",
+              "sense": "hope"
+            },
+            {
+              "reader": "tide",
+              "year": 95,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "Our priests rang the drowned bell, and I foretold an empty nest. I washed the vacant cradle.\n\nThe Tide sisters rescued the stranded children.",
+          "line": "Warning closed the scale."
+        }
+      }
+    }
+  ],
+  [
+    {
+      "year": 20,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:dragon:120",
+              "source": 2591
+            },
+            "author": "dragon",
+            "text": "I mourned the first shepherd. I accepted the heart-scale. My first hatchling broke the shell.\n\nI granted the Ashkeepers passage.\n\nHope made the scale.",
+            "route": [
+              "dragon",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "hope",
+            "id": "20:dragon:120",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "20:dragon:30",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "debt",
+                "id": "20:dragon:30",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "20:dragon:129",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "20:dragon:120",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "20:dragon:148",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "20:dragon:201",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 20,
+              "word": "scale",
+              "sense": "hope"
+            }
+          ],
+          "body": "I mourned the first shepherd. I accepted the heart-scale. My first hatchling broke the shell.\n\nI granted the Ashkeepers passage.",
+          "line": "Hope made the scale."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:ember:118",
+              "source": 16
+            },
+            "author": "ember",
+            "text": "I opened the book of coals. I saw that our rivals rang the drowned bell. I foretold an empty nest.\n\nI remembered that the White Ash brothers renounced the book of coals.\n\nThe scale broke warning.",
+            "route": [
+              "ember",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "20:ember:118",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "20:ember:6",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "20:ember:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "20:ember:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "20:ember:118",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "defiance",
+                "id": "20:ember:155",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "doubt",
+                "id": "20:ember:170",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "I opened the book of coals. I saw that our rivals rang the drowned bell. I foretold an empty nest.\n\nI remembered that the White Ash brothers renounced the book of coals.",
+          "line": "The scale broke warning."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:goblin:116",
+              "source": 35
+            },
+            "author": "goblin",
+            "text": "The river erased our oldest deeds. I noticed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Flint daughters registered the right of passage.\n\nThe scale saw discovery.",
+            "route": [
+              "goblin",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "discovery",
+            "id": "20:goblin:116",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "law",
+                "id": "20:goblin:4",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "20:goblin:64",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "passage",
+                "id": "20:goblin:116",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "discovery",
+                "id": "20:goblin:116",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "20:goblin:132",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "memory",
+                "id": "20:goblin:195",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 20,
+              "word": "scale",
+              "sense": "discovery"
+            }
+          ],
+          "body": "The river erased our oldest deeds. I noticed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Flint daughters registered the right of passage.",
+          "line": "The scale saw discovery."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 20,
+              "id": "20:tide:118",
+              "source": 113
+            },
+            "author": "tide",
+            "text": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow.\n\nWarning hid the scale.",
+            "route": [
+              "tide",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "20:tide:118",
+            "previous": null,
+            "borrowed": null,
+            "guess": null,
+            "baseline": null,
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "discovery",
+                "id": "20:tide:6",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "20:tide:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "20:tide:113",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "20:tide:118",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "20:tide:140",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "20:tide:201",
+                "previous": null,
+                "borrowed": null,
+                "guess": null,
+                "baseline": null
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "tide",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow.",
+          "line": "Warning hid the scale."
+        }
+      }
+    },
+    {
+      "year": 45,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:dragon:30",
+              "source": 16
+            },
+            "author": "dragon",
+            "text": "I remembered Gillen. I demanded the winter meat for my young.\n\nI accepted the heart-scale. My first hatchling broke the shell.\n\nThe river made debt.",
+            "route": [
+              "dragon",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "debt",
+            "id": "45:dragon:30",
+            "previous": "debt",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "45:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "debt",
+                "id": "45:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "45:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "45:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "45:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "defiance",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "45:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            },
+            {
+              "reader": "dragon",
+              "year": 45,
+              "word": "river",
+              "sense": "debt"
+            }
+          ],
+          "body": "I remembered Gillen. I demanded the winter meat for my young.\n\nI accepted the heart-scale. My first hatchling broke the shell.",
+          "line": "The river made debt."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:ember:113",
+              "source": 1934
+            },
+            "author": "ember",
+            "text": "I inherited the book of coals. I saw that our rivals rang the drowned bell.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.\n\nWarning broke the river.",
+            "route": [
+              "ember",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "warning",
+            "id": "45:ember:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "45:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "45:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "45:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "45:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "45:ember:140",
+                "previous": "defiance",
+                "borrowed": "tide",
+                "guess": "defiance",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "preservation",
+                "id": "45:ember:170",
+                "previous": "doubt",
+                "borrowed": null,
+                "guess": "doubt",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            }
+          ],
+          "body": "I inherited the book of coals. I saw that our rivals rang the drowned bell.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.",
+          "line": "Warning broke the river."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:goblin:64",
+              "source": 1661
+            },
+            "author": "goblin",
+            "text": "The Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. The Reed sons registered the right of passage.\n\nLoss marked the river.",
+            "route": [
+              "goblin",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "loss",
+            "id": "45:goblin:64",
+            "previous": "loss",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "45:goblin:13",
+                "previous": "law",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "loss",
+                "id": "45:goblin:64",
+                "previous": "loss",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "discovery",
+                "id": "45:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "passage",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "passage",
+                "id": "45:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "45:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "45:goblin:201",
+                "previous": "memory",
+                "borrowed": "tide",
+                "guess": "memory",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 45,
+              "word": "river",
+              "sense": "loss"
+            }
+          ],
+          "body": "The Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. The Reed sons registered the right of passage.",
+          "line": "Loss marked the river."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 45,
+              "id": "45:tide:113",
+              "source": 26
+            },
+            "author": "tide",
+            "text": "I remembered that our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. The goblin ferrymen rescued the stranded children.\n\nWarning made the river.",
+            "route": [
+              "tide",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "river",
+            "sense": "warning",
+            "id": "45:tide:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "warning",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "45:tide:6",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "45:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "45:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "passage"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "45:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "discovery"
+              },
+              {
+                "word": "shrine",
+                "sense": "purity",
+                "id": "45:tide:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "defiance"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "45:tide:201",
+                "previous": "mercy",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "doubt"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "tide",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            }
+          ],
+          "body": "I remembered that our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. The goblin ferrymen rescued the stranded children.",
+          "line": "Warning made the river."
+        }
+      }
+    },
+    {
+      "year": 70,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:dragon:201",
+              "source": 45
+            },
+            "author": "dragon",
+            "text": "I demanded the winter meat for my young and buried my smallest child. My first hatchling broke the shell.\n\nI suppose that the goblin council rescued the stranded children.\n\nProtection feared ink.",
+            "route": [
+              "dragon",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "protection",
+            "id": "70:dragon:201",
+            "previous": "protection",
+            "borrowed": null,
+            "guess": "protection",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "hunger",
+                "id": "70:dragon:30",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "grief",
+                "id": "70:dragon:46",
+                "previous": "debt",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "70:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "70:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "70:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "70:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            }
+          ],
+          "body": "I demanded the winter meat for my young and buried my smallest child. My first hatchling broke the shell.\n\nI suppose that the goblin council rescued the stranded children.",
+          "line": "Protection feared ink."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:ember:201",
+              "source": 35
+            },
+            "author": "ember",
+            "text": "I foretold an empty nest. I consecrated the cradle of fire.\n\nI saw that the White Ash brothers renounced the book of coals. The royal guard rescued the stranded children.\n\nInk accepted protection.",
+            "route": [
+              "ember",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "protection",
+            "id": "70:ember:201",
+            "previous": "preservation",
+            "borrowed": "dragon",
+            "guess": "doubt",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "70:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "70:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "70:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "70:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "70:ember:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "70:ember:201",
+                "previous": "preservation",
+                "borrowed": "dragon",
+                "guess": "doubt",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 20,
+              "word": "scale",
+              "sense": "discovery"
+            },
+            {
+              "reader": "ember",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            }
+          ],
+          "body": "I foretold an empty nest. I consecrated the cradle of fire.\n\nI saw that the White Ash brothers renounced the book of coals. The royal guard rescued the stranded children.",
+          "line": "Ink accepted protection."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:goblin:195",
+              "source": 16
+            },
+            "author": "goblin",
+            "text": "I remembered that the Reed sons gave the keys to the Copper sisters. Our tunnels reached the roost chimney.\n\nI filed the names of the missing. The goblin council rescued the stranded children.\n\nMemory guarded ink.",
+            "route": [
+              "goblin",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "memory",
+            "id": "70:goblin:195",
+            "previous": "mercy",
+            "borrowed": null,
+            "guess": "mercy",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "70:goblin:13",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "inheritance",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "inheritance",
+                "id": "70:goblin:13",
+                "previous": "loss",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "discovery",
+                "id": "70:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "passage",
+                "id": "70:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "protection",
+                "id": "70:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "memory",
+                "id": "70:goblin:195",
+                "previous": "mercy",
+                "borrowed": null,
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            },
+            {
+              "reader": "dragon",
+              "year": 45,
+              "word": "river",
+              "sense": "debt"
+            },
+            {
+              "reader": "goblin",
+              "year": 70,
+              "word": "ink",
+              "sense": "memory"
+            }
+          ],
+          "body": "I remembered that the Reed sons gave the keys to the Copper sisters. Our tunnels reached the roost chimney.\n\nI filed the names of the missing. The goblin council rescued the stranded children.",
+          "line": "Memory guarded ink."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 70,
+              "id": "70:tide:201",
+              "source": 1934
+            },
+            "author": "tide",
+            "text": "I foretold an empty nest. I washed the firstborn’s shadow.\n\nThe Salt sisters renounced the book of soundings. I heard that the goblin council rescued the stranded children.\n\nInk burned mercy.",
+            "route": [
+              "tide",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "ink",
+            "sense": "mercy",
+            "id": "70:tide:201",
+            "previous": "mercy",
+            "borrowed": "goblin",
+            "guess": "mercy",
+            "baseline": "mercy",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "70:tide:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "debt"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "70:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "debt"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "70:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "70:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "70:tide:140",
+                "previous": "purity",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "mercy",
+                "id": "70:tide:201",
+                "previous": "mercy",
+                "borrowed": "goblin",
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            },
+            {
+              "reader": "tide",
+              "year": 70,
+              "word": "ink",
+              "sense": "mercy"
+            }
+          ],
+          "body": "I foretold an empty nest. I washed the firstborn’s shadow.\n\nThe Salt sisters renounced the book of soundings. I heard that the goblin council rescued the stranded children.",
+          "line": "Ink burned mercy."
+        }
+      }
+    },
+    {
+      "year": 95,
+      "voices": {
+        "dragon": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:dragon:120",
+              "source": 1400
+            },
+            "author": "dragon",
+            "text": "I demanded the winter meat for my young. I accepted the heart-scale, and my first hatchling broke the shell.\n\nI circled the shrine.\n\nHope meant the scale.",
+            "route": [
+              "dragon",
+              "tide"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "hope",
+            "id": "95:dragon:120",
+            "previous": "hope",
+            "borrowed": null,
+            "guess": "hope",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "debt",
+                "id": "95:dragon:30",
+                "previous": "hunger",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "hunger",
+                "id": "95:dragon:30",
+                "previous": "grief",
+                "borrowed": null,
+                "guess": "debt",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "hope",
+                "id": "95:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "hope",
+                "id": "95:dragon:120",
+                "previous": "hope",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "vigilance",
+                "id": "95:dragon:148",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "95:dragon:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "dragon",
+              "year": 95,
+              "word": "scale",
+              "sense": "hope"
+            }
+          ],
+          "body": "I demanded the winter meat for my young. I accepted the heart-scale, and my first hatchling broke the shell.\n\nI circled the shrine.",
+          "line": "Hope meant the scale."
+        },
+        "ember": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:ember:118",
+              "source": 1934
+            },
+            "author": "ember",
+            "text": "Our priests rang the bronze bell, and I foretold a living heir. I consecrated the cradle of fire.\n\nI copied the prophecy of fire.\n\nWarning filled the scale.",
+            "route": [
+              "ember",
+              "dragon"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "95:ember:118",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "warning",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "memory",
+                "id": "95:ember:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "95:ember:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "95:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "95:ember:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "worship",
+                "id": "95:ember:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "95:ember:201",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "ember",
+              "year": 45,
+              "word": "river",
+              "sense": "warning"
+            },
+            {
+              "reader": "tide",
+              "year": 70,
+              "word": "ink",
+              "sense": "mercy"
+            },
+            {
+              "reader": "ember",
+              "year": 95,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "Our priests rang the bronze bell, and I foretold a living heir. I consecrated the cradle of fire.\n\nI copied the prophecy of fire.",
+          "line": "Warning filled the scale."
+        },
+        "goblin": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:goblin:116",
+              "source": 113
+            },
+            "author": "goblin",
+            "text": "I observed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Chalk brothers registered the right of passage. The goblin miners rescued the stranded children.\n\nThe scale made passage.",
+            "route": [
+              "goblin",
+              "ember"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "passage",
+            "id": "95:goblin:116",
+            "previous": "passage",
+            "borrowed": null,
+            "guess": "discovery",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "95:goblin:13",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "inheritance",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "inheritance",
+                "id": "95:goblin:13",
+                "previous": "inheritance",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "passage",
+                "id": "95:goblin:116",
+                "previous": "discovery",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "passage",
+                "id": "95:goblin:116",
+                "previous": "passage",
+                "borrowed": null,
+                "guess": "discovery",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "secrecy",
+                "id": "95:goblin:132",
+                "previous": "protection",
+                "borrowed": null,
+                "guess": "protection",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "protection",
+                "id": "95:goblin:201",
+                "previous": "memory",
+                "borrowed": "dragon",
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "tide",
+              "year": 20,
+              "word": "scale",
+              "sense": "warning"
+            },
+            {
+              "reader": "goblin",
+              "year": 95,
+              "word": "scale",
+              "sense": "passage"
+            }
+          ],
+          "body": "I observed that our tunnels reached the roost chimney. The Ashkeepers sealed the brood hoard.\n\nThe Chalk brothers registered the right of passage. The goblin miners rescued the stranded children.",
+          "line": "The scale made passage."
+        },
+        "tide": {
+          "paper": {
+            "record": {
+              "year": 95,
+              "id": "95:tide:113",
+              "source": 35
+            },
+            "author": "tide",
+            "text": "Our rivals rang the bronze bell, and I foretold a living heir. I washed the firstborn’s shadow.\n\nI copied the prophecy of rain.\n\nWarning feared the scale.",
+            "route": [
+              "tide",
+              "goblin"
+            ]
+          },
+          "term": {
+            "word": "scale",
+            "sense": "warning",
+            "id": "95:tide:113",
+            "previous": "warning",
+            "borrowed": null,
+            "guess": "hope",
+            "baseline": "hope",
+            "lexicon": [
+              {
+                "word": "winter",
+                "sense": "inheritance",
+                "id": "95:tide:6",
+                "previous": "memory",
+                "borrowed": null,
+                "guess": "memory",
+                "baseline": "memory"
+              },
+              {
+                "word": "river",
+                "sense": "warning",
+                "id": "95:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "bell",
+                "sense": "warning",
+                "id": "95:tide:118",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "warning",
+                "baseline": "warning"
+              },
+              {
+                "word": "scale",
+                "sense": "warning",
+                "id": "95:tide:113",
+                "previous": "warning",
+                "borrowed": null,
+                "guess": "hope",
+                "baseline": "hope"
+              },
+              {
+                "word": "shrine",
+                "sense": "devotion",
+                "id": "95:tide:140",
+                "previous": "devotion",
+                "borrowed": null,
+                "guess": "devotion",
+                "baseline": "devotion"
+              },
+              {
+                "word": "ink",
+                "sense": "memory",
+                "id": "95:tide:170",
+                "previous": "mercy",
+                "borrowed": "goblin",
+                "guess": "mercy",
+                "baseline": "mercy"
+              }
+            ]
+          },
+          "history": [
+            {
+              "reader": "goblin",
+              "year": 20,
+              "word": "scale",
+              "sense": "discovery"
+            },
+            {
+              "reader": "ember",
+              "year": 70,
+              "word": "ink",
+              "sense": "protection"
+            },
+            {
+              "reader": "tide",
+              "year": 95,
+              "word": "scale",
+              "sense": "warning"
+            }
+          ],
+          "body": "Our rivals rang the bronze bell, and I foretold a living heir. I washed the firstborn’s shadow.\n\nI copied the prophecy of rain.",
+          "line": "Warning feared the scale."
+        }
+      }
+    }
+  ]
+]
