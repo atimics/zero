@@ -1,3 +1,4 @@
+import {encode,sense} from './interior.mjs'
 import {speak} from './say.mjs'
 // Inference is deterministic for a household, turn, voice and question.
 export const names = ['cup','letter','cloak','key','comb','needle','spoon']
@@ -64,6 +65,7 @@ export function household(data,branch,index,seed){
    recency:mine.length?Math.exp((mine.at(-1).year-b.year)/5):0}
   return {id,owners,traces,mine,shared,features,score:recall(data.weights,features)}
  })
+ if(data.interior)objects.find(o=>o.id==='cup').days=encode(b,seed,data.interior)
  return objects.sort((a,b)=>b.score-a.score)
 }
 function matches(tokens,str){return str.split(' ').some(w=>tokens.includes(w))}
@@ -123,10 +125,11 @@ export function compose(data,b,o,prompt,turn){
 }
 export function reply(data,b,objects,prompt,thread=[],mode='chat',listener='visitor'){
  const words=split(prompt),last=thread.at(-1),turn=thread.length
- const explicit=names.find(id=>matches(words,cue[id]))
+ const channel=sense(words,last)
+ const explicit=channel||words.includes('breakfast')?'cup':names.find(id=>matches(words,cue[id]))
  const addressed=!['visitor','child'].includes(listener)&&matches(words,'me us our we')
- const named=b.history.map(x=>relates(x,b)).find(person=>person!==b.author&&words.includes(first(person).toLowerCase()))|| (addressed&&matches(words,'us we our love loved hate married marry trust fight fought forgive')?listener:null)
- const subject=Object.keys(topics).find(k=>matches(words,topics[k]))
+ const named=b.history.map(x=>relates(x,b)).find(person=>person!==b.author&&words.includes(first(person).toLowerCase()))|| (addressed&&matches(words,'us we our love loved hate married marry trust fight fought forgive')?listener:null)|| (channel==='place'&&words.includes('i')&&!['child','visitor'].includes(listener)?listener:null)
+ const subject=channel?null:Object.keys(topics).find(k=>matches(words,topics[k]))
  const candidates=b.history.filter(x=>(!named||relates(x,b)===named)&&
     (!subject||(subject==='estate'?['secure','contested','poor'].includes(x.kind):x.kind===subject)))
  const e=rank(candidates,x=>evidence(x,b,words)+x.year*.0001)||b.history.at(-1)
@@ -148,7 +151,7 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat',listener='visi
  const about=!follow&&!subject&&!named&&(explicit||
     matches(words,'miss remember memory ordinary important keep kept matter things objects'))
  const recipient=!matched&&!explicit&&(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter'))
- return speak(data,b,target,e,{listener,named,subject,words,askMeal,thread,follow,previous:last,explicit:about,matched,greeting:generic,
+ return speak(data,b,target,e,{channel,listener,named,subject,words,askMeal,thread,follow,previous:last,explicit:about,matched,greeting:generic,
    heir:heirloom&&!subject&&!matched&&!follow,priorName,echo,identity,recipient},
    random(JSON.stringify([b.author,b.year,turn,prompt.toLowerCase()])))
 }

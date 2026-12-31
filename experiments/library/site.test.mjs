@@ -5,7 +5,7 @@ test('ZERO browser runtimes are available', () => {
   for (const name of ['index.html','model.litq8','literary.wasm']) assert.ok(fs.statSync('docs/'+name).size)
 })
 import {household,reply,names,recall} from '../../docs/memory.mjs'
-const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell','links'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
+const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell','links','interior'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
 test('all 32 records can talk and write from their own timeline',()=>{
  for(const [branch,books] of data.lives.entries()){
   assert.equal(books.length,16)
@@ -70,4 +70,34 @@ test('listeners, silent turns and chronological follow-ups',()=>{
  assert.ok(after.year>start.year)
  const other=data.lives[0][14]
  assert.equal(reply(data,other,household(data,0,14,1),'peace').year,94)
+})
+import {mornings,encode,retrieve} from '../../docs/interior.mjs'
+test('paired physical randomness and strictly causal simulation',()=>{
+ const [a,z]=data.lives
+ for(let i=0;i<4;i++)assert.deepEqual(mornings(a[i],1),mornings(z[i],1))
+ const early=b=>mornings(b,1).filter(d=>d.year<58)
+ assert.deepEqual(early(a[8]),early(z[8]))
+ const b=a[12],days=encode(b,1,data.interior)
+ assert.equal(days.length,240)
+ const day=retrieve(days,'place',null,null,[],'visitor')
+ assert.ok(day.present)
+ assert.equal(retrieve(days,'touch',null,{morning:day.t},[],'visitor'),day)
+ assert.equal(retrieve(days.filter(d=>!d.present),'place',null,null,[],'visitor'),undefined)
+ assert.ok(days.filter(d=>d.present).every(d=>d.place===day.place))
+ assert.notDeepEqual(mornings(b,1),mornings(b,2))
+})
+test('a guest must have attended, non-existent milk cannot be recalled',()=>{
+ for(const [t,books] of data.lives.entries()){
+  for(const i of [8,11,12,14]){
+   const b=books[i],items=household(data,t,i,1)
+   const turn=reply(data,b,items,'Was the milk warm?')
+   const d=items.find(o=>o.id==='cup').days[turn.morning]
+   assert.equal(turn.morning,239)
+   assert.ok(turn.text.toLowerCase().includes(d.dish))
+   assert.ok(turn.text.toLowerCase().includes(d.thermal))
+   assert.equal(/milk/i.test(turn.text),d.dish==='milk')
+   const guest=reply(data,b,items,'Where did they sit?')
+   assert.ok(items.find(o=>o.id==='cup').days[guest.morning].present)
+  }
+ }
 })

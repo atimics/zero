@@ -68,6 +68,14 @@ function conversation(){
  for(const turn of h){
    log.append(node('article',turn.prompt,'mine'))
    const entry=show(name,turn.silent?'[Silence]':turn.text)
+   const days=objects.find(o=>o.id==='cup').days
+   const d=days?.[turn.morning]
+   if(d){
+    const note=node('details','','passage')
+    note.append(node('summary','Simulated morning · Year '+d.year+', month '+d.month))
+    note.ontoggle=()=>{if(note.open&&!note.querySelector('.diary'))note.append(diary(days,d.t))}
+    entry.append(note)
+   }
    const event=book.history[turn.focus]
    if(!event||turn.silent||!turn.voiced?.includes('event:'+turn.focus))continue
    const line=book.plan.findIndex(x=>['year','kind','actor','target'].every(k=>x[k]===event[k]))
@@ -80,9 +88,51 @@ function conversation(){
  const person=(partner.actor===book.author?partner.target:partner.actor).split(' ')[0]
  const tips=writing?['A letter left unopened','Love after war','A chipped cup']:
   [h.length?(h.at(-1).silent?'Who is '+person+'?':h.at(-1).domestic&&!h.at(-1).voiced?.some(v=>v.startsWith('event:'))?'Why?':'What happened next?'):'Who is '+person+'?','What did you have for breakfast?','The letter']
+ if(!writing&&h.at(-1)?.morning!=null){
+   const probes=['Where did '+person+' sit?','What did the rim feel like?','What did you feel?','What did it taste like?']
+   tips.splice(1,2,...probes.filter(p=>!h.some(x=>x.prompt===p)).slice(0,2))
+ }
  $('tips').replaceChildren(...tips.map(t=>button(t,()=>ask(t))))
  log.scrollTop=log.scrollHeight
 }
+function diary(days,t){
+ const box=node('div','','diary')
+ const title=node('small','')
+ const scale=node('div','','months')
+ const ticks=node('div','','ticks')
+ ticks.append(node('span','Year '+days[0].year),node('span','Year '+days.at(-1).year))
+ const slider=node('input')
+ slider.type='range'
+ slider.min=0;slider.max=days.length-1;slider.value=t
+ slider.setAttribute('aria-label','Explore simulated mornings')
+ const notes=node('div','','notes')
+ for(const d of days){
+  const dot=node('i','',d.present?'together':d.lapse?'missed':'')
+  dot.title='Year '+d.year+', month '+d.month
+  scale.append(dot)
+ }
+ function update(){
+  const d=days[Number(slider.value)]
+  const date='Year '+d.year+' · Month '+d.month
+  slider.setAttribute('aria-valuetext',date)
+  title.textContent=date
+  scale.querySelector('.current')?.classList.remove('current')
+  scale.children[d.t].classList.add('current')
+  const seat=d.present?d.guest+' · '+d.place:d.lapse?'Alone · second place set':'Alone'
+  const touch={caught:'Chip against lip',turned:'Cup turned',smooth:'Smooth rim'}[d.touch]
+  notes.replaceChildren(node('div',seat),node('div',d.dish+' · '+d.degrees+' °C · '+d.thermal),node('div',touch+' · '+d.feeling))
+ }
+ slider.oninput=update
+ scale.onclick=e=>{
+  if(e.target.tagName!=='I')return
+  slider.value=Array.prototype.indexOf.call(scale.children,e.target)
+  update()
+ }
+ box.append(node('small','240 simulated mornings'),scale,ticks,slider,node('div','Green · together    Rust · empty place','legend'),title,notes)
+ update()
+ return box
+}
+
 function inventory(){
  $('items').replaceChildren(...names.map(id=>{
   const el=button(id,()=>{selected=id;inventory()},selected===id)
@@ -97,6 +147,7 @@ function inventory(){
  rec.replaceChildren(node('h3',labels[o.id]),node('small','Recall score · '+Math.round(100*o.score)+'%'),
    node('p',o.owners.join(' → ')),node('small',o.mine.length+' encounters · '+o.shared.length+' shared'))
  for(const t of o.shared.slice(-3))rec.append(node('p','Year '+t.year+' · '+t.partner+' · '+t.event.kind))
+ if(o.days)rec.append(diary(o.days,thread().at(-1)?.morning??239))
  rec.append(button((mode==='compose'?'Write about':'Ask about')+' the '+o.id+' →',()=>{
    if(mode==='books')switchTo('chat')
    ask((mode==='compose'?'Write about':'Tell me about')+' the '+o.id+'.')
@@ -135,7 +186,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('listener').onchange=()=>{

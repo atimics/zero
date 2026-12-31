@@ -78,3 +78,15 @@ footer{flex-wrap:wrap;gap:10px}footer span{width:100%}.mobile{display:inline}
 }
 .passage summary{cursor:pointer;margin-top:8px;color:var(--teal);font:500 12px/1.6 system-ui}
 .passage blockquote{margin:10px 0 0;border-left:2px solid #b08352;padding-left:16px;font-style:italic}
+.diary{margin:14px 0;padding:13px;border:1px solid var(--line);background:#fffcf4;border-radius:9px;max-width:400px;white-space:normal}
+.diary small{font-size:10px;letter-spacing:1.1px;color:var(--dim)}
+.months{display:grid;grid-template-rows:repeat(12,4px);grid-auto-flow:column;gap:2px;margin:11px 0 4px}
+.months i{background:#dedbcf;border-radius:1px;cursor:pointer}
+.months .together{background:#448379}
+.months .missed{background:#ba573d}
+.months .current{outline:2px solid #191d1a;outline-offset:1px;z-index:1}
+.ticks{display:flex;justify-content:space-between}
+.ticks,.legend{font:11px system-ui;color:var(--dim)}
+.diary input{width:100%;accent-color:var(--teal);cursor:pointer;margin:5px 0}
+.diary .legend{margin-bottom:12px;white-space:pre-wrap}
+.notes{margin-top:4px;font:15px/1.5 Georgia,serif}

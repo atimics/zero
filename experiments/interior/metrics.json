@@ -1,0 +1,67 @@
+[
+  {
+    "year": 20,
+    "records": 256,
+    "mornings": 61440,
+    "examples": {
+      "thermal": 18944,
+      "touch": 18944,
+      "place": 18944,
+      "feeling": 18944
+    },
+    "loss": {}
+  },
+  {
+    "year": 45,
+    "records": 256,
+    "mornings": 61440,
+    "examples": {
+      "thermal": 18944,
+      "touch": 18944,
+      "place": 18944,
+      "feeling": 18944
+    },
+    "loss": {}
+  },
+  {
+    "year": 70,
+    "records": 256,
+    "mornings": 61440,
+    "examples": {
+      "thermal": 18944,
+      "touch": 18944,
+      "place": 18944,
+      "feeling": 18944
+    },
+    "loss": {}
+  },
+  {
+    "year": 95,
+    "records": 128,
+    "mornings": 30720,
+    "examples": {
+      "thermal": 9472,
+      "touch": 9472,
+      "place": 9472,
+      "feeling": 9472
+    },
+    "loss": {
+      "thermal": {
+        "model": 0.13062229886905466,
+        "baseline": 0.19468706922188234
+      },
+      "touch": {
+        "model": 0.230120841250566,
+        "baseline": 0.24252184965464768
+      },
+      "place": {
+        "model": 0.12213706460936473,
+        "baseline": 0.1707805890211103
+      },
+      "feeling": {
+        "model": 0.16337206788544123,
+        "baseline": 0.23426942567567569
+      }
+    }
+  }
+]
