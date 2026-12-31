@@ -14,11 +14,11 @@ const cue = {
  needle:'needle thread sewing sew repair stitch mend',spoon:'spoon soup bread food hunger ate eat meal'
 }
 const topics = {
- love:'adore love lover loved loves affection heart',war:'war battle fights fought fight enemy peace',
+ love:'adore love lover loved loves affection heart',war:'war battle fights fought fight enemy',
  marriage:'marriage wedding marry married husband spouse wife wed',faith:'faith religion god worship',
- mercy:'mercy forgive forgave pardon',blood:'blood wound hurt stabbed',exile:'exile left leave fled',
- peace:'truce reconcile reconciled peace',trust:'trust believed believe',doubt:'distrust doubt doubted',
- letter:'write wrote sent letter read',estate:'inheritance inherit inherited family estate land dispute property'
+ mercy:'mercy forgive forgave forgiven spared spare pardon',blood:'blood wound hurt stabbed',exile:'exile left leave fled',
+ fire:'fire burned',peace:'truce reconcile reconciled peace',trust:'trust believed believe',doubt:'distrust doubt doubted',
+ letter:'write wrote sent letter read',estate:'poor contested secure inheritance inherit inherited family estate land dispute property'
 }
 export const labels={cup:'A chipped cup',letter:'A folded letter',cloak:'A wool cloak',
  key:'An iron key',comb:'A wooden comb',needle:'A bent needle',spoon:'A worn spoon'}
@@ -121,12 +121,17 @@ export function compose(data,b,o,prompt,turn){
   return best.line
  }).join('\n')
 }
-export function reply(data,b,objects,prompt,thread=[],mode='chat'){
+export function reply(data,b,objects,prompt,thread=[],mode='chat',listener='visitor'){
  const words=split(prompt),last=thread.at(-1),turn=thread.length
  const explicit=names.find(id=>matches(words,cue[id]))
- const e=rank(b.history,e=>evidence(e,b,words)+e.year*.0001)
+ const addressed=!['visitor','child'].includes(listener)&&matches(words,'me us our we')
+ const named=b.history.map(x=>relates(x,b)).find(person=>person!==b.author&&words.includes(first(person).toLowerCase()))|| (addressed&&matches(words,'us we our love loved hate married marry trust fight fought forgive')?listener:null)
+ const subject=Object.keys(topics).find(k=>matches(words,topics[k]))
+ const candidates=b.history.filter(x=>(!named||relates(x,b)===named)&&
+    (!subject||(subject==='estate'?['secure','contested','poor'].includes(x.kind):x.kind===subject)))
+ const e=rank(candidates,x=>evidence(x,b,words)+x.year*.0001)||b.history.at(-1)
  const generic=matches(words,'hello hi hey greetings introduce')||/who are you\b/i.test(prompt)
- const follow=/^(why|how so|what (then|else|happened)|tell me more|and|again|when|what about (it|that))\b/i.test(prompt)
+ const follow=!!last&&!named&&!subject&&!explicit&&/^(why|who|how|then|what about|did|where|go on|what (then|else|happened)|tell me more|and|again|when)\b/i.test(prompt)
  const related=objects.find(x=>x.shared.some(t=>t.event===e))
  const id=explicit||(follow&&last?.id)||(evidence(e,b,words)>0&&related?.id)||objects[0].id
  const o=objects.find(x=>x.id===id)
@@ -138,12 +143,12 @@ export function reply(data,b,objects,prompt,thread=[],mode='chat'){
  const identity=identify.test(prompt)||/what(?: is|'s) my name|who am i/i.test(prompt)
  const echo=/(what did i (say|ask)|repeat my)/i.test(prompt)&&last?.prompt
  const askMeal=matches(words,'breakfast ate eat supper meal lunch')
- const matched=evidence(e,b,words)>0
+ const matched=!!(subject||named)&&candidates.length>0
  const target=explicit||matched||follow?o:heirloom||o
- const about=explicit&&!(matched&&e.kind==='letter'&&explicit==='letter')||
-    matches(words,'miss remember memory ordinary important keep kept matter things objects')
+ const about=!follow&&!subject&&!named&&(explicit||
+    matches(words,'miss remember memory ordinary important keep kept matter things objects'))
  const recipient=!matched&&!explicit&&(words.includes(first(b.recipient).toLowerCase())||matches(words,'child unborn baby daughter'))
- return speak(data,b,target,e,{askMeal,thread,follow,previous:last,explicit:about,matched,greeting:generic,
-   heir:heirloom&&!matched&&!follow,priorName,echo,identity,recipient},
+ return speak(data,b,target,e,{listener,named,subject,words,askMeal,thread,follow,previous:last,explicit:about,matched,greeting:generic,
+   heir:heirloom&&!subject&&!matched&&!follow,priorName,echo,identity,recipient},
    random(JSON.stringify([b.author,b.year,turn,prompt.toLowerCase()])))
 }

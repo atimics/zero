@@ -1,0 +1,18 @@
+105 {
+  asked: 202,
+  hits: 147,
+  silent: 51,
+  followUps: 86,
+  newLater: 38,
+  mercy: 4,
+  mercyHits: 1
+} { love: 16, faith: 13, exile: 8, marriage: 9, mercy: 3, peace: 6 }
+106 {
+  asked: 202,
+  hits: 202,
+  silent: 0,
+  followUps: 124,
+  newLater: 124,
+  mercy: 4,
+  mercyHits: 4
+} {}
