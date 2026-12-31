@@ -53,6 +53,17 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.locator('#prompt').fill('interstellar quasar')
     page.locator('#send').click()
     expect(page.locator('article').last).to_contain_text('[Silence]')
+    pages=json.loads(subprocess.check_output(['node','experiments/page/first.mjs']))
+    page.locator('[data-mode=page]').click()
+    for case in pages:
+        page.locator('#branch').select_option(index=case['branch'])
+        assert page.locator('#messages p').all_text_contents()==case['text'].split('\n\n')
+        page.locator('#messages summary').first.click()
+        expect(page.locator('#messages .months i')).to_have_count(240)
+    page.set_viewport_size(dict(width=375,height=812))
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.set_viewport_size(dict(width=1280,height=720))
+    page.locator('#branch').select_option(index=0)
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3
