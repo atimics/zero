@@ -1,0 +1,386 @@
+[
+  {
+    "branch": 0,
+    "listener": "visitor",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. I set a second place.",
+        "voiced": [
+          "food",
+          "sense:habit:234"
+        ],
+        "morning": 234
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "Maud sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The milk grew cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for Maud.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "listener": "child",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. Rose kept the cup.",
+        "voiced": [
+          "food",
+          "owner:cup"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "Maud sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The milk grew cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for Maud.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "listener": "Maud Longreckon",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had bread and milk. You sat by the hearth.",
+        "voiced": [
+          "food",
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "You married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to you.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "You sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The milk grew cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for you.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "visitor",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. I set a second place.",
+        "voiced": [
+          "food",
+          "sense:habit:230"
+        ],
+        "morning": 230
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "Maud sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The oats were cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for Maud.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "child",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. Rose kept the cup.",
+        "voiced": [
+          "food",
+          "owner:cup"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "I shared the cup with Maud.",
+        "voiced": [
+          "shared:cup"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to Maud.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "Maud sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The oats were cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for Maud.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  },
+  {
+    "branch": 1,
+    "listener": "Maud Longreckon",
+    "seed": 1,
+    "year": 95,
+    "author": "Mera Rillbank",
+    "turns": [
+      {
+        "prompt": "What did you have for breakfast?",
+        "text": "I had honey and oats. You sat by the hearth.",
+        "voiced": [
+          "food",
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Why did you keep it?",
+        "text": "You married me.",
+        "voiced": [
+          "event:3"
+        ]
+      },
+      {
+        "prompt": "What happened next?",
+        "text": "I wrote to you.",
+        "voiced": [
+          "event:4"
+        ]
+      },
+      {
+        "prompt": "Where did Maud sit?",
+        "text": "You sat by the hearth.",
+        "voiced": [
+          "sense:place:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "What did the rim feel like?",
+        "text": "The rim felt smooth.",
+        "voiced": [
+          "sense:touch:116"
+        ],
+        "morning": 116
+      },
+      {
+        "prompt": "Was the milk warm?",
+        "text": "The oats were cold.",
+        "voiced": [
+          "sense:thermal:239"
+        ],
+        "morning": 239
+      },
+      {
+        "prompt": "What did you feel?",
+        "text": "I waited for you.",
+        "voiced": [
+          "sense:feeling:239"
+        ],
+        "morning": 239
+      }
+    ]
+  }
+]

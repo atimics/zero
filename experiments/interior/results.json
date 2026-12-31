@@ -1,0 +1,9 @@
+{
+  "records": 128,
+  "spontaneous": 112,
+  "changedRecall": 64,
+  "changedText": 14,
+  "thermal": 128,
+  "consistent": 128,
+  "places": 128
+}
