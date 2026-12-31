@@ -144,3 +144,10 @@ nav{gap:clamp(12px,2vw,30px)}
 .hatch-tabs [aria-pressed=true]{color:var(--rust);border-color:currentColor}
 .hatch.folio,.hatch .folio{overflow-wrap:anywhere}
 @media(max-width:650px){nav{display:grid;grid-template-columns:repeat(3,1fr);height:102px;gap:0}nav button{font-size:12px}}
+.translating #people,.translating label[for=people]{display:none}
+.tongues .choice{font:14px/1.65 system-ui;margin:8px 0 16px}
+.tongues .choice button{padding:5px 0;margin:0 14px 4px 0;border-bottom:1px solid var(--teal)}
+.tongues .verse:not(:empty){font:italic 23px/1.4 Georgia;color:var(--rust);padding:10px 0;border-top:1px solid var(--line)}
+.tongues cite{font:italic 18px/1.3 Georgia;display:block;margin:4px 0 16px}
+@media(max-width:1220px){.bar{flex-wrap:wrap;height:auto;padding-top:12px}nav{order:3;height:42px;width:100%;gap:0;justify-content:space-between}}
+@media(max-width:760px){nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:76px}nav button{font-size:clamp(10px,2.7vw,12px)}}

@@ -141,6 +141,23 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=375,height=812))
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.set_viewport_size(dict(width=1280,height=720))
+    tongues=json.loads(subprocess.check_output(['node','experiments/tongues/first.mjs']))
+    assert tongues==json.loads(Path('experiments/tongues/first114.json').read_text())
+    page.locator('[data-mode=tongues]').click()
+    for voice in ['dragon','ember','tide','goblin']:
+        page.locator(f'.hatch-tabs button[value={voice}]').click()
+        for j,ed in enumerate(tongues):
+            leaf=page.locator('.tongues .folio').nth(j)
+            script=ed[3]['voices'][voice]
+            assert leaf.locator('p').all_text_contents()==script['body'].split('\n\n')
+            expect(leaf.locator('.verse')).to_be_empty()
+            leaf.locator('.choice button').first.click()
+            expect(leaf.locator('.verse')).to_have_text(script['line'])
+            leaf.locator('summary').click()
+            expect(leaf.locator('details')).to_contain_text('Next keeper')
+    page.set_viewport_size(dict(width=375,height=812))
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.set_viewport_size(dict(width=1280,height=720))
     page.locator('[data-mode=compose]').click()
     page.locator('#tips button').first.click()
     assert len(page.locator('article').last.inner_text().splitlines())>=3

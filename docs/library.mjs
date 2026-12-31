@@ -1,3 +1,4 @@
+import {tonguesView} from './tongues-view.mjs'
 import {hatchView} from './hatch-view.mjs'
 import {riverView} from './river-view.mjs'
 import {circulationView} from './press.mjs'
@@ -48,9 +49,9 @@ function choose(index){
 }
 function conversation(){
  const log=$('messages'),name=book.author.split(' ')[0]
- const hatch=mode==='hatch',river=mode==='river',society=mode==='society',paired=mode==='kept'||society||river||hatch,writing=mode==='compose',noticing=mode==='notice',paging=mode==='page'||noticing||paired,reading=mode==='books'
- $('name').textContent=book.author
- $('role').textContent=(hatch?'The first hatchling':river?'The river archive':society?'The circulating library':paired?'What we kept':noticing?'What returns':paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
+ const tongues=mode==='tongues',hatch=mode==='hatch',river=mode==='river',society=mode==='society',paired=mode==='kept'||society||river||hatch||tongues,writing=mode==='compose',noticing=mode==='notice',paging=mode==='page'||noticing||paired,reading=mode==='books'
+ $('name').textContent=tongues?'The travelling library':book.author
+ $('role').textContent=(tongues?'Tongues of the river':hatch?'The first hatchling':river?'The river archive':society?'The circulating library':paired?'What we kept':noticing?'What returns':paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
  $('clear').hidden=reading||paging
  document.querySelector('form').hidden=reading||paging
  $('prompt').placeholder=writing?'Give '+name+' an object or a subject…':'Ask '+name+' about a memory…'
@@ -63,8 +64,10 @@ function conversation(){
  log.replaceChildren()
  log.classList.toggle('leaf',paging)
  document.querySelector('main').classList.toggle('paired',paired)
+ document.querySelector('main').classList.toggle('translating',tongues)
  if(paired){
-  if(hatch)hatchView(log,data,state)
+  if(tongues)tonguesView(log,data,state)
+  else if(hatch)hatchView(log,data,state)
   else if(river)riverView(log,data,state,choose)
   else if(society)circulationView(log,data,state,choose)
   else openSpread(log,data,state,audience())
@@ -208,7 +211,7 @@ function inventory(){
  for(const t of o.shared.slice(-3))rec.append(node('p','Year '+t.year+' · '+t.partner+' · '+t.event.kind))
  if(o.days)rec.append(diary(o.days,thread().at(-1)?.morning??239))
  rec.append(button((mode==='compose'?'Write about':'Ask about')+' the '+o.id+' →',()=>{
-   if(['books','page','notice','kept','society','river','hatch'].includes(mode))switchTo('chat')
+   if(['books','page','notice','kept','society','river','hatch','tongues'].includes(mode))switchTo('chat')
    ask((mode==='compose'?'Write about':'Tell me about')+' the '+o.id+'.')
    if(innerWidth<1000)$('name').scrollIntoView({block:'start'})
  }))
@@ -245,7 +248,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose','attention','impact','patronage','testimony','complements','errata']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose','attention','impact','patronage','testimony','complements','errata','readings']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('listener').onchange=()=>{
@@ -262,7 +265,7 @@ async function init(){
  $('prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(e.target.value)}}
  const reading=new URLSearchParams(location.search).get('reading')
  choose(state.index)
- if(['kept','society','river','hatch'].includes(reading))switchTo(reading)
+ if(['kept','society','river','hatch','tongues'].includes(reading))switchTo(reading)
  $('prompt').disabled=$('send').disabled=false
  if('serviceWorker' in navigator){
   try{await navigator.serviceWorker.register('./offline.js',{scope:'./'});await navigator.serviceWorker.ready

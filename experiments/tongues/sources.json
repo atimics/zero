@@ -1,0 +1,172 @@
+[
+  {
+    "id": 45,
+    "title": "Anne of Green Gables",
+    "author": "Lucy Maud Montgomery",
+    "start": 94,
+    "end": 10814,
+    "repo": "GITenberg/Anne-of-Green-Gables_45",
+    "path": "45.txt",
+    "sha": "7e82cba3be98da27df4024555e45391f8d4f7b1d"
+  },
+  {
+    "id": 113,
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "start": 104,
+    "end": 9440,
+    "repo": "GITenberg/The-Secret-Garden_113",
+    "path": "113.txt",
+    "sha": "9e17d9bb140a1c75f20071b11e3d10219a4510f1"
+  },
+  {
+    "id": 120,
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "start": 151,
+    "end": 7521,
+    "repo": "GITenberg/Treasure-Island_120",
+    "path": "120.txt",
+    "sha": "5489be98377a7b4bac93b55bfb518d17cae6e68b"
+  },
+  {
+    "id": 1400,
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "start": 47,
+    "end": 20055,
+    "repo": "GITenberg/Great-Expectations_1400",
+    "path": "1400.txt",
+    "sha": "344f6b75b5132d90a96d023b55127b9ea9387130"
+  },
+  {
+    "id": 11,
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "start": 43,
+    "end": 3368,
+    "repo": "GITenberg/Alice-s-Adventures-in-Wonderland_11",
+    "path": "11.txt",
+    "sha": "9d73b1d7447b7ddc158b1b157f5f700d21bd2fb7"
+  },
+  {
+    "id": 16,
+    "title": "Peter Pan",
+    "author": "J. M. Barrie",
+    "start": 87,
+    "end": 6242,
+    "repo": "GITenberg/Peter-Pan_16",
+    "path": "16.txt",
+    "sha": "d8e2ec697a91d9d616f48fc5c458553705532f95"
+  },
+  {
+    "id": 26,
+    "title": "Paradise Lost",
+    "author": "John Milton",
+    "start": 97,
+    "end": 10726,
+    "repo": "GITenberg/Paradise-Lost_26",
+    "path": "26.txt",
+    "sha": "e792b429a8533f2696136af342bdaee87698e035"
+  },
+  {
+    "id": 35,
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "start": 41,
+    "end": 3253,
+    "repo": "GITenberg/The-Time-Machine_35",
+    "path": "35.txt",
+    "sha": "274f8365792e456d976f64578a4b3a71502db45e"
+  },
+  {
+    "id": 55,
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "start": 114,
+    "end": 4755,
+    "repo": "GITenberg/The-Wonderful-Wizard-of-Oz_55",
+    "path": "55.txt",
+    "sha": "4d978dfeb6b30ead21f73beca1eb51d8cb9686cc"
+  },
+  {
+    "id": 174,
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "start": 49,
+    "end": 8535,
+    "repo": "GITenberg/The-Picture-of-Dorian-Gray_174",
+    "path": "174.txt",
+    "sha": "e3de9090fb56f2745adfe21bdf015a4e6e942354"
+  },
+  {
+    "id": 1064,
+    "title": "The Masque of the Red Death",
+    "author": "Edgar Allan Poe",
+    "start": 44,
+    "end": 261,
+    "repo": "GITenberg/The-Masque-of-the-Red-Death_1064",
+    "path": "1064.txt",
+    "sha": "d5c55103508b2021e72cb7010028588c7059b8b8"
+  },
+  {
+    "id": 1515,
+    "title": "The Merchant of Venice",
+    "author": "William Shakespeare",
+    "start": 328,
+    "end": 4513,
+    "repo": "GITenberg/The-Merchant-of-Venice_1515",
+    "path": "1515.txt",
+    "sha": "0a3852e074fe76e3216db8aebb7de31c193ca4cc"
+  },
+  {
+    "id": 1524,
+    "title": "Hamlet, Prince of Denmark",
+    "author": "William Shakespeare",
+    "start": 329,
+    "end": 7055,
+    "repo": "GITenberg/Hamlet-Prince-of-Denmark_1524",
+    "path": "1524.txt",
+    "sha": "5e6aa8da85bdd846a74b8f36310e59246c6b7413"
+  },
+  {
+    "id": 1661,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "start": 63,
+    "end": 12682,
+    "repo": "GITenberg/The-Adventures-of-Sherlock-Holmes_1661",
+    "path": "1661.txt",
+    "sha": "70349ec04e577406123e9d89af4863cd610ccc1e"
+  },
+  {
+    "id": 1934,
+    "title": "Songs of Innocence and Songs of Experience",
+    "author": "William Blake",
+    "start": 123,
+    "end": 1462,
+    "repo": "GITenberg/Songs-of-Innocence-and-Songs-of-Experience_1934",
+    "path": "1934.txt",
+    "sha": "e1694cf97599b98eb536beed722e79d9971565cb"
+  },
+  {
+    "id": 2591,
+    "title": "Grimms' Fairy Tales",
+    "author": "Jacob and Wilhelm Grimm",
+    "start": 121,
+    "end": 9182,
+    "repo": "GITenberg/Grimms-Fairy-Tales_2591",
+    "path": "2591.txt",
+    "sha": "b2f4a0c3e9d68dd950c224ba975042e3e091401a"
+  },
+  {
+    "id": 6130,
+    "title": "The Iliad",
+    "author": "Homer (Alexander Pope translation)",
+    "start": 1971,
+    "end": 23247,
+    "repo": "GITenberg/The-Iliad_6130",
+    "path": "6130.txt",
+    "sha": "9e22372f203efe32f6fb009081a2aedeb3abd6e1"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "development": {
+    "first": 2,
+    "rows": [
+      {
+        "year": 45,
+        "n": 6144,
+        "local": 2472,
+        "pooled": 1440,
+        "changed": 2696,
+        "borrowed": 278
+      },
+      {
+        "year": 70,
+        "n": 6144,
+        "local": 3410,
+        "pooled": 2172,
+        "changed": 2202,
+        "borrowed": 272
+      },
+      {
+        "year": 95,
+        "n": 6144,
+        "local": 3724,
+        "pooled": 2415,
+        "changed": 2020,
+        "borrowed": 256
+      }
+    ],
+    "totals": {
+      "n": 18432,
+      "local": 9606,
+      "pooled": 6027,
+      "changed": 6918,
+      "borrowed": 806
+    }
+  },
+  "test": {
+    "first": 1000,
+    "rows": [
+      {
+        "year": 45,
+        "n": 6144,
+        "local": 2470,
+        "pooled": 1408,
+        "changed": 2758,
+        "borrowed": 236
+      },
+      {
+        "year": 70,
+        "n": 6144,
+        "local": 3434,
+        "pooled": 2106,
+        "changed": 2128,
+        "borrowed": 252
+      },
+      {
+        "year": 95,
+        "n": 6144,
+        "local": 3626,
+        "pooled": 2295,
+        "changed": 2021,
+        "borrowed": 235
+      }
+    ],
+    "totals": {
+      "n": 18432,
+      "local": 9530,
+      "pooled": 5809,
+      "changed": 6907,
+      "borrowed": 723
+    }
+  }
+}
