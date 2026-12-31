@@ -5,7 +5,7 @@ test('ZERO browser runtimes are available', () => {
   for (const name of ['index.html','model.litq8','literary.wasm']) assert.ok(fs.statSync('docs/'+name).size)
 })
 import {household,reply,names,recall} from '../../docs/memory.mjs'
-const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
+const data=Object.fromEntries(['lives','reader','diction','grammar','weights','spoken','context','dwell','links'].map(k=>[k,JSON.parse(fs.readFileSync('docs/'+k+'.json'))]))
 test('all 32 records can talk and write from their own timeline',()=>{
  for(const [branch,books] of data.lives.entries()){
   assert.equal(books.length,16)
@@ -42,13 +42,14 @@ test('a name can be recalled only inside its conversation',()=>{
  assert.match(reply(data,b,o,'what is my name?',h).text,/Lark/)
  assert.doesNotMatch(reply(data,b,o,'what is my name?').text,/Lark/)
 })
-test('editorial weights can withhold a known fact without a scripted fallback',()=>{
+test('direct questions survive manuscript omission, optional disclosures remain gated',()=>{
  const b=data.lives[0][12],items=household(data,0,12,1)
  for(const head of ['open','mention']){
   const muted={...data,dwell:{...data.dwell,[head]:{bias:-100}}}
   const turn=reply(muted,b,items,'the letter')
-  assert.equal(turn.text,'')
-  assert.equal(turn.silent,true)
+  assert.ok(turn.text.includes('Etta wrote to me'))
+  const object=reply(muted,b,items,'the cup')
+  assert.ok(object.voiced.every(x=>!x.startsWith('shared:')&&!x.startsWith('event:')))
  }
  const plain=reply(data,b,items,'the letter')
  assert.ok(plain.text)
@@ -56,4 +57,17 @@ test('editorial weights can withhold a known fact without a scripted fallback',(
  assert.equal(reply(short,b,items,'the letter').text.split('.').length,2)
  assert.equal(reply(data,b,items,'interstellar quasar').silent,true)
  assert.deepEqual(reply(data,{...b,plan:[],final:[]},items,'the letter'),plain)
+})
+test('listeners, silent turns and chronological follow-ups',()=>{
+ const b=data.lives[0][12],items=household(data,0,12,1)
+ const ask=(p,h=[],l='visitor')=>reply(data,b,items,p,h,'chat',l)
+ assert.match(ask('the letter',[],'Etta Peverell').text,/You wrote to me/)
+ const no=ask('quasar')
+ assert.equal(no.focus,-1)
+ assert.equal(ask('what happened next?',[{prompt:'quasar',...no}]).text,'')
+ const start=ask('letter')
+ const after=ask('what happened next?',[{prompt:'letter',...start}])
+ assert.ok(after.year>start.year)
+ const other=data.lives[0][14]
+ assert.equal(reply(data,other,household(data,0,14,1),'peace').year,94)
 })

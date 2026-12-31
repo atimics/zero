@@ -1,3 +1,4 @@
+import {audiences} from './say.mjs'
 import {household,reply,names,labels} from './memory.mjs'
 const $=id=>document.getElementById(id), key='zero.library.v1'
 const draw={
@@ -16,11 +17,16 @@ function button(label,fn,on=false){
 }
 let state={branch:0,index:15,seed:1,threads:{}},data,mode='chat',objects,selected,book
 const store=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{$('status').textContent='Storage unavailable. Chats are temporary.'}}
-const thread=()=>state.threads[[state.branch,state.index,state.seed,mode].join(':')]??=[]
+const audience=()=>mode==='chat'?state.listener:'visitor'
+const thread=()=>{
+ const id=[state.branch,state.index,state.seed,mode]
+ if(audience()!=='visitor')id.push(audience())
+ return state.threads[id.join(':')]??=[]
+}
 const get=async name=>{const res=await fetch('./'+name+'.json');if(!res.ok)throw Error(name);return res.json()}
 const ask=(prompt)=>{
  if(!prompt.trim())return
- const h=thread(),result=reply(data,book,objects,prompt.trim(),h,mode)
+ const h=thread(),result=reply(data,book,objects,prompt.trim(),h,mode,audience())
  h.push({prompt:prompt.trim(),...result})
  if(h.length>40)h.shift()
  selected=result.id
@@ -29,6 +35,7 @@ const ask=(prompt)=>{
 }
 function choose(index){
  state.index=index;book=data.lives[state.branch][index]
+ if(!audiences(book).includes(state.listener))state.listener='visitor'
  objects=household(data,state.branch,index,state.seed)
  selected=thread().at(-1)?.id||objects[0].id
  store();redraw()
@@ -45,6 +52,7 @@ function conversation(){
    const el=node('article')
    el.append(node('small',by,'author'),document.createTextNode(text))
    log.append(el)
+   return el
  }
  log.replaceChildren()
  if(reading){
@@ -55,13 +63,23 @@ function conversation(){
  const h=thread()
  if(!h.length){
    if(writing)show('A new manuscript','Choose a keepsake or name a subject.')
-   else show(name,reply(data,book,objects,'hello').text)
+   else show(name,reply(data,book,objects,'hello',[],mode,audience()).text)
  }
- for(const turn of h){log.append(node('article',turn.prompt,'mine'));show(name,turn.silent?'[Silence]':turn.text)}
+ for(const turn of h){
+   log.append(node('article',turn.prompt,'mine'))
+   const entry=show(name,turn.silent?'[Silence]':turn.text)
+   const event=book.history[turn.focus]
+   if(!event||turn.silent||!turn.voiced?.includes('event:'+turn.focus))continue
+   const line=book.plan.findIndex(x=>['year','kind','actor','target'].every(k=>x[k]===event[k]))
+   if(line<0||!book.final[line])continue
+   const ref=node('details','','passage')
+   ref.append(node('summary','Year '+event.year+' · Read the manuscript line'),node('blockquote',book.final[line]))
+   entry.append(ref)
+ }
  const partner=book.history.find(x=>x.actor!==x.target&&x.kind==='love')||book.history.find(x=>x.actor!==x.target)
  const person=(partner.actor===book.author?partner.target:partner.actor).split(' ')[0]
  const tips=writing?['A letter left unopened','Love after war','A chipped cup']:
-  [h.length?'What happened next?':'Who is '+person+'?','What did you have for breakfast?','The letter']
+  [h.length?(h.at(-1).silent?'Who is '+person+'?':h.at(-1).domestic&&!h.at(-1).voiced?.some(v=>v.startsWith('event:'))?'Why?':'What happened next?'):'Who is '+person+'?','What did you have for breakfast?','The letter']
  $('tips').replaceChildren(...tips.map(t=>button(t,()=>ask(t))))
  log.scrollTop=log.scrollHeight
 }
@@ -87,6 +105,11 @@ function inventory(){
 }
 function redraw(){
  const lives=data.lives[state.branch]
+ $('audience').hidden=mode!=='chat'
+ $('listener').replaceChildren(...audiences(book).map(id=>{
+   const label=id==='visitor'?'A visitor':id==='child'?'A future child':id
+   return new Option(label,id,false,id===state.listener)
+ }))
  $('branch').selectedIndex=state.branch;$('date').textContent='Year '+book.year
  $('ages').replaceChildren(...['I','II','III','IV'].map((n,i)=>{
   const btn=button(n,()=>choose(i*4+state.index%4),Math.floor(state.index/4)===i)
@@ -112,9 +135,14 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context','dwell']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
+ $('listener').onchange=()=>{
+   state.listener=$('listener').value
+   $('prompt').value=''
+   choose(state.index)
+ }
  $('branch').onchange=()=>{state.branch=$('branch').selectedIndex;choose(state.index)}
  $('simulate').onclick=()=>{state.seed++;choose(state.index)}
  $('clear').onclick=()=>{if(thread().length&&confirm('Clear this conversation on this device?')){thread().length=0;choose(state.index)}}

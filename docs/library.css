@@ -69,3 +69,12 @@ section{border:0;padding:0;margin-top:16px}h2{font-size:25px}.title{padding-bott
 #messages{flex:none;height:32vh;min-height:195px}#items{gap:1px}#items button{font-size:10px}#items svg{width:25px}
 footer{flex-wrap:wrap;gap:10px}footer span{width:100%}.mobile{display:inline}
 }
+#audience{grid-column:1/-1;min-width:0}
+#listener{margin-bottom:12px}
+@media(max-width:999px){
+ #audience:not([hidden]){display:flex;gap:12px;align-items:center}
+ #audience label{white-space:nowrap}
+ #listener{margin:0;min-width:0;flex:1}
+}
+.passage summary{cursor:pointer;margin-top:8px;color:var(--teal);font:500 12px/1.6 system-ui}
+.passage blockquote{margin:10px 0 0;border-left:2px solid #b08352;padding-left:16px;font-style:italic}
