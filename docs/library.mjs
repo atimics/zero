@@ -1,3 +1,4 @@
+import {openSpread} from './kept.mjs'
 import {notice} from './notice.mjs'
 import {writePage} from './page.mjs'
 import {audiences} from './say.mjs'
@@ -19,7 +20,7 @@ function button(label,fn,on=false){
 }
 let state={branch:0,index:15,seed:1,threads:{}},data,mode='chat',objects,selected,book
 const store=()=>{try{localStorage.setItem(key,JSON.stringify(state))}catch{$('status').textContent='Storage unavailable. Chats are temporary.'}}
-const audience=()=>['chat','page','notice'].includes(mode)?state.listener:'visitor'
+const audience=()=>['chat','page','notice','kept'].includes(mode)?state.listener:'visitor'
 const thread=()=>{
  const id=[state.branch,state.index,state.seed,mode]
  if(audience()!=='visitor')id.push(audience())
@@ -44,9 +45,9 @@ function choose(index){
 }
 function conversation(){
  const log=$('messages'),name=book.author.split(' ')[0]
- const writing=mode==='compose',noticing=mode==='notice',paging=mode==='page'||noticing,reading=mode==='books'
+ const paired=mode==='kept',writing=mode==='compose',noticing=mode==='notice',paging=mode==='page'||noticing||paired,reading=mode==='books'
  $('name').textContent=book.author
- $('role').textContent=(noticing?'What returns':paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
+ $('role').textContent=(paired?'What we kept':noticing?'What returns':paging?'The second place':reading?'Manuscript':writing?'Compose with':'Conversation')+' · Year '+book.year
  $('clear').hidden=reading||paging
  document.querySelector('form').hidden=reading||paging
  $('prompt').placeholder=writing?'Give '+name+' an object or a subject…':'Ask '+name+' about a memory…'
@@ -58,6 +59,12 @@ function conversation(){
  }
  log.replaceChildren()
  log.classList.toggle('leaf',paging)
+ document.querySelector('main').classList.toggle('paired',paired)
+ if(paired){
+  openSpread(log,data,state,audience())
+  log.scrollTop=0
+  return
+ }
  if(paging){
   const days=objects.find(o=>o.id==='cup').days
   if(noticing){
@@ -195,14 +202,14 @@ function inventory(){
  for(const t of o.shared.slice(-3))rec.append(node('p','Year '+t.year+' · '+t.partner+' · '+t.event.kind))
  if(o.days)rec.append(diary(o.days,thread().at(-1)?.morning??239))
  rec.append(button((mode==='compose'?'Write about':'Ask about')+' the '+o.id+' →',()=>{
-   if(['books','page','notice'].includes(mode))switchTo('chat')
+   if(['books','page','notice','kept'].includes(mode))switchTo('chat')
    ask((mode==='compose'?'Write about':'Tell me about')+' the '+o.id+'.')
    if(innerWidth<1000)$('name').scrollIntoView({block:'start'})
  }))
 }
 function redraw(){
  const lives=data.lives[state.branch]
- $('audience').hidden=!['chat','page','notice'].includes(mode)
+ $('audience').hidden=!['chat','page','notice','kept'].includes(mode)
  $('listener').replaceChildren(...audiences(book).map(id=>{
    const label=id==='visitor'?'A visitor':id==='child'?'A future child':id
    return new Option(label,id,false,id===state.listener)
@@ -232,7 +239,7 @@ const dialog=document.querySelector('dialog')
 $('about').onclick=()=>dialog.showModal()
 $('close').onclick=()=>dialog.close()
 async function init(){
- const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose','attention']
+ const files=['lives','diction','grammar','weights','reader','spoken','context','dwell','links','interior','prose','attention','impact']
  data=Object.fromEntries(await Promise.all(files.map(async k=>[k,await get(k)])))
  try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&data.lives[saved.branch]?.[saved.index]&&saved.threads)state=saved}catch{}
  $('listener').onchange=()=>{
@@ -247,7 +254,9 @@ async function init(){
  for(const b of document.querySelectorAll('nav button'))b.onclick=()=>switchTo(b.dataset.mode)
  document.querySelector('form').onsubmit=e=>{e.preventDefault();ask($('prompt').value)}
  $('prompt').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(e.target.value)}}
+ if(new URLSearchParams(location.search).get('reading')==='kept')mode='kept'
  choose(state.index)
+ if(mode==='kept')switchTo('kept')
  $('prompt').disabled=$('send').disabled=false
  if('serviceWorker' in navigator){
   try{await navigator.serviceWorker.register('./offline.js',{scope:'./'});await navigator.serviceWorker.ready
