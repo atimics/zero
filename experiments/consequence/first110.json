@@ -1,0 +1,102 @@
+[
+  {
+    "author": "Mera Rillbank",
+    "year": 95,
+    "seed": 1,
+    "listener": "visitor",
+    "branch": 0,
+    "object": "pillow",
+    "t": 233,
+    "text": "I had written to Maud. I remember the pillow in April. Maud sat by the hearth, and we shared the pillow. I knew Maud’s hands by touch, and the linen felt cool against my palm.\n\nThe pillow needed mending five years later. I sewed the seam in the bedroom.\n\nMaud had fought me. I needed money. In January, I sold the shawl. The pillow was in the bedroom, and the linen was worn.\n\nThe next month, I turned the pillow.\n\nI left the pillow untouched. I set a second place. The milk was cool. I ate alone.\n\nI hid the pillow in the chest and closed the lid.",
+    "paragraphs": [
+      {
+        "t": 147,
+        "text": "I had written to Maud. I remember the pillow in April. Maud sat by the hearth, and we shared the pillow. I knew Maud’s hands by touch, and the linen felt cool against my palm.",
+        "object": "pillow",
+        "action": "share"
+      },
+      {
+        "t": 207,
+        "text": "The pillow needed mending five years later. I sewed the seam in the bedroom.",
+        "object": "pillow",
+        "action": "mend"
+      },
+      {
+        "t": 228,
+        "text": "Maud had fought me. I needed money. In January, I sold the shawl. The pillow was in the bedroom, and the linen was worn.",
+        "object": "shawl",
+        "action": "sell"
+      },
+      {
+        "t": 229,
+        "text": "The next month, I turned the pillow.",
+        "object": "pillow",
+        "action": "use"
+      },
+      {
+        "t": 233,
+        "text": "I left the pillow untouched. I set a second place. The milk was cool. I ate alone.",
+        "object": "pillow",
+        "action": "avoid"
+      },
+      {
+        "t": 239,
+        "text": "I hid the pillow in the chest and closed the lid.",
+        "object": "pillow",
+        "action": "hide"
+      }
+    ],
+    "estimate": 0.6874979540627345,
+    "changed": 65
+  },
+  {
+    "author": "Mera Rillbank",
+    "year": 95,
+    "seed": 1,
+    "listener": "visitor",
+    "branch": 1,
+    "object": "pillow",
+    "t": 231,
+    "text": "I had written to Maud. I remember the pillow in April. Maud sat by the hearth, and we shared the pillow. I knew Maud’s hands by touch, and the linen felt cool against my palm.\n\nThe pillow needed mending four years later. I sewed the seam in the bedroom.\n\nMaud had fought me. Two years later, I turned the pillow. The linen was worn.\n\nI left the pillow untouched. The oats were warm, and I ate alone.\n\nIn June, I lost the scarf. The pillow was in the bedroom, and the linen was worn.\n\nI hid the pillow in the chest. The linen was worn. I closed the lid.",
+    "paragraphs": [
+      {
+        "t": 147,
+        "text": "I had written to Maud. I remember the pillow in April. Maud sat by the hearth, and we shared the pillow. I knew Maud’s hands by touch, and the linen felt cool against my palm.",
+        "object": "pillow",
+        "action": "share"
+      },
+      {
+        "t": 202,
+        "text": "The pillow needed mending four years later. I sewed the seam in the bedroom.",
+        "object": "pillow",
+        "action": "mend"
+      },
+      {
+        "t": 228,
+        "text": "Maud had fought me. Two years later, I turned the pillow. The linen was worn.",
+        "object": "pillow",
+        "action": "use"
+      },
+      {
+        "t": 231,
+        "text": "I left the pillow untouched. The oats were warm, and I ate alone.",
+        "object": "pillow",
+        "action": "avoid"
+      },
+      {
+        "t": 233,
+        "text": "In June, I lost the scarf. The pillow was in the bedroom, and the linen was worn.",
+        "object": "scarf",
+        "action": "lose"
+      },
+      {
+        "t": 239,
+        "text": "I hid the pillow in the chest. The linen was worn. I closed the lid.",
+        "object": "pillow",
+        "action": "hide"
+      }
+    ],
+    "estimate": 0.6889984053327705,
+    "changed": 65
+  }
+]

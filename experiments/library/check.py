@@ -80,6 +80,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.set_viewport_size(dict(width=1280,height=720))
     page.locator('#branch').select_option(index=0)
     pair=json.loads(subprocess.check_output(['node','experiments/consequence/first.mjs']))
+    assert pair==json.loads(Path("experiments/consequence/first110.json").read_text())
     page.locator('[data-mode=kept]').click()
     for j,reading in enumerate(pair):
         leaf=page.locator('.folio').nth(j)
