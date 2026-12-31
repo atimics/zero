@@ -55,7 +55,7 @@ export function realize(data,fact,rng){
     continue
    }
    function grow(token,bit){
-    const {type,form,prior}=token
+    const {type,form,prior=0}=token
     const prev=seq.at(-1)
     // Enforce case binding and singular determiners, regardless of clause order.
     if(type==='J'&&fact.quality&&!['the','my','a'].includes(prev))return
