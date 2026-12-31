@@ -54,6 +54,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     page.locator('#send').click()
     expect(page.locator('article').last).to_contain_text('[Silence]')
     pages=json.loads(subprocess.check_output(['node','experiments/page/first.mjs']))
+    assert pages==json.loads(Path("experiments/page/first108.json").read_text())
     page.locator('[data-mode=page]').click()
     for case in pages:
         page.locator('#branch').select_option(index=case['branch'])
