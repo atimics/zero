@@ -101,8 +101,37 @@ function experience(data,e,b){
  return fact
 }
 const traits={cup:'chipped',letter:'folded',cloak:'woollen',key:'iron',comb:'wooden',needle:'bent',spoon:'worn'}
-export function ingredients(book){
- return book.estate<6?['bread','water']:book.dispute?['bread','milk']:['oats','honey']
+import {ingredients,retrieve,association} from './interior.mjs'
+export {ingredients}
+// Nominal phrases carry grammatical case. The same decoder orders the
+// participants, predicates, properties and relations for every speaker.
+const nominal=(type,head,det='the',modifier)=>word(type,[det,modifier,head].filter(Boolean).join(' '))
+const body=(part,det='my')=>nominal('O',part,det)
+function sensory(b,d,k){
+ const state=(actor,property,action='was')=>({actor,property:word('J',property),action:verb(action)})
+ const atTable=()=>({actor:person(d.guest,b,true),action:verb('sat'),
+   relation:literal('by'),location:nominal('O',d.place)})
+ if(k==='taste')return state(nominal('S',d.dish==='oats'?'honey':d.dish),d.taste,'tasted')
+ if(k==='texture')return state(nominal('S',d.dish==='oats'?'oats':'bread'),d.texture,d.dish==='oats'?'were':'was')
+ if(k==='thermal'){
+  const actor=nominal('S',d.dish)
+  return state(actor,d.thermal,d.dish==='oats'?'were':d.dish==='milk'&&d.degrees<32?'grew':'was')
+ }
+ if(k==='place'&&d.present)return atTable()
+ if(k==='touch'){
+  if(d.touch==='caught')return {actor:nominal('S','chip'),action:choices(['caught','scratched']),patient:body('lip')}
+  if(d.touch==='turned')return {actor:self,action:verb('found'),object:nominal('O','edge','the','smooth')}
+  return state(nominal('S','rim'),'smooth','felt')
+ }
+ if(k==='habit'||k==='place'){
+  if(d.lapse)return {actor:self,action:verb('set'),object:nominal('O','place','a','second')}
+  if(d.present)return atTable()
+  return state(self,'alone','ate')
+ }
+ if(d.feeling==='waiting')return {actor:self,action:verb('waited'),relation:literal('for'),who:person(d.guest,b,false)}
+ if(d.feeling==='pain')return {actor:nominal('S','lip','my'),action:choices(['stung','hurt'])}
+ if(d.feeling==='longing')return {actor:self,action:verb('missed'),who:person(d.guest,b,false)}
+ return state(self,{comfort:'safe',unease:'uneasy',quiet:'calm'}[d.feeling],'felt')
 }
 function meal(b){
  const food=ingredients(b)
@@ -146,7 +175,15 @@ export function speak(data,book,o,e,options,rng){
   const worth=Math.sqrt(open*mention)
   return {event,index,open,mention,worth,link,together,attached}
  })
+ const {channel}=options
  const pool=[]
+ function remember(d,k,score,direct=false){
+  if(!d)return
+  const id='sense:'+k+':'+d.t
+  if(!direct&&seen.has(id))return
+  const link=d.present&&k==='place'?b.history[d.origin]:null
+  pool.push({id,fact:sensory(b,d,k),score,event:link,direct,morning:d.t,channel:k})
+ }
  function bid(id,fact,score,event=null,direct=false){
   if(!direct&&seen.has(id))return
   pool.push({id,fact,score:Math.min(1,score),event,direct})
@@ -166,13 +203,16 @@ export function speak(data,book,o,e,options,rng){
   if(priorName)bid('visitor',{speaker:self,action:verb('remember'),listener:word('O',priorName)},1,null,true)
  }else if(recipient)bid('recipient',{speaker:self,action:verb('remember'),who:b.role==='future'?noun('child'):word('O',first(b.recipient))},1,null,true)
  else if(greeting)bid('intro',{speaker:self,action:verb('am'),person:word('O',b.author)},1,null,true)
- else if(direct&&!askMeal){
+ else if(channel&&o.days){
+  const d=retrieve(o.days,channel,named,previous,words,listener)
+  remember(d,channel,1,true)
+ }else if(direct&&!askMeal){
   // A question is evidence that the listener wants this specific fact.
   // Manuscript omission alone is weak evidence for declining a direct question.
   const relevant=subject?direct:scored.filter(r=>partner(b,r.event)===named)
    .sort((a,b)=>Number(personal.has(b.event.kind))-Number(personal.has(a.event.kind))||b.worth-a.worth)[0]
   tell(relevant,1,true)
- }else if(prior&&why&&previous.voiced.includes('shared:'+o.id)){
+ }else if(prior&&why&&(previous.voiced.includes('shared:'+o.id)||previous.channel==='place')){
   tell(prior,1)
  }else if(prior&&(!domestic||next||!why)){
   const remaining=scored.filter(r=>partner(b,r.event)===partner(b,prior.event)&&!seen.has('event:'+r.index)&&r!==prior)
@@ -181,7 +221,14 @@ export function speak(data,book,o,e,options,rng){
   const chosen=candidates[0]||(!next&&!why&&remaining.sort((a,b)=>b.worth-a.worth)[0])
   if(chosen)tell(chosen,1)
  }else if(domestic){
-  if(askMeal)bid('food',meal(b),1,null,true)
+  if(askMeal){
+   bid('food',meal(b),1,null,true)
+   if(o.days){
+    const {d,k,value}=association(o.days,listener)
+    const weight=child&&owner ? .88 : Math.min(1,.81+.19*value)
+    remember(d,k,weight)
+   }
+  }
   if(o.mine.length&&!next)bid('object:'+o.id,possession(o),.52+.45*o.score)
   if(owner&&!next)bid('owner:'+o.id,{speaker:person(owner,b,true),action:verb('kept'),object:noun(o.id)},child ? .99:o.score*.77)
   if(anchor&&anchor.open>=.25){
@@ -198,7 +245,7 @@ export function speak(data,book,o,e,options,rng){
  }
  pool.sort((a,b)=>Number(b.direct)-Number(a.direct)||b.score-a.score)
  const lines=[],voiced=[]
- let last=null,remaining=1
+ let last=null,remaining=1,morning,detail
  for(const item of pool){
   // A single direct question gets a single answer. Additional memories need a link.
   if(!follow&&lines.length&&item.id.startsWith('owner:')&&voiced.includes('object:'+o.id))continue
@@ -214,7 +261,13 @@ export function speak(data,book,o,e,options,rng){
   lines.push(realize(data,item.fact,rng))
   voiced.push(item.id)
   if(item.event)last=item.event
+  if(item.morning!=null){
+   morning=item.morning
+   detail=item.channel
+   break
+  }
+  if(item.id==='food'&&o.days)morning=o.days.at(-1).t
   if(follow||item.id.startsWith('event:')||item.id.startsWith('shared:')||item.id.startsWith('owner:'))break
  }
- return {text:lines.join(' '),silent:!lines.length,domestic:domestic&&!!lines.length,voiced,id:o.id,focus:b.history.indexOf(last),year:last?.year}
+ return {morning,channel:detail,text:lines.join(' '),silent:!lines.length,domestic:domestic&&!!lines.length,voiced,id:o.id,focus:b.history.indexOf(last),year:last?.year}
 }

@@ -14,7 +14,6 @@ export function mornings(b,seed){
  const home=seed+'|'+b.author
  let guest=null,away=false,habit=0,ache=0,avoid=0,stress=0
  let origin=-1
- const side=draw(home+'|hand')<.5?'left':'right'
  const food=ingredients(b)
  for(let t=0;t<240;t++){
   const year=b.year-19+Math.floor(t/12),month=t%12+1
@@ -49,8 +48,10 @@ export function mornings(b,seed){
   habit=.94*habit+.06*Number(present)
   avoid=caught ? .92:.87*avoid
   ache=Math.min(1,.90*ache+.28*Number(lapse)+.08*stress)
-  const feeling=lapse?'waiting':caught?'pain':ache>.32?'longing':present?'comfort':stress>.4?'unease':'quiet'
-  days.push({t,year,month,food,guest,origin,present,place,side,expected,lapse,delay,dish,degrees,thermal,
+  const feeling=lapse?'waiting':caught?'pain':present?'comfort':ache>.32?'longing':stress>.4?'unease':'quiet'
+  const taste=dish==='oats'? (degrees<32?'sticky':'sweet') :dish==='milk'?(degrees<22?'bland':'sweet'):'plain'
+  const texture=dish==='oats'?(delay>12?'thick':'soft'):(rand('bread')<.3+stress*.4?'hard':'soft')
+  days.push({t,year,month,food,guest,origin,present,place,taste,texture,expected,lapse,delay,dish,degrees,thermal,
    touch,feeling,habit,ache,stress,surprise})
   stress*=.93
  }
@@ -88,4 +89,57 @@ export function encode(b,seed,weights){
   }
  }
  return days
+}
+
+export function sense(words,last){
+ const has=xs=>xs.split(' ').some(x=>words.includes(x))
+ if(has('taste tasted sweet sticky flavour flavor bland'))return 'taste'
+ if(has('bread texture hard soft crust')&&!has('breakfast'))return 'texture'
+ if(has('rim lip lips chip edge rough sharp smooth'))return 'touch'
+ if(has('sit sat sitting seat seated chair hearth window opposite')||has('side')&&has('table'))return 'place'
+ if(has('spoons setting places alone waiting waited')||has('place')&&has('table breakfast second'))return 'habit'
+ if(has('milk oats honey porridge water')||has('temperature hot warm cool cold')&&(last?.morning!=null||has('water food breakfast')))return 'thermal'
+ if(has('felt feel feelings lonely ache')&&!has('cloak needle key comb')||has('miss')&&last?.morning!=null)return 'feeling'
+ return null
+}
+
+// A question about the food concerns the current meal. A remembered seat
+// requires actual co-presence. Other probes stay with the recalled episode.
+export function retrieve(days,channel,named,last,words,listener){
+ const today=days.at(-1)
+ const prior=days[last?.morning]
+ if(['thermal','taste','texture'].includes(channel)){
+  if(prior&&words.some(w=>['then','that','it'].includes(w))&&!words.includes('today'))return prior
+  return today
+ }
+ if(words.includes('today')&&channel!=='place')return today
+ if(channel==='place'){
+  if(words.includes('today'))return (!named||today.guest===named&&today.present)?today:null
+  const visits=days.filter(d=>d.present&&(!named||d.guest===named))
+  if(prior?.present&&(!named||prior.guest===named))return prior
+  return visits.sort((a,b)=>b.recall.place-a.recall.place)[0]
+ }
+ if(prior&&!words.includes('ever')&&(!named||prior.guest===named))return prior
+ const k=channel==='habit'?'feeling':channel
+ const candidates=days.filter(d=>!named||d.guest===named)
+ const value=d=>d.recall[k]+Number(listener===d.guest)*.15+Number(d.lapse&&channel==='habit')*.6
+ return candidates.sort((a,b)=>value(b)-value(a))[0]
+}
+
+// A change of routine may bring back a related earlier morning.
+export function association(days,listener){
+ const today=days.at(-1)
+ const options=[]
+ for(const d of days){
+  if(d.guest!==today.guest)continue
+  if(d.present&&!today.present){
+   options.push({d,k:'place',value:d.recall.place+(listener===d.guest ? .62:0)})
+  }
+  if(d.lapse&&!today.present)options.push({d,k:'habit',value:d.recall.feeling+.55})
+  if(d===today||d.touch!=='smooth'&&d.touch===today.touch){
+   options.push({d,k:'touch',value:d.recall.touch+(d.touch==='caught' ? .32:0)})
+  }
+ }
+ options.push({d:today,k:'thermal',value:today.recall.thermal+.35})
+ return options.sort((a,b)=>b.value-a.value)[0]
 }
