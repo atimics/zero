@@ -1,0 +1,562 @@
+[
+  {
+    "seed": 1,
+    "years": [
+      {
+        "year": 20,
+        "state": {
+          "age": 336,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin ferrymen",
+          "brood": 1,
+          "debt": 0,
+          "trust": 3,
+          "keeper": "the Flint daughters",
+          "shelves": 1,
+          "rights": true,
+          "ember": 20,
+          "tide": 42,
+          "emberSchisms": 1,
+          "tideSchisms": 0
+        },
+        "texts": {
+          "dragon": "I met Gillen. I forgave the shepherd’s due.\n\nI accepted the heart-scale. I saw that my first hatchling broke the shell.\n\nI circled the shrine and granted the Ashkeepers passage. I suppose that the goblin ferrymen rescued the stranded children.",
+          "ember": "I opened the book of coals. Our rivals rang the drowned bell, and I foretold an empty nest.\n\nI consecrated the cradle of fire. I noticed that the White Ash brothers renounced the book of coals.\n\nI amended the prophecy of fire. The royal guard rescued the stranded children.",
+          "tide": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow. I copied the prophecy of rain.\n\nI thought that the goblin ferrymen rescued the stranded children.",
+          "goblin": "I noticed that the Flint daughters signed the first treaty. The river erased our oldest deeds.\n\nOur tunnels reached the roost chimney, and the Ashkeepers sealed the brood hoard. The Flint daughters registered the right of passage.\n\nI filed the names of the missing. The goblin ferrymen rescued the stranded children."
+        }
+      },
+      {
+        "year": 45,
+        "state": {
+          "age": 361,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin ferrymen",
+          "brood": 2,
+          "debt": 1,
+          "trust": 3,
+          "keeper": "the Reed sons",
+          "shelves": 1,
+          "rights": true,
+          "ember": 24,
+          "tide": 52,
+          "emberSchisms": 1,
+          "tideSchisms": 0
+        },
+        "texts": {
+          "dragon": "I remembered Gillen. I recognized Brin.\n\nI demanded the winter meat for my young. I remembered that my first hatchling broke the shell.\n\nI circled the shrine. I granted the Ashkeepers passage.\n\nI thought how the goblin ferrymen rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our rivals rang the drowned bell. I foretold a living heir.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.\n\nI thought how the king’s men rescued the stranded children.",
+          "tide": "I inherited the book of soundings. Our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. I copied the prophecy of rain.\n\nI believe that the goblin ferrymen rescued the stranded children.",
+          "goblin": "I observed that the Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. I saw that the Ashkeepers sealed the brood hoard.\n\nThe Reed sons registered the right of passage. I filed the names of the missing. The goblin ferrymen rescued the stranded children."
+        }
+      },
+      {
+        "year": 70,
+        "state": {
+          "age": 386,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin council",
+          "brood": 2,
+          "debt": 2,
+          "trust": 3,
+          "keeper": "the Copper sisters",
+          "shelves": 2,
+          "rights": true,
+          "ember": 21,
+          "tide": 33,
+          "emberSchisms": 2,
+          "tideSchisms": 1
+        },
+        "texts": {
+          "dragon": "I recognized Willem. I demanded the winter meat for my young and buried my smallest child.\n\nMy first hatchling broke the shell. I circled the shrine and granted the Ashkeepers passage.\n\nThe goblin council rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our priests rang the bronze bell, and I foretold an empty nest.\n\nI consecrated the cradle of fire. The White Ash brothers renounced the book of coals.\n\nI amended the prophecy of fire. I thought that the royal guard rescued the stranded children.",
+          "tide": "I inherited the book of soundings. Our rivals rang the bronze bell, and I foretold an empty nest.\n\nI washed the firstborn’s shadow. I observed that the Salt sisters renounced the book of soundings.\n\nI amended the prophecy of rain. I thought that the goblin council rescued the stranded children.",
+          "goblin": "The Copper sisters inherited the names of the missing. I saw that the Reed sons gave the keys to the Copper sisters.\n\nOur tunnels reached the roost chimney, and the Ashkeepers sealed the brood hoard. The Copper sisters registered the right of passage.\n\nI filed the names of the missing. I saw that the goblin council rescued the stranded children."
+        }
+      },
+      {
+        "year": 95,
+        "state": {
+          "age": 411,
+          "hatch": false,
+          "fire": true,
+          "rescuer": "the Tide sisters",
+          "brood": 1,
+          "debt": 5,
+          "trust": 1,
+          "keeper": "the Chalk brothers",
+          "shelves": 1,
+          "rights": true,
+          "ember": 20,
+          "tide": 47,
+          "emberSchisms": 2,
+          "tideSchisms": 1
+        },
+        "texts": {
+          "dragon": "I demanded the winter meat for my young and buried my smallest child. I refused the heart-scale, and the mountain kept my silence.\n\nI set fire to the shrine and granted the Ashkeepers passage. I thought that the Tide sisters rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our rivals rang the drowned bell, and I foretold an empty nest.\n\nI consecrated the cold hearth. I copied the prophecy of fire.\n\nThe Tide sisters rescued the stranded children.",
+          "tide": "I inherited the book of soundings. I remembered that our priests rang the drowned bell. I foretold an empty nest.\n\nI washed the vacant cradle. I copied the prophecy of rain.\n\nThe Tide sisters rescued the stranded children.",
+          "goblin": "I saw that the Copper sisters gave the keys to the Chalk brothers. The river erased the lower tablets.\n\nOur tunnels reached the roost chimney, and the Ashkeepers guarded the empty roost. I saw that the Chalk brothers registered the right of passage.\n\nI sought the tribute roll. I suppose that the Tide sisters rescued the stranded children."
+        }
+      }
+    ],
+    "notices": [
+      {
+        "author": "Ansel Peverell",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Gillen Gannet",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Lyra Rillbank",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Simon Longreckon",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Alma Peverell",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Brin Gannet",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Nell Longreckon",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Sera Rillbank",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Rose Rillbank",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Tobin Longreckon",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Vesper Peverell",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Willem Gannet",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Corin Gannet",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Etta Peverell",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Maud Longreckon",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Mera Rillbank",
+        "year": 95,
+        "review": {
+          "author": "Mera Rillbank",
+          "year": 95,
+          "original": "the king’s men",
+          "candidate": "the Tide sisters",
+          "side": "tide",
+          "truth": "the Tide sisters",
+          "correct": true,
+          "cost": 0.7117020597029478,
+          "sources": [
+            {
+              "name": "dragon · 95",
+              "faction": "dragon",
+              "subject": "the Tide sisters",
+              "side": "tide",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "ember · 95",
+              "faction": "ember",
+              "subject": "the Tide sisters",
+              "side": "tide",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "tide · 95",
+              "faction": "tide",
+              "subject": "the Tide sisters",
+              "side": "tide",
+              "witness": true,
+              "loose": false
+            },
+            {
+              "name": "goblin · 95",
+              "faction": "goblin",
+              "subject": "the Tide sisters",
+              "side": "tide",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "Undated tide leaf",
+              "faction": "tide",
+              "subject": "the goblin ferrymen",
+              "side": "goblin",
+              "witness": false,
+              "loose": true
+            }
+          ],
+          "x": {
+            "bias": 1,
+            "cost": 0.7117020597029478,
+            "attested": 1,
+            "undatedOnly": 0,
+            "agreement": 1,
+            "split": 1,
+            "official": 0
+          },
+          "reward": 0.28829794029705225
+        },
+        "published": true,
+        "text": "The dragon’s account credited the Tide sisters, and an undated leaf credited the goblin ferrymen. I withdrew my account of the rescue. The Tide sisters rescued the stranded children. I lost much of my standing."
+      }
+    ]
+  },
+  {
+    "seed": 1,
+    "years": [
+      {
+        "year": 20,
+        "state": {
+          "age": 336,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin ferrymen",
+          "brood": 1,
+          "debt": 0,
+          "trust": 3,
+          "keeper": "the Flint daughters",
+          "shelves": 1,
+          "rights": true,
+          "ember": 20,
+          "tide": 42,
+          "emberSchisms": 1,
+          "tideSchisms": 0
+        },
+        "texts": {
+          "dragon": "I met Gillen. I forgave the shepherd’s due.\n\nI accepted the heart-scale. I saw that my first hatchling broke the shell.\n\nI circled the shrine and granted the Ashkeepers passage. I suppose that the goblin ferrymen rescued the stranded children.",
+          "ember": "I opened the book of coals. Our rivals rang the drowned bell, and I foretold an empty nest.\n\nI consecrated the cradle of fire. I noticed that the White Ash brothers renounced the book of coals.\n\nI amended the prophecy of fire. The royal guard rescued the stranded children.",
+          "tide": "I opened the book of soundings. Our priests rang the drowned bell, and I foretold a living heir.\n\nI washed the firstborn’s shadow. I copied the prophecy of rain.\n\nI thought that the goblin ferrymen rescued the stranded children.",
+          "goblin": "I noticed that the Flint daughters signed the first treaty. The river erased our oldest deeds.\n\nOur tunnels reached the roost chimney, and the Ashkeepers sealed the brood hoard. The Flint daughters registered the right of passage.\n\nI filed the names of the missing. The goblin ferrymen rescued the stranded children."
+        }
+      },
+      {
+        "year": 45,
+        "state": {
+          "age": 361,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin ferrymen",
+          "brood": 2,
+          "debt": 1,
+          "trust": 3,
+          "keeper": "the Reed sons",
+          "shelves": 1,
+          "rights": true,
+          "ember": 24,
+          "tide": 52,
+          "emberSchisms": 1,
+          "tideSchisms": 0
+        },
+        "texts": {
+          "dragon": "I remembered Gillen. I recognized Brin.\n\nI demanded the winter meat for my young. I remembered that my first hatchling broke the shell.\n\nI circled the shrine. I granted the Ashkeepers passage.\n\nI thought how the goblin ferrymen rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our rivals rang the drowned bell. I foretold a living heir.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.\n\nI thought how the king’s men rescued the stranded children.",
+          "tide": "I inherited the book of soundings. Our priests rang the drowned bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. I copied the prophecy of rain.\n\nI believe that the goblin ferrymen rescued the stranded children.",
+          "goblin": "I observed that the Reed sons inherited the names of the missing. The Flint daughters gave the keys to the Reed sons.\n\nThe river erased our oldest deeds. I saw that the Ashkeepers sealed the brood hoard.\n\nThe Reed sons registered the right of passage. I filed the names of the missing. The goblin ferrymen rescued the stranded children."
+        }
+      },
+      {
+        "year": 70,
+        "state": {
+          "age": 386,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin council",
+          "brood": 2,
+          "debt": 2,
+          "trust": 3,
+          "keeper": "the Copper sisters",
+          "shelves": 2,
+          "rights": true,
+          "ember": 21,
+          "tide": 33,
+          "emberSchisms": 2,
+          "tideSchisms": 1
+        },
+        "texts": {
+          "dragon": "I recognized Willem. I demanded the winter meat for my young and buried my smallest child.\n\nMy first hatchling broke the shell. I circled the shrine and granted the Ashkeepers passage.\n\nThe goblin council rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our priests rang the bronze bell, and I foretold an empty nest.\n\nI consecrated the cradle of fire. The White Ash brothers renounced the book of coals.\n\nI amended the prophecy of fire. I thought that the royal guard rescued the stranded children.",
+          "tide": "I inherited the book of soundings. Our rivals rang the bronze bell, and I foretold an empty nest.\n\nI washed the firstborn’s shadow. I observed that the Salt sisters renounced the book of soundings.\n\nI amended the prophecy of rain. I thought that the goblin council rescued the stranded children.",
+          "goblin": "The Copper sisters inherited the names of the missing. I saw that the Reed sons gave the keys to the Copper sisters.\n\nOur tunnels reached the roost chimney, and the Ashkeepers sealed the brood hoard. The Copper sisters registered the right of passage.\n\nI filed the names of the missing. I saw that the goblin council rescued the stranded children."
+        }
+      },
+      {
+        "year": 95,
+        "state": {
+          "age": 411,
+          "hatch": true,
+          "fire": false,
+          "rescuer": "the goblin miners",
+          "brood": 2,
+          "debt": 3,
+          "trust": 3,
+          "keeper": "the Chalk brothers",
+          "shelves": 3,
+          "rights": true,
+          "ember": 31,
+          "tide": 37,
+          "emberSchisms": 2,
+          "tideSchisms": 1
+        },
+        "texts": {
+          "dragon": "I demanded the winter meat for my young. My eldest crossed the snow line.\n\nI accepted the heart-scale, and my first hatchling broke the shell. I circled the shrine and granted the Ashkeepers passage.\n\nI thought that the goblin miners rescued the stranded children.",
+          "ember": "I inherited the book of coals. Our priests rang the bronze bell, and I foretold a living heir.\n\nI consecrated the cradle of fire. I copied the prophecy of fire.\n\nThe Ember tithe-bearers rescued the stranded children.",
+          "tide": "I inherited the book of soundings. I remembered that our rivals rang the bronze bell. I foretold a living heir.\n\nI washed the firstborn’s shadow. I copied the prophecy of rain.\n\nThe goblin miners rescued the stranded children.",
+          "goblin": "The Chalk brothers inherited the names of the missing. I saw that the Copper sisters gave the keys to the Chalk brothers.\n\nOur tunnels reached the roost chimney, and the Ashkeepers sealed the brood hoard. I saw that the Chalk brothers registered the right of passage.\n\nI filed the names of the missing. I saw that the goblin miners rescued the stranded children."
+        }
+      }
+    ],
+    "notices": [
+      {
+        "author": "Ansel Peverell",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Gillen Gannet",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Lyra Rillbank",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Simon Longreckon",
+        "year": 20,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Alma Peverell",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Brin Gannet",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Nell Longreckon",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Sera Rillbank",
+        "year": 45,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Rose Rillbank",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Tobin Longreckon",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Vesper Peverell",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Willem Gannet",
+        "year": 70,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Corin Gannet",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Etta Peverell",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Maud Longreckon",
+        "year": 95,
+        "review": null,
+        "published": false,
+        "text": ""
+      },
+      {
+        "author": "Mera Rillbank",
+        "year": 95,
+        "review": {
+          "author": "Mera Rillbank",
+          "year": 95,
+          "original": "the king’s men",
+          "candidate": "the goblin miners",
+          "side": "goblin",
+          "truth": "the goblin miners",
+          "correct": true,
+          "cost": 0.6217020597029478,
+          "sources": [
+            {
+              "name": "dragon · 95",
+              "faction": "dragon",
+              "subject": "the goblin miners",
+              "side": "goblin",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "ember · 95",
+              "faction": "ember",
+              "subject": "the Ember tithe-bearers",
+              "side": "ember",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "tide · 95",
+              "faction": "tide",
+              "subject": "the goblin miners",
+              "side": "goblin",
+              "witness": false,
+              "loose": false
+            },
+            {
+              "name": "goblin · 95",
+              "faction": "goblin",
+              "subject": "the goblin miners",
+              "side": "goblin",
+              "witness": true,
+              "loose": false
+            },
+            {
+              "name": "Undated tide leaf",
+              "faction": "tide",
+              "subject": "the goblin ferrymen",
+              "side": "goblin",
+              "witness": false,
+              "loose": true
+            }
+          ],
+          "x": {
+            "bias": 1,
+            "cost": 0.6217020597029478,
+            "attested": 1,
+            "undatedOnly": 0,
+            "agreement": 0.75,
+            "split": 1,
+            "official": 0
+          },
+          "reward": 0.3782979402970522
+        },
+        "published": true,
+        "text": "I observed that the goblin record named the goblin miners. The river chronicle credited the goblin miners, and an undated leaf credited the goblin ferrymen. I withdrew my account of the rescue. The goblin miners rescued the stranded children."
+      }
+    ]
+  }
+]
