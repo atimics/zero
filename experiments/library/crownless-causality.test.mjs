@@ -64,3 +64,24 @@ test('exact exported Crownless replay fixture conforms and preserves branch isol
  assert.ok(after.modelInput.notes.some(n=>n.kind==='own-ruling'&&n.policy==='embargo'))
  for(const x of [before,after])assert.doesNotMatch(x.prompt,/fixture-campaign|receive-seal|seal-receive|17:dragon/)
 })
+
+test('stored frozen 5M first raw panel is bound to the exact exported actor packets',()=>{
+ const fixture=JSON.parse(fs.readFileSync('experiments/causality/fixtures/crownless-observations.json'))
+ const rows=fs.readFileSync('experiments/causality/hearing-first.jsonl','utf8').trim().split('\n').map(JSON.parse)
+ assert.equal(rows.length,2)
+ for(const [i,a] of fixture.map(adaptActorObservation).entries()){
+  const r=rows[i]
+  assert.equal(r.schema,'zero.crownless-neural/v1')
+  assert.equal(r.inputHash,a.inputHash)
+  assert.equal(r.prompt,a.prompt)
+  assert.equal(r.samplingSeed,a.samplingSeed) // decimal string avoids JS rounding
+  assert.deepEqual(r.provenance,a.provenance)
+  assert.equal(r.modelStep,11800)
+  assert.equal(r.parameters,5049600)
+  assert.equal(r.generationTokenIds.length,128)
+  assert.ok(r.generationTokenIds.every(x=>Number.isInteger(x)&&x>=0&&x<2048))
+ }
+ assert.equal(rows[0].samplingSeed,rows[1].samplingSeed)
+ assert.notDeepEqual(rows[0].promptTokenIds,rows[1].promptTokenIds)
+ assert.notDeepEqual(rows[0].generationTokenIds,rows[1].generationTokenIds)
+})

@@ -1,0 +1,7 @@
+{
+  "samples": 2,
+  "exactGeneratedTokens": 256,
+  "identicalSamplingSeed": true,
+  "changedPrompt": true,
+  "changedGeneration": true
+}

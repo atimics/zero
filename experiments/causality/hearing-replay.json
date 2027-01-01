@@ -1,0 +1,18 @@
+[
+  {
+    "initialFixtureSha256": "492206d848a0b3b5fe25ffee63e852a73a740504fa4481c37d5203c4e96876ee",
+    "finalFixtureSha256": "9762f2d3f1c09b6d920c803adfe762d3a66ccc55bcd6206c9402ca9afafb5ad1",
+    "promptSha256": "e55b782a3294ab93048766bf6a31ed87932bf3c7dbe976ae98854464fe8d676d",
+    "generatedTokenIdsSha256": "14a818f1dba081f5bbd3a5964015af06c0d259225e4f8e51a4ea7793feacf2f4",
+    "identicalPromptAndGeneratedIds": true,
+    "metadataOnlySourceUpdate": true
+  },
+  {
+    "initialFixtureSha256": "492206d848a0b3b5fe25ffee63e852a73a740504fa4481c37d5203c4e96876ee",
+    "finalFixtureSha256": "9762f2d3f1c09b6d920c803adfe762d3a66ccc55bcd6206c9402ca9afafb5ad1",
+    "promptSha256": "063644983c787a7e67426a01776467e75503ff0e5827e095426870e2dbc48e00",
+    "generatedTokenIdsSha256": "91400ea95d096d75ad5ed6c01ccc80ac7bb8ddc03d2803fdbf4fa49716c3f938",
+    "identicalPromptAndGeneratedIds": true,
+    "metadataOnlySourceUpdate": true
+  }
+]
