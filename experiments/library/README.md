@@ -17,4 +17,17 @@ Run `python3 -B experiments/library/train.py` to reproduce the weights from simu
 
 To rebuild the compact literary data, extract ZERO-Learned-Expression.zip and run `python3 -B experiments/library/export.py /path/to/extracted`. The files include unedited books plus the compact grammar, learned diction and reader. Attribution and training sources are in corpus/README.md and experiments/expression/README.md. Derived Universal Dependencies English Web Treebank data © 2013–2021 The Board of Trustees of the Leland Stanford Junior University, CC BY-SA 4.0.
 
-Run `node --test experiments/library/*.test.mjs` and `python3 experiments/library/check.py` with Playwright and Chrome. The browser test loads the /zero/ path, blocks the network, reloads the page and checks both runtimes. Bump the cache key in docs/offline.js when changing assets. Publish a reviewed commit by updating the pinned checkout in atimics/atimics.github.io's Pages workflow.
+Run `node --test experiments/library/*.test.mjs` and `python3 experiments/library/check.py` with Playwright and Chrome. The browser test loads the /zero/ path, blocks the network, reloads the page and checks both runtimes.
+
+## Publishing
+
+After changing assets, run `python3 experiments/library/release.py` and commit
+`docs/release.json` and `docs/offline.js` with the change. CI checks both without
+rewriting them. All public files except the manifest itself are covered by the
+manifest. The worker caches the top-level reader assets. The subword demo,
+hidden files and Markdown notes are distributed without offline caching.
+Change worker behavior in `experiments/library/worker.js`. A new worker or reader
+asset changes the cache key automatically.
+
+After review, propose a pin update in `atimics/atimics.github.io`. The Pages
+build checks the pinned files again under the published `/zero/` prefix.

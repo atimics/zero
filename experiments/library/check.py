@@ -11,7 +11,7 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as p:
     server=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=folder))
     threading.Thread(target=server.serve_forever,daemon=True).start()
     root=f'http://127.0.0.1:{server.server_port}/zero/'
-    browser=p.chromium.launch(executable_path=shutil.which('google-chrome'))
+    browser=p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'))
     page=browser.new_page()
     page.set_default_timeout(12000)
     errors=[]
