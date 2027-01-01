@@ -1,0 +1,75 @@
+[
+  {
+    "schema": "crownless.causal.observation.v1",
+    "sourceSchema": "crownless.causal.hearing.v1",
+    "campaign": "fixture-campaign",
+    "branch": "fixture-campaign:dragon:11:103:103:receive-seal",
+    "actor": "Iona",
+    "generationKey": "17:dragon:11:101:Iona",
+    "phase": "seal-hearing",
+    "tick": 103,
+    "observations": [
+      {
+        "id": "fixture-campaign:dragon:11:103:103:receive-seal:receive-accusation",
+        "tick": 102,
+        "kind": "claim-received",
+        "source": "ember",
+        "witness": "Iona",
+        "claim": "theft",
+        "verified": false
+      },
+      {
+        "id": "fixture-campaign:dragon:11:103:103:receive-seal:receive-ledger",
+        "tick": 103,
+        "kind": "ledger-received",
+        "source": "archive",
+        "witness": "Iona",
+        "verified": true,
+        "record": {
+          "sourceId": "fixture-campaign:dragon:11",
+          "act": 3,
+          "lair": 0,
+          "dead": 6,
+          "rule": 1
+        }
+      },
+      {
+        "id": "fixture-campaign:dragon:11:103:103:receive-seal:seal-hearing",
+        "tick": 103,
+        "kind": "ruling",
+        "source": "self",
+        "witness": "Iona",
+        "policy": "admit"
+      }
+    ]
+  },
+  {
+    "schema": "crownless.causal.observation.v1",
+    "sourceSchema": "crownless.causal.hearing.v1",
+    "campaign": "fixture-campaign",
+    "branch": "fixture-campaign:dragon:11:103:103:seal-receive",
+    "actor": "Iona",
+    "generationKey": "17:dragon:11:101:Iona",
+    "phase": "seal-hearing",
+    "tick": 103,
+    "observations": [
+      {
+        "id": "fixture-campaign:dragon:11:103:103:seal-receive:receive-accusation",
+        "tick": 102,
+        "kind": "claim-received",
+        "source": "ember",
+        "witness": "Iona",
+        "claim": "theft",
+        "verified": false
+      },
+      {
+        "id": "fixture-campaign:dragon:11:103:103:seal-receive:seal-hearing",
+        "tick": 103,
+        "kind": "ruling",
+        "source": "self",
+        "witness": "Iona",
+        "policy": "embargo"
+      }
+    ]
+  }
+]

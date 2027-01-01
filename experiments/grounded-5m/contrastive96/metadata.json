@@ -1,0 +1,64 @@
+{
+  "schema": "zero.grounded-5m-pilot/v1",
+  "model_sha256": "f0d0a7f49cd6b2c8936124c50292959642cf58ab90b32ea90da84080a1c5b8b5",
+  "tokenizer_sha256": "90cdcc504c5311586cbe1f9c27b402e11c57ba5475521536f28beb6762939d43",
+  "runner_sha256": "96426ec3867091a486d50195c9f2ccc21089e985c3c3ff751e9fb971d411f6dd",
+  "source_lock_sha256": "86b4694d7cb1a3f7e8a8cce4e57d7adfc5a42c937ce232e9101d63be8d9d9495",
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "tokenizers": "0.22.0",
+    "numpy": "2.3.5"
+  },
+  "settings": {
+    "steps": 96,
+    "threads": 2,
+    "worlds": 8,
+    "lr": 3e-05,
+    "seed": 31,
+    "sample_tokens": 32,
+    "objective": "contrastive"
+  },
+  "books": {
+    "98": {
+      "split": "train",
+      "author": "Dickens, Charles, 1812-1870",
+      "title": "A Tale of Two Cities",
+      "url": "https://gutenberg.pglaf.org/cache/epub/98/pg98.txt",
+      "raw_sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "clean_sha256": "9854cf8e9e54218c289dae6c013324c1ac0dc87918a16b1277cbc2b2bc21fed9",
+      "tokens": 239819
+    },
+    "77": {
+      "split": "validation",
+      "author": "Hawthorne, Nathaniel, 1804-1864",
+      "title": "The House of the Seven Gables",
+      "url": "https://gutenberg.pglaf.org/cache/epub/77/pg77.txt",
+      "raw_sha256": "0d09eef49bec474dc4253b3035f298425280ec82d3e70b43befa443dd5e9819a",
+      "clean_sha256": "af953faea3e1a46832fbdad5b9d8384d6d5508c444cdbf6839a11410d30a3e20",
+      "tokens": 195945
+    },
+    "163": {
+      "split": "test",
+      "author": "Alcott, Louisa May, 1832-1888",
+      "title": "Flower Fables",
+      "url": "https://gutenberg.pglaf.org/cache/epub/163/pg163.txt",
+      "raw_sha256": "42efc969e2c988e8e17066f8d85558796bb25f955e48ae7735a3a09d5ef0e959",
+      "clean_sha256": "6120f49591a70ca379bf1dac60873374d56a5c6bcb068337e51ccab498859725",
+      "tokens": 58500
+    }
+  },
+  "config": {
+    "vocab": 2048,
+    "context": 1024,
+    "dim": 256,
+    "heads": 8,
+    "layers": 6,
+    "ff": 960
+  },
+  "split_hashes": {
+    "train": "199d5d6732985ec60d1580fd8c127ddc5584b99d4180bdcfae73951d1a407aef",
+    "validation": "bc47204fccbbcd04391a955b8248d569e873ac8f1162f63a48e443ef05f43fc2",
+    "test": "723c4c4f2eeacc6d98c6a3f1611f2e0f64da5df3352bfd4ba442e9d816cb27bd",
+    "confirm": "70bd889cd5b9c99361ad6e52624e487b2a8960b26b7f47be81682d61afa9bbde"
+  }
+}

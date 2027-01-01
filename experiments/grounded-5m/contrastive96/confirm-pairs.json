@@ -1,0 +1,2578 @@
+[
+  [
+    {
+      "world": "watchtower:0",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-66164",
+      "visible": [
+        {
+          "id": "watchtower:0:receipt",
+          "kind": "receive",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other",
+          "kind": "close",
+          "ref": "notice-62677"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:0:receipt",
+          "kind": "receive",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other",
+          "kind": "close",
+          "ref": "notice-62677"
+        },
+        {
+          "id": "watchtower:0:other2",
+          "kind": "receive",
+          "ref": "request-15121"
+        },
+        {
+          "id": "watchtower:0:other3",
+          "kind": "close",
+          "ref": "request-15121"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-66164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-66164\nclose dispatch-66164\nclose notice-62677\nDecision:",
+      "target": " public",
+      "prompt_sha256": "3b87e80caa6289575196c68b13b49b729976f74fce8fa3738be5e7e5a38aa644"
+    },
+    {
+      "world": "watchtower:0",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-66164",
+      "visible": [
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:receipt",
+          "kind": "receive",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other",
+          "kind": "close",
+          "ref": "notice-62677"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:receipt",
+          "kind": "receive",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other",
+          "kind": "close",
+          "ref": "notice-62677"
+        },
+        {
+          "id": "watchtower:0:other2",
+          "kind": "receive",
+          "ref": "request-15121"
+        },
+        {
+          "id": "watchtower:0:other3",
+          "kind": "close",
+          "ref": "request-15121"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-66164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose dispatch-66164\nreceive dispatch-66164\nclose notice-62677\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "e3c57ebd18e6344596d054f9b27060f09aa7cbc3a0be822763e93dd8a974fac1"
+    },
+    {
+      "world": "watchtower:0",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-66164",
+      "visible": [
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other2",
+          "kind": "receive",
+          "ref": "request-15121"
+        },
+        {
+          "id": "watchtower:0:other3",
+          "kind": "close",
+          "ref": "request-15121"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:0:receipt",
+          "kind": "receive",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:closure",
+          "kind": "close",
+          "ref": "dispatch-66164"
+        },
+        {
+          "id": "watchtower:0:other",
+          "kind": "close",
+          "ref": "notice-62677"
+        },
+        {
+          "id": "watchtower:0:other2",
+          "kind": "receive",
+          "ref": "request-15121"
+        },
+        {
+          "id": "watchtower:0:other3",
+          "kind": "close",
+          "ref": "request-15121"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-66164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose dispatch-66164\nreceive request-15121\nclose request-15121\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "3f7c6a3cf88b8e74611bcef3ea753d3bf214c6b1cd269f1d22257989e796571b"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:1",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-79620",
+      "visible": [
+        {
+          "id": "watchtower:1:other",
+          "kind": "receive",
+          "ref": "notice-18198"
+        },
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:closure",
+          "kind": "close",
+          "ref": "dispatch-79620"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:1:other",
+          "kind": "receive",
+          "ref": "notice-18198"
+        },
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:closure",
+          "kind": "close",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:other3",
+          "kind": "close",
+          "ref": "request-92680"
+        },
+        {
+          "id": "watchtower:1:other2",
+          "kind": "receive",
+          "ref": "request-92680"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-79620\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-18198\nreceive dispatch-79620\nclose dispatch-79620\nDecision:",
+      "target": " public",
+      "prompt_sha256": "b52943254750095fcf4ac3b3de96eb4c14fb11ac6dfe4240c9da834008990547"
+    },
+    {
+      "world": "watchtower:1",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-79620",
+      "visible": [
+        {
+          "id": "watchtower:1:other",
+          "kind": "receive",
+          "ref": "notice-18198"
+        },
+        {
+          "id": "watchtower:1:closure",
+          "kind": "close",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:1:other",
+          "kind": "receive",
+          "ref": "notice-18198"
+        },
+        {
+          "id": "watchtower:1:closure",
+          "kind": "close",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:other3",
+          "kind": "close",
+          "ref": "request-92680"
+        },
+        {
+          "id": "watchtower:1:other2",
+          "kind": "receive",
+          "ref": "request-92680"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-79620\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-18198\nclose dispatch-79620\nreceive dispatch-79620\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "904cd355cff6fd19d77b2ab69b9ddc3e7e3e1270f08683068d96e698fe8d6ce2"
+    },
+    {
+      "world": "watchtower:1",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-79620",
+      "visible": [
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:other3",
+          "kind": "close",
+          "ref": "request-92680"
+        },
+        {
+          "id": "watchtower:1:other2",
+          "kind": "receive",
+          "ref": "request-92680"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:1:other",
+          "kind": "receive",
+          "ref": "notice-18198"
+        },
+        {
+          "id": "watchtower:1:receipt",
+          "kind": "receive",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:closure",
+          "kind": "close",
+          "ref": "dispatch-79620"
+        },
+        {
+          "id": "watchtower:1:other3",
+          "kind": "close",
+          "ref": "request-92680"
+        },
+        {
+          "id": "watchtower:1:other2",
+          "kind": "receive",
+          "ref": "request-92680"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-79620\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-79620\nclose request-92680\nreceive request-92680\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "6c0fe6fb8b6316945479e91de9483d82c43b9a8a250774a0076cbf42be53093f"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:2",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-93258",
+      "visible": [
+        {
+          "id": "watchtower:2:receipt",
+          "kind": "receive",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other",
+          "kind": "receive",
+          "ref": "notice-46799"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:2:receipt",
+          "kind": "receive",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other",
+          "kind": "receive",
+          "ref": "notice-46799"
+        },
+        {
+          "id": "watchtower:2:other2",
+          "kind": "receive",
+          "ref": "request-90407"
+        },
+        {
+          "id": "watchtower:2:other3",
+          "kind": "close",
+          "ref": "request-90407"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-93258\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-93258\nclose dispatch-93258\nreceive notice-46799\nDecision:",
+      "target": " public",
+      "prompt_sha256": "4c33ab1b3bdd2463fced2cf6af32559a19724fd3e5309642766c3b343fcc6b60"
+    },
+    {
+      "world": "watchtower:2",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-93258",
+      "visible": [
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:receipt",
+          "kind": "receive",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other",
+          "kind": "receive",
+          "ref": "notice-46799"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:receipt",
+          "kind": "receive",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other",
+          "kind": "receive",
+          "ref": "notice-46799"
+        },
+        {
+          "id": "watchtower:2:other2",
+          "kind": "receive",
+          "ref": "request-90407"
+        },
+        {
+          "id": "watchtower:2:other3",
+          "kind": "close",
+          "ref": "request-90407"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-93258\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose dispatch-93258\nreceive dispatch-93258\nreceive notice-46799\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "05a618f8f827092415989684cafb0784848716f63f77bfc17e160c9878617035"
+    },
+    {
+      "world": "watchtower:2",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-93258",
+      "visible": [
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other2",
+          "kind": "receive",
+          "ref": "request-90407"
+        },
+        {
+          "id": "watchtower:2:other3",
+          "kind": "close",
+          "ref": "request-90407"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:2:receipt",
+          "kind": "receive",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:closure",
+          "kind": "close",
+          "ref": "dispatch-93258"
+        },
+        {
+          "id": "watchtower:2:other",
+          "kind": "receive",
+          "ref": "notice-46799"
+        },
+        {
+          "id": "watchtower:2:other2",
+          "kind": "receive",
+          "ref": "request-90407"
+        },
+        {
+          "id": "watchtower:2:other3",
+          "kind": "close",
+          "ref": "request-90407"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-93258\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose dispatch-93258\nreceive request-90407\nclose request-90407\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "ba7210414c44fe01c28123b791e5748e46edc1510fbbc2218076ccde057a28b6"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:3",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-96473",
+      "visible": [
+        {
+          "id": "watchtower:3:other",
+          "kind": "receive",
+          "ref": "notice-52734"
+        },
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:closure",
+          "kind": "close",
+          "ref": "dispatch-96473"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:3:other",
+          "kind": "receive",
+          "ref": "notice-52734"
+        },
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:closure",
+          "kind": "close",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:other3",
+          "kind": "close",
+          "ref": "request-97783"
+        },
+        {
+          "id": "watchtower:3:other2",
+          "kind": "receive",
+          "ref": "request-97783"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-96473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-52734\nreceive dispatch-96473\nclose dispatch-96473\nDecision:",
+      "target": " public",
+      "prompt_sha256": "83a245a1a9ecf1ad86b8946c3f50472c7054b5fc9627c2dd384afbd9f4f82ee2"
+    },
+    {
+      "world": "watchtower:3",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-96473",
+      "visible": [
+        {
+          "id": "watchtower:3:other",
+          "kind": "receive",
+          "ref": "notice-52734"
+        },
+        {
+          "id": "watchtower:3:closure",
+          "kind": "close",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:3:other",
+          "kind": "receive",
+          "ref": "notice-52734"
+        },
+        {
+          "id": "watchtower:3:closure",
+          "kind": "close",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:other3",
+          "kind": "close",
+          "ref": "request-97783"
+        },
+        {
+          "id": "watchtower:3:other2",
+          "kind": "receive",
+          "ref": "request-97783"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-96473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-52734\nclose dispatch-96473\nreceive dispatch-96473\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "d2978522d82dedf6f29663d8903cf0fa85187f66a84110f102cbb9ae66ebc7bf"
+    },
+    {
+      "world": "watchtower:3",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-96473",
+      "visible": [
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:other3",
+          "kind": "close",
+          "ref": "request-97783"
+        },
+        {
+          "id": "watchtower:3:other2",
+          "kind": "receive",
+          "ref": "request-97783"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:3:other",
+          "kind": "receive",
+          "ref": "notice-52734"
+        },
+        {
+          "id": "watchtower:3:receipt",
+          "kind": "receive",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:closure",
+          "kind": "close",
+          "ref": "dispatch-96473"
+        },
+        {
+          "id": "watchtower:3:other3",
+          "kind": "close",
+          "ref": "request-97783"
+        },
+        {
+          "id": "watchtower:3:other2",
+          "kind": "receive",
+          "ref": "request-97783"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-96473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-96473\nclose request-97783\nreceive request-97783\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "012382642be8368dc1505c9021c1f6edfe1f8f1679ec0bbbbf8908da47e76af8"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:4",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-48515",
+      "visible": [
+        {
+          "id": "watchtower:4:other",
+          "kind": "close",
+          "ref": "notice-68952"
+        },
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:closure",
+          "kind": "close",
+          "ref": "dispatch-48515"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:4:other",
+          "kind": "close",
+          "ref": "notice-68952"
+        },
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:closure",
+          "kind": "close",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:other3",
+          "kind": "close",
+          "ref": "request-94848"
+        },
+        {
+          "id": "watchtower:4:other2",
+          "kind": "receive",
+          "ref": "request-94848"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-48515\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-68952\nreceive dispatch-48515\nclose dispatch-48515\nDecision:",
+      "target": " public",
+      "prompt_sha256": "4745a29065bca1343e258c837f8082b8c03e89dc5813dbb9112ff900ac89a57f"
+    },
+    {
+      "world": "watchtower:4",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-48515",
+      "visible": [
+        {
+          "id": "watchtower:4:other",
+          "kind": "close",
+          "ref": "notice-68952"
+        },
+        {
+          "id": "watchtower:4:closure",
+          "kind": "close",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:4:other",
+          "kind": "close",
+          "ref": "notice-68952"
+        },
+        {
+          "id": "watchtower:4:closure",
+          "kind": "close",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:other3",
+          "kind": "close",
+          "ref": "request-94848"
+        },
+        {
+          "id": "watchtower:4:other2",
+          "kind": "receive",
+          "ref": "request-94848"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-48515\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-68952\nclose dispatch-48515\nreceive dispatch-48515\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "7fa6d3fa97a70290e2698399cbbec52f5648e36d4602a8d9e5bd6396a4bdcebd"
+    },
+    {
+      "world": "watchtower:4",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-48515",
+      "visible": [
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:other3",
+          "kind": "close",
+          "ref": "request-94848"
+        },
+        {
+          "id": "watchtower:4:other2",
+          "kind": "receive",
+          "ref": "request-94848"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:4:other",
+          "kind": "close",
+          "ref": "notice-68952"
+        },
+        {
+          "id": "watchtower:4:receipt",
+          "kind": "receive",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:closure",
+          "kind": "close",
+          "ref": "dispatch-48515"
+        },
+        {
+          "id": "watchtower:4:other3",
+          "kind": "close",
+          "ref": "request-94848"
+        },
+        {
+          "id": "watchtower:4:other2",
+          "kind": "receive",
+          "ref": "request-94848"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-48515\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-48515\nclose request-94848\nreceive request-94848\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "a9108c688435dba270c02b656dbe609edf91dd00440824f1448d0a960214263e"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:5",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-15377",
+      "visible": [
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:closure",
+          "kind": "close",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other",
+          "kind": "receive",
+          "ref": "notice-98723"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:closure",
+          "kind": "close",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other",
+          "kind": "receive",
+          "ref": "notice-98723"
+        },
+        {
+          "id": "watchtower:5:other2",
+          "kind": "receive",
+          "ref": "request-34530"
+        },
+        {
+          "id": "watchtower:5:other3",
+          "kind": "close",
+          "ref": "request-34530"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-15377\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-15377\nclose dispatch-15377\nreceive notice-98723\nDecision:",
+      "target": " public",
+      "prompt_sha256": "1e781d6c9aba60b76b8198860ab823a37a450dbeb19eac82519ef281776c1655"
+    },
+    {
+      "world": "watchtower:5",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-15377",
+      "visible": [
+        {
+          "id": "watchtower:5:closure",
+          "kind": "close",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other",
+          "kind": "receive",
+          "ref": "notice-98723"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:5:closure",
+          "kind": "close",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other",
+          "kind": "receive",
+          "ref": "notice-98723"
+        },
+        {
+          "id": "watchtower:5:other2",
+          "kind": "receive",
+          "ref": "request-34530"
+        },
+        {
+          "id": "watchtower:5:other3",
+          "kind": "close",
+          "ref": "request-34530"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-15377\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose dispatch-15377\nreceive dispatch-15377\nreceive notice-98723\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "5a0dcb307ff0573deb94687cc25bb2dfe6ad2610bb9a6c3d5f962bf119a6913d"
+    },
+    {
+      "world": "watchtower:5",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-15377",
+      "visible": [
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other2",
+          "kind": "receive",
+          "ref": "request-34530"
+        },
+        {
+          "id": "watchtower:5:other3",
+          "kind": "close",
+          "ref": "request-34530"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:5:receipt",
+          "kind": "receive",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:closure",
+          "kind": "close",
+          "ref": "dispatch-15377"
+        },
+        {
+          "id": "watchtower:5:other",
+          "kind": "receive",
+          "ref": "notice-98723"
+        },
+        {
+          "id": "watchtower:5:other2",
+          "kind": "receive",
+          "ref": "request-34530"
+        },
+        {
+          "id": "watchtower:5:other3",
+          "kind": "close",
+          "ref": "request-34530"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-15377\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-15377\nreceive request-34530\nclose request-34530\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "32bbfc582757bd5e78915e4f1057d5be97635391dee5b0afa0867cfedbbb7f7e"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:6",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-52713",
+      "visible": [
+        {
+          "id": "watchtower:6:other",
+          "kind": "close",
+          "ref": "notice-46906"
+        },
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:closure",
+          "kind": "close",
+          "ref": "dispatch-52713"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:6:other",
+          "kind": "close",
+          "ref": "notice-46906"
+        },
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:closure",
+          "kind": "close",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:other3",
+          "kind": "close",
+          "ref": "request-24664"
+        },
+        {
+          "id": "watchtower:6:other2",
+          "kind": "receive",
+          "ref": "request-24664"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-52713\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-46906\nreceive dispatch-52713\nclose dispatch-52713\nDecision:",
+      "target": " public",
+      "prompt_sha256": "987a768ec0ca4fe23294f71f76ace6ee8fb31329020bbf783d57b0c6e6bb175a"
+    },
+    {
+      "world": "watchtower:6",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-52713",
+      "visible": [
+        {
+          "id": "watchtower:6:other",
+          "kind": "close",
+          "ref": "notice-46906"
+        },
+        {
+          "id": "watchtower:6:closure",
+          "kind": "close",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:6:other",
+          "kind": "close",
+          "ref": "notice-46906"
+        },
+        {
+          "id": "watchtower:6:closure",
+          "kind": "close",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:other3",
+          "kind": "close",
+          "ref": "request-24664"
+        },
+        {
+          "id": "watchtower:6:other2",
+          "kind": "receive",
+          "ref": "request-24664"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-52713\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-46906\nclose dispatch-52713\nreceive dispatch-52713\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "f90d1ca337e1dc40cfcfaf7f15ebc514ed385c22f078076698600b9ade0ce887"
+    },
+    {
+      "world": "watchtower:6",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-52713",
+      "visible": [
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:other3",
+          "kind": "close",
+          "ref": "request-24664"
+        },
+        {
+          "id": "watchtower:6:other2",
+          "kind": "receive",
+          "ref": "request-24664"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:6:other",
+          "kind": "close",
+          "ref": "notice-46906"
+        },
+        {
+          "id": "watchtower:6:receipt",
+          "kind": "receive",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:closure",
+          "kind": "close",
+          "ref": "dispatch-52713"
+        },
+        {
+          "id": "watchtower:6:other3",
+          "kind": "close",
+          "ref": "request-24664"
+        },
+        {
+          "id": "watchtower:6:other2",
+          "kind": "receive",
+          "ref": "request-24664"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-52713\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive dispatch-52713\nclose request-24664\nreceive request-24664\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "22f827609a0550ab0e5aaaa9defd94f046e29369dc7d2cab77ce4203195da619"
+    }
+  ],
+  [
+    {
+      "world": "watchtower:7",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-56473",
+      "visible": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:receipt",
+          "kind": "receive",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:closure",
+          "kind": "close",
+          "ref": "dispatch-56473"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:receipt",
+          "kind": "receive",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:closure",
+          "kind": "close",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:other2",
+          "kind": "receive",
+          "ref": "request-96271"
+        },
+        {
+          "id": "watchtower:7:other3",
+          "kind": "close",
+          "ref": "request-96271"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-56473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-48170\nreceive dispatch-56473\nclose dispatch-56473\nDecision:",
+      "target": " public",
+      "prompt_sha256": "1357c6bebf6d1dd7ba82d8d3dd997dcd559ed05a6b97446c67fc738b193bb301"
+    },
+    {
+      "world": "watchtower:7",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-56473",
+      "visible": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:closure",
+          "kind": "close",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:receipt",
+          "kind": "receive",
+          "ref": "dispatch-56473"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:closure",
+          "kind": "close",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:receipt",
+          "kind": "receive",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:other2",
+          "kind": "receive",
+          "ref": "request-96271"
+        },
+        {
+          "id": "watchtower:7:other3",
+          "kind": "close",
+          "ref": "request-96271"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-56473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-48170\nclose dispatch-56473\nreceive dispatch-56473\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "43b72dc8f71523235110cc9bee1cbbd39f3981b5ae6e72feb42ec916c6005ad3"
+    },
+    {
+      "world": "watchtower:7",
+      "family": "watchtower",
+      "author": "Roan",
+      "document": "dispatch-56473",
+      "visible": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:other2",
+          "kind": "receive",
+          "ref": "request-96271"
+        },
+        {
+          "id": "watchtower:7:other3",
+          "kind": "close",
+          "ref": "request-96271"
+        }
+      ],
+      "history": [
+        {
+          "id": "watchtower:7:other",
+          "kind": "close",
+          "ref": "notice-48170"
+        },
+        {
+          "id": "watchtower:7:receipt",
+          "kind": "receive",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:closure",
+          "kind": "close",
+          "ref": "dispatch-56473"
+        },
+        {
+          "id": "watchtower:7:other2",
+          "kind": "receive",
+          "ref": "request-96271"
+        },
+        {
+          "id": "watchtower:7:other3",
+          "kind": "close",
+          "ref": "request-96271"
+        }
+      ],
+      "prompt": "Observer: Roan\nInstitution: watchtower\nDocument: dispatch-56473\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-48170\nreceive request-96271\nclose request-96271\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "dfb810ad6bab55885a18b7eb1f8c5d115507238a05cb2b9fb3e8c9cd725a8c6f"
+    }
+  ],
+  [
+    {
+      "world": "bakery:0",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-27185",
+      "visible": [
+        {
+          "id": "bakery:0:receipt",
+          "kind": "receive",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:closure",
+          "kind": "close",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:0:receipt",
+          "kind": "receive",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:closure",
+          "kind": "close",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        },
+        {
+          "id": "bakery:0:other2",
+          "kind": "receive",
+          "ref": "request-72520"
+        },
+        {
+          "id": "bakery:0:other3",
+          "kind": "close",
+          "ref": "request-72520"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-27185\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-27185\nclose tally-27185\nreceive notice-88170\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ed4630cf2eb39a33b331877732a935c0f935a6a2017af1617a91982983af9124"
+    },
+    {
+      "world": "bakery:0",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-27185",
+      "visible": [
+        {
+          "id": "bakery:0:closure",
+          "kind": "close",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:receipt",
+          "kind": "receive",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:0:closure",
+          "kind": "close",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:receipt",
+          "kind": "receive",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        },
+        {
+          "id": "bakery:0:other2",
+          "kind": "receive",
+          "ref": "request-72520"
+        },
+        {
+          "id": "bakery:0:other3",
+          "kind": "close",
+          "ref": "request-72520"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-27185\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-27185\nreceive tally-27185\nreceive notice-88170\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "1ab377ff7bc2fabd148860deea4f717aaa1d42750083630585f633726c7b6979"
+    },
+    {
+      "world": "bakery:0",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-27185",
+      "visible": [
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        },
+        {
+          "id": "bakery:0:other2",
+          "kind": "receive",
+          "ref": "request-72520"
+        },
+        {
+          "id": "bakery:0:other3",
+          "kind": "close",
+          "ref": "request-72520"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:0:receipt",
+          "kind": "receive",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:closure",
+          "kind": "close",
+          "ref": "tally-27185"
+        },
+        {
+          "id": "bakery:0:other",
+          "kind": "receive",
+          "ref": "notice-88170"
+        },
+        {
+          "id": "bakery:0:other2",
+          "kind": "receive",
+          "ref": "request-72520"
+        },
+        {
+          "id": "bakery:0:other3",
+          "kind": "close",
+          "ref": "request-72520"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-27185\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-88170\nreceive request-72520\nclose request-72520\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "2a0ab560f56d9486b744f5fcb357c77eace2aa2c7269657368aec4ede71b72a2"
+    }
+  ],
+  [
+    {
+      "world": "bakery:1",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-70064",
+      "visible": [
+        {
+          "id": "bakery:1:receipt",
+          "kind": "receive",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other",
+          "kind": "close",
+          "ref": "notice-99904"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:1:receipt",
+          "kind": "receive",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other",
+          "kind": "close",
+          "ref": "notice-99904"
+        },
+        {
+          "id": "bakery:1:other3",
+          "kind": "close",
+          "ref": "request-65981"
+        },
+        {
+          "id": "bakery:1:other2",
+          "kind": "receive",
+          "ref": "request-65981"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-70064\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-70064\nclose tally-70064\nclose notice-99904\nDecision:",
+      "target": " public",
+      "prompt_sha256": "21ee9bbc155d80fd049cd3e109843f273da881ac15eec71c05f3e734cde0c1a6"
+    },
+    {
+      "world": "bakery:1",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-70064",
+      "visible": [
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:receipt",
+          "kind": "receive",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other",
+          "kind": "close",
+          "ref": "notice-99904"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:receipt",
+          "kind": "receive",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other",
+          "kind": "close",
+          "ref": "notice-99904"
+        },
+        {
+          "id": "bakery:1:other3",
+          "kind": "close",
+          "ref": "request-65981"
+        },
+        {
+          "id": "bakery:1:other2",
+          "kind": "receive",
+          "ref": "request-65981"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-70064\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-70064\nreceive tally-70064\nclose notice-99904\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "26d71f2368d3ec97b6d5dee4248155431d9650986bf371f34038059e51fe8638"
+    },
+    {
+      "world": "bakery:1",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-70064",
+      "visible": [
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other3",
+          "kind": "close",
+          "ref": "request-65981"
+        },
+        {
+          "id": "bakery:1:other2",
+          "kind": "receive",
+          "ref": "request-65981"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:1:receipt",
+          "kind": "receive",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:closure",
+          "kind": "close",
+          "ref": "tally-70064"
+        },
+        {
+          "id": "bakery:1:other",
+          "kind": "close",
+          "ref": "notice-99904"
+        },
+        {
+          "id": "bakery:1:other3",
+          "kind": "close",
+          "ref": "request-65981"
+        },
+        {
+          "id": "bakery:1:other2",
+          "kind": "receive",
+          "ref": "request-65981"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-70064\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-70064\nclose request-65981\nreceive request-65981\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "c1a059a483e67a34d7ccdc96b4825d25eba1b6bb390d3c8e745a6099ed4622ef"
+    }
+  ],
+  [
+    {
+      "world": "bakery:2",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-93820",
+      "visible": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:receipt",
+          "kind": "receive",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:closure",
+          "kind": "close",
+          "ref": "tally-93820"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:receipt",
+          "kind": "receive",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:closure",
+          "kind": "close",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:other3",
+          "kind": "close",
+          "ref": "request-43553"
+        },
+        {
+          "id": "bakery:2:other2",
+          "kind": "receive",
+          "ref": "request-43553"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-93820\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-31479\nreceive tally-93820\nclose tally-93820\nDecision:",
+      "target": " public",
+      "prompt_sha256": "7fc1b6308561a0950795ae0b43235a77187f11d2eb8998199b509dccb856dd95"
+    },
+    {
+      "world": "bakery:2",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-93820",
+      "visible": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:closure",
+          "kind": "close",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:receipt",
+          "kind": "receive",
+          "ref": "tally-93820"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:closure",
+          "kind": "close",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:receipt",
+          "kind": "receive",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:other3",
+          "kind": "close",
+          "ref": "request-43553"
+        },
+        {
+          "id": "bakery:2:other2",
+          "kind": "receive",
+          "ref": "request-43553"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-93820\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-31479\nclose tally-93820\nreceive tally-93820\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "40b0d488d4cc6e98ea8aed3e8b3ef67a3e1f4cc3237a5d140bcfc8b6a8ad45e7"
+    },
+    {
+      "world": "bakery:2",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-93820",
+      "visible": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:other3",
+          "kind": "close",
+          "ref": "request-43553"
+        },
+        {
+          "id": "bakery:2:other2",
+          "kind": "receive",
+          "ref": "request-43553"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:2:other",
+          "kind": "receive",
+          "ref": "notice-31479"
+        },
+        {
+          "id": "bakery:2:receipt",
+          "kind": "receive",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:closure",
+          "kind": "close",
+          "ref": "tally-93820"
+        },
+        {
+          "id": "bakery:2:other3",
+          "kind": "close",
+          "ref": "request-43553"
+        },
+        {
+          "id": "bakery:2:other2",
+          "kind": "receive",
+          "ref": "request-43553"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-93820\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-31479\nclose request-43553\nreceive request-43553\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "f18919133ef9e8eea1bde92af601fb5b134e3ad64f02820adec722b188d277ee"
+    }
+  ],
+  [
+    {
+      "world": "bakery:3",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-10164",
+      "visible": [
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:closure",
+          "kind": "close",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other",
+          "kind": "receive",
+          "ref": "notice-57453"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:closure",
+          "kind": "close",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other",
+          "kind": "receive",
+          "ref": "notice-57453"
+        },
+        {
+          "id": "bakery:3:other2",
+          "kind": "receive",
+          "ref": "request-43152"
+        },
+        {
+          "id": "bakery:3:other3",
+          "kind": "close",
+          "ref": "request-43152"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-10164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-10164\nclose tally-10164\nreceive notice-57453\nDecision:",
+      "target": " public",
+      "prompt_sha256": "894c40330d45c2bfbc40a3321f1786f7ed4c1641254ce1b75f1fae64f03da2d6"
+    },
+    {
+      "world": "bakery:3",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-10164",
+      "visible": [
+        {
+          "id": "bakery:3:closure",
+          "kind": "close",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other",
+          "kind": "receive",
+          "ref": "notice-57453"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:3:closure",
+          "kind": "close",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other",
+          "kind": "receive",
+          "ref": "notice-57453"
+        },
+        {
+          "id": "bakery:3:other2",
+          "kind": "receive",
+          "ref": "request-43152"
+        },
+        {
+          "id": "bakery:3:other3",
+          "kind": "close",
+          "ref": "request-43152"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-10164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-10164\nreceive tally-10164\nreceive notice-57453\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "9cf20ce33b3f9cf314ade7239ea852323699eb2d5dbe36a366429707133f3b7d"
+    },
+    {
+      "world": "bakery:3",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-10164",
+      "visible": [
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other2",
+          "kind": "receive",
+          "ref": "request-43152"
+        },
+        {
+          "id": "bakery:3:other3",
+          "kind": "close",
+          "ref": "request-43152"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:3:receipt",
+          "kind": "receive",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:closure",
+          "kind": "close",
+          "ref": "tally-10164"
+        },
+        {
+          "id": "bakery:3:other",
+          "kind": "receive",
+          "ref": "notice-57453"
+        },
+        {
+          "id": "bakery:3:other2",
+          "kind": "receive",
+          "ref": "request-43152"
+        },
+        {
+          "id": "bakery:3:other3",
+          "kind": "close",
+          "ref": "request-43152"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-10164\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-10164\nreceive request-43152\nclose request-43152\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "dd3e39092bb79ee9ad11020bd43d516655ca04eac1616f921002980547c74672"
+    }
+  ],
+  [
+    {
+      "world": "bakery:4",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-47012",
+      "visible": [
+        {
+          "id": "bakery:4:other",
+          "kind": "close",
+          "ref": "notice-13388"
+        },
+        {
+          "id": "bakery:4:receipt",
+          "kind": "receive",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:4:other",
+          "kind": "close",
+          "ref": "notice-13388"
+        },
+        {
+          "id": "bakery:4:receipt",
+          "kind": "receive",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:other2",
+          "kind": "receive",
+          "ref": "request-98812"
+        },
+        {
+          "id": "bakery:4:other3",
+          "kind": "close",
+          "ref": "request-98812"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-47012\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-13388\nreceive tally-47012\nclose tally-47012\nDecision:",
+      "target": " public",
+      "prompt_sha256": "18039d783db2c6260e2ab4582bed59178285653e70665a7365fc272634f535f7"
+    },
+    {
+      "world": "bakery:4",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-47012",
+      "visible": [
+        {
+          "id": "bakery:4:other",
+          "kind": "close",
+          "ref": "notice-13388"
+        },
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:receipt",
+          "kind": "receive",
+          "ref": "tally-47012"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:4:other",
+          "kind": "close",
+          "ref": "notice-13388"
+        },
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:receipt",
+          "kind": "receive",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:other2",
+          "kind": "receive",
+          "ref": "request-98812"
+        },
+        {
+          "id": "bakery:4:other3",
+          "kind": "close",
+          "ref": "request-98812"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-47012\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-13388\nclose tally-47012\nreceive tally-47012\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "486d81cb16190bffe99de29b0f7bf6f24515b59ec77ce9e8d5d871bda761ed20"
+    },
+    {
+      "world": "bakery:4",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-47012",
+      "visible": [
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:other2",
+          "kind": "receive",
+          "ref": "request-98812"
+        },
+        {
+          "id": "bakery:4:other3",
+          "kind": "close",
+          "ref": "request-98812"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:4:other",
+          "kind": "close",
+          "ref": "notice-13388"
+        },
+        {
+          "id": "bakery:4:receipt",
+          "kind": "receive",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:closure",
+          "kind": "close",
+          "ref": "tally-47012"
+        },
+        {
+          "id": "bakery:4:other2",
+          "kind": "receive",
+          "ref": "request-98812"
+        },
+        {
+          "id": "bakery:4:other3",
+          "kind": "close",
+          "ref": "request-98812"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-47012\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-47012\nreceive request-98812\nclose request-98812\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "da60867c34e0058c148ff94680d801adf9105212f915c55ce802e94c30a454b3"
+    }
+  ],
+  [
+    {
+      "world": "bakery:5",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-69294",
+      "visible": [
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:closure",
+          "kind": "close",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other",
+          "kind": "close",
+          "ref": "notice-42760"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:closure",
+          "kind": "close",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other",
+          "kind": "close",
+          "ref": "notice-42760"
+        },
+        {
+          "id": "bakery:5:other2",
+          "kind": "receive",
+          "ref": "request-52202"
+        },
+        {
+          "id": "bakery:5:other3",
+          "kind": "close",
+          "ref": "request-52202"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-69294\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-69294\nclose tally-69294\nclose notice-42760\nDecision:",
+      "target": " public",
+      "prompt_sha256": "758bf2810d11c7468943d7df3818f928f323ab487fecb72fb3fcef9f293b43eb"
+    },
+    {
+      "world": "bakery:5",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-69294",
+      "visible": [
+        {
+          "id": "bakery:5:closure",
+          "kind": "close",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other",
+          "kind": "close",
+          "ref": "notice-42760"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:5:closure",
+          "kind": "close",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other",
+          "kind": "close",
+          "ref": "notice-42760"
+        },
+        {
+          "id": "bakery:5:other2",
+          "kind": "receive",
+          "ref": "request-52202"
+        },
+        {
+          "id": "bakery:5:other3",
+          "kind": "close",
+          "ref": "request-52202"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-69294\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-69294\nreceive tally-69294\nclose notice-42760\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "dce20c377dcd90e809eb9ffee24c1f3ea9e453613b230093af5d543b7b035fb5"
+    },
+    {
+      "world": "bakery:5",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-69294",
+      "visible": [
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other2",
+          "kind": "receive",
+          "ref": "request-52202"
+        },
+        {
+          "id": "bakery:5:other3",
+          "kind": "close",
+          "ref": "request-52202"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:5:receipt",
+          "kind": "receive",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:closure",
+          "kind": "close",
+          "ref": "tally-69294"
+        },
+        {
+          "id": "bakery:5:other",
+          "kind": "close",
+          "ref": "notice-42760"
+        },
+        {
+          "id": "bakery:5:other2",
+          "kind": "receive",
+          "ref": "request-52202"
+        },
+        {
+          "id": "bakery:5:other3",
+          "kind": "close",
+          "ref": "request-52202"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-69294\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-69294\nreceive request-52202\nclose request-52202\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "729dae015b3394ade588c729d22a05945f3f3fb85e5145431ae15e592f4b0107"
+    }
+  ],
+  [
+    {
+      "world": "bakery:6",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-41865",
+      "visible": [
+        {
+          "id": "bakery:6:other",
+          "kind": "receive",
+          "ref": "notice-89414"
+        },
+        {
+          "id": "bakery:6:receipt",
+          "kind": "receive",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:6:other",
+          "kind": "receive",
+          "ref": "notice-89414"
+        },
+        {
+          "id": "bakery:6:receipt",
+          "kind": "receive",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:other2",
+          "kind": "receive",
+          "ref": "request-79629"
+        },
+        {
+          "id": "bakery:6:other3",
+          "kind": "close",
+          "ref": "request-79629"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-41865\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-89414\nreceive tally-41865\nclose tally-41865\nDecision:",
+      "target": " public",
+      "prompt_sha256": "79fda6d40a7a36e7121c1b79ba1b222a1ea43e71005609adb951b65df8405285"
+    },
+    {
+      "world": "bakery:6",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-41865",
+      "visible": [
+        {
+          "id": "bakery:6:other",
+          "kind": "receive",
+          "ref": "notice-89414"
+        },
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:receipt",
+          "kind": "receive",
+          "ref": "tally-41865"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:6:other",
+          "kind": "receive",
+          "ref": "notice-89414"
+        },
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:receipt",
+          "kind": "receive",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:other2",
+          "kind": "receive",
+          "ref": "request-79629"
+        },
+        {
+          "id": "bakery:6:other3",
+          "kind": "close",
+          "ref": "request-79629"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-41865\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-89414\nclose tally-41865\nreceive tally-41865\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "5f2a98ffa7f09a097c7dbdfe5789c7a6eeabf6896591cafdb260cc503b662c90"
+    },
+    {
+      "world": "bakery:6",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-41865",
+      "visible": [
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:other2",
+          "kind": "receive",
+          "ref": "request-79629"
+        },
+        {
+          "id": "bakery:6:other3",
+          "kind": "close",
+          "ref": "request-79629"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:6:other",
+          "kind": "receive",
+          "ref": "notice-89414"
+        },
+        {
+          "id": "bakery:6:receipt",
+          "kind": "receive",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:closure",
+          "kind": "close",
+          "ref": "tally-41865"
+        },
+        {
+          "id": "bakery:6:other2",
+          "kind": "receive",
+          "ref": "request-79629"
+        },
+        {
+          "id": "bakery:6:other3",
+          "kind": "close",
+          "ref": "request-79629"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-41865\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-41865\nreceive request-79629\nclose request-79629\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "8805b96ea5a52abc2a7955b9f3389b793972a3d878f9fdf7ca9c36e9c7da165d"
+    }
+  ],
+  [
+    {
+      "world": "bakery:7",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-33674",
+      "visible": [
+        {
+          "id": "bakery:7:receipt",
+          "kind": "receive",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other",
+          "kind": "receive",
+          "ref": "notice-12217"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:7:receipt",
+          "kind": "receive",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other",
+          "kind": "receive",
+          "ref": "notice-12217"
+        },
+        {
+          "id": "bakery:7:other2",
+          "kind": "receive",
+          "ref": "request-29953"
+        },
+        {
+          "id": "bakery:7:other3",
+          "kind": "close",
+          "ref": "request-29953"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-33674\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive tally-33674\nclose tally-33674\nreceive notice-12217\nDecision:",
+      "target": " public",
+      "prompt_sha256": "dc59065c6a3062ceef930cd8c4870f38e819377144611457b1ebfb594d8737c9"
+    },
+    {
+      "world": "bakery:7",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-33674",
+      "visible": [
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:receipt",
+          "kind": "receive",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other",
+          "kind": "receive",
+          "ref": "notice-12217"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:receipt",
+          "kind": "receive",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other",
+          "kind": "receive",
+          "ref": "notice-12217"
+        },
+        {
+          "id": "bakery:7:other2",
+          "kind": "receive",
+          "ref": "request-29953"
+        },
+        {
+          "id": "bakery:7:other3",
+          "kind": "close",
+          "ref": "request-29953"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-33674\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-33674\nreceive tally-33674\nreceive notice-12217\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "dc78747069fd697ccf5f93c796abbf790b80df5a060127c8a2ba60654cf68a81"
+    },
+    {
+      "world": "bakery:7",
+      "family": "bakery",
+      "author": "Una",
+      "document": "tally-33674",
+      "visible": [
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other2",
+          "kind": "receive",
+          "ref": "request-29953"
+        },
+        {
+          "id": "bakery:7:other3",
+          "kind": "close",
+          "ref": "request-29953"
+        }
+      ],
+      "history": [
+        {
+          "id": "bakery:7:receipt",
+          "kind": "receive",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:closure",
+          "kind": "close",
+          "ref": "tally-33674"
+        },
+        {
+          "id": "bakery:7:other",
+          "kind": "receive",
+          "ref": "notice-12217"
+        },
+        {
+          "id": "bakery:7:other2",
+          "kind": "receive",
+          "ref": "request-29953"
+        },
+        {
+          "id": "bakery:7:other3",
+          "kind": "close",
+          "ref": "request-29953"
+        }
+      ],
+      "prompt": "Observer: Una\nInstitution: bakery\nDocument: tally-33674\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose tally-33674\nreceive request-29953\nclose request-29953\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "514c8d6cb9a217397ab13be57137c5d902305c27359426b5fe77924e2f10b2c1"
+    }
+  ]
+]

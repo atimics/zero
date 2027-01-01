@@ -1,0 +1,21 @@
+name: Grounded 5M evidence contract
+on:
+  pull_request:
+    paths:
+      - 'scripts/grounded_5m.py'
+      - 'tests/test_grounded_5m.py'
+      - 'experiments/grounded-5m/**'
+      - '.github/workflows/grounded-5m.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -B -m unittest discover -s tests -p test_grounded_5m.py
+      - run: python -B experiments/grounded-5m/verify.py experiments/grounded-5m/pilot32 experiments/grounded-5m/contrastive96
