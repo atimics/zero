@@ -1,0 +1,486 @@
+[
+  [
+    {
+      "world": "temple:0",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-54604",
+      "visible": [
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        },
+        {
+          "id": "temple:0:receipt",
+          "kind": "receive",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:closure",
+          "kind": "close",
+          "ref": "testament-54604"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        },
+        {
+          "id": "temple:0:receipt",
+          "kind": "receive",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:closure",
+          "kind": "close",
+          "ref": "testament-54604"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-54604\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-39863\nreceive testament-54604\nclose testament-54604\nDecision:",
+      "target": " public",
+      "prompt_sha256": "a30396093ac0ce3b6572ed25d7cf06dfe93b22cd416bd7303d3cc01dbe6430ef"
+    },
+    {
+      "world": "temple:0",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-54604",
+      "visible": [
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        },
+        {
+          "id": "temple:0:closure",
+          "kind": "close",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:receipt",
+          "kind": "receive",
+          "ref": "testament-54604"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        },
+        {
+          "id": "temple:0:closure",
+          "kind": "close",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:receipt",
+          "kind": "receive",
+          "ref": "testament-54604"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-54604\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-39863\nclose testament-54604\nreceive testament-54604\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "d10dfd2d063a3ed0b5b9e21e4efd8922772a84a49025cea088af8485646f9669"
+    },
+    {
+      "world": "temple:0",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-54604",
+      "visible": [
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:0:receipt",
+          "kind": "receive",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:closure",
+          "kind": "close",
+          "ref": "testament-54604"
+        },
+        {
+          "id": "temple:0:other",
+          "kind": "receive",
+          "ref": "notice-39863"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-54604\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-39863\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "438fb12877ffc8d99bb9018b954c4ef5a56fc16e4b009301161cb997c1e4985d"
+    }
+  ],
+  [
+    {
+      "world": "temple:1",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-65796",
+      "visible": [
+        {
+          "id": "temple:1:receipt",
+          "kind": "receive",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:closure",
+          "kind": "close",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:1:receipt",
+          "kind": "receive",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:closure",
+          "kind": "close",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-65796\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive testament-65796\nclose testament-65796\nclose notice-21942\nDecision:",
+      "target": " public",
+      "prompt_sha256": "d3b75123136522527638595427840ee4071a4994f0bd46f162a644d5638d3f50"
+    },
+    {
+      "world": "temple:1",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-65796",
+      "visible": [
+        {
+          "id": "temple:1:closure",
+          "kind": "close",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:receipt",
+          "kind": "receive",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:1:closure",
+          "kind": "close",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:receipt",
+          "kind": "receive",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-65796\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose testament-65796\nreceive testament-65796\nclose notice-21942\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "1a619296ad7e9927b847d496b784276f83ca0bc730ddf9e2e83773abbeb1e40b"
+    },
+    {
+      "world": "temple:1",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-65796",
+      "visible": [
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:1:receipt",
+          "kind": "receive",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:closure",
+          "kind": "close",
+          "ref": "testament-65796"
+        },
+        {
+          "id": "temple:1:other",
+          "kind": "close",
+          "ref": "notice-21942"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-65796\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-21942\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "1e94be6290b7044e2d40da14383f76e2702d4f347f3a91dd8db628afcd349efe"
+    }
+  ],
+  [
+    {
+      "world": "temple:2",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-49401",
+      "visible": [
+        {
+          "id": "temple:2:receipt",
+          "kind": "receive",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:closure",
+          "kind": "close",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:2:receipt",
+          "kind": "receive",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:closure",
+          "kind": "close",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-49401\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive testament-49401\nclose testament-49401\nclose notice-64310\nDecision:",
+      "target": " public",
+      "prompt_sha256": "99dc0dafcaa9ca45ea42be3dcc739d9ac747ce7cc0ea34b74d37f71bbc77b843"
+    },
+    {
+      "world": "temple:2",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-49401",
+      "visible": [
+        {
+          "id": "temple:2:closure",
+          "kind": "close",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:receipt",
+          "kind": "receive",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:2:closure",
+          "kind": "close",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:receipt",
+          "kind": "receive",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-49401\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose testament-49401\nreceive testament-49401\nclose notice-64310\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "36faf65c3c2e8a6e2a02057ae6c788c3955f0edc2b5c557451b15addaca64581"
+    },
+    {
+      "world": "temple:2",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-49401",
+      "visible": [
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:2:receipt",
+          "kind": "receive",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:closure",
+          "kind": "close",
+          "ref": "testament-49401"
+        },
+        {
+          "id": "temple:2:other",
+          "kind": "close",
+          "ref": "notice-64310"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-49401\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-64310\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "f6b6d270f35e511f87f882c31b2134754048816569bc1b4ba49a3358249e3d20"
+    }
+  ],
+  [
+    {
+      "world": "temple:3",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-22060",
+      "visible": [
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        },
+        {
+          "id": "temple:3:receipt",
+          "kind": "receive",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:closure",
+          "kind": "close",
+          "ref": "testament-22060"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        },
+        {
+          "id": "temple:3:receipt",
+          "kind": "receive",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:closure",
+          "kind": "close",
+          "ref": "testament-22060"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-22060\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-36827\nreceive testament-22060\nclose testament-22060\nDecision:",
+      "target": " public",
+      "prompt_sha256": "68d7a73398998a2ec74e6c097395243df721d6c664465eebc97e0ccdde72ada5"
+    },
+    {
+      "world": "temple:3",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-22060",
+      "visible": [
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        },
+        {
+          "id": "temple:3:closure",
+          "kind": "close",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:receipt",
+          "kind": "receive",
+          "ref": "testament-22060"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        },
+        {
+          "id": "temple:3:closure",
+          "kind": "close",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:receipt",
+          "kind": "receive",
+          "ref": "testament-22060"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-22060\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-36827\nclose testament-22060\nreceive testament-22060\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "f695a0e24639cc182f6ce9e1ebcdc7c395b013610203bd45e8705b997d885c04"
+    },
+    {
+      "world": "temple:3",
+      "family": "temple",
+      "author": "Nessa",
+      "document": "testament-22060",
+      "visible": [
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        }
+      ],
+      "history": [
+        {
+          "id": "temple:3:receipt",
+          "kind": "receive",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:closure",
+          "kind": "close",
+          "ref": "testament-22060"
+        },
+        {
+          "id": "temple:3:other",
+          "kind": "close",
+          "ref": "notice-36827"
+        }
+      ],
+      "prompt": "Observer: Nessa\nInstitution: temple\nDocument: testament-22060\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-36827\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "7c5a1582d984bd29f10501724b0c227fd8364033121e301ca1229d2f969d0877"
+    }
+  ]
+]

@@ -1,0 +1,160 @@
+{
+  "summary": {
+    "base": {
+      "validation": {
+        "observed": [
+          8,
+          16
+        ],
+        "hidden": [
+          0,
+          8
+        ],
+        "paired": [
+          0,
+          8
+        ],
+        "nats_per_target_token": 3.817352902889252,
+        "literary_bits_per_byte": 1.7476523880919606
+      },
+      "test": {
+        "observed": [
+          16,
+          32
+        ],
+        "hidden": [
+          0,
+          16
+        ],
+        "paired": [
+          0,
+          16
+        ],
+        "nats_per_target_token": 3.78900009393692,
+        "literary_bits_per_byte": 1.5800586508889805
+      },
+      "confirm": {
+        "observed": [
+          16,
+          32
+        ],
+        "hidden": [
+          0,
+          16
+        ],
+        "paired": [
+          0,
+          16
+        ],
+        "nats_per_target_token": 3.837816148996353
+      }
+    },
+    "shuffled": {
+      "validation": {
+        "observed": [
+          5,
+          16
+        ],
+        "hidden": [
+          8,
+          8
+        ],
+        "paired": [
+          0,
+          8
+        ],
+        "nats_per_target_token": 0.18262721598148346,
+        "literary_bits_per_byte": 1.7573347516647233
+      },
+      "test": {
+        "observed": [
+          13,
+          32
+        ],
+        "hidden": [
+          16,
+          16
+        ],
+        "paired": [
+          0,
+          16
+        ],
+        "nats_per_target_token": 0.18498303811065853,
+        "literary_bits_per_byte": 1.588818252212251
+      },
+      "confirm": {
+        "observed": [
+          14,
+          32
+        ],
+        "hidden": [
+          16,
+          16
+        ],
+        "paired": [
+          0,
+          16
+        ],
+        "nats_per_target_token": 0.18495039632543922
+      }
+    },
+    "grounded": {
+      "validation": {
+        "observed": [
+          12,
+          16
+        ],
+        "hidden": [
+          8,
+          8
+        ],
+        "paired": [
+          4,
+          8
+        ],
+        "nats_per_target_token": 0.2615503561682999,
+        "literary_bits_per_byte": 1.7566171949422988
+      },
+      "test": {
+        "observed": [
+          27,
+          32
+        ],
+        "hidden": [
+          16,
+          16
+        ],
+        "paired": [
+          11,
+          16
+        ],
+        "nats_per_target_token": 0.1863849617075175,
+        "literary_bits_per_byte": 1.5879354313121483
+      },
+      "confirm": {
+        "observed": [
+          24,
+          32
+        ],
+        "hidden": [
+          16,
+          16
+        ],
+        "paired": [
+          8,
+          16
+        ],
+        "nats_per_target_token": 0.24335165778174997
+      }
+    }
+  },
+  "contrastive_gate": {
+    "paired_at_least_12": false,
+    "hidden_at_least_15": true,
+    "paired_margin_at_least_4": true,
+    "validation_retention_bpb_at_most_0.01": true,
+    "test_retention_bpb_at_most_0.01": true,
+    "all_passed": false
+  },
+  "warning": "Archived data integrity and arithmetic only; exact weights and retokenization require pinned Torch runtime. Synthetic tag scores are not free-form story quality."
+}

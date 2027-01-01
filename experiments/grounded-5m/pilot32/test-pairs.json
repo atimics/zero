@@ -1,0 +1,970 @@
+[
+  [
+    {
+      "world": "harbor:0",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-70181",
+      "visible": [
+        {
+          "id": "harbor:0:receipt",
+          "kind": "receive",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:closure",
+          "kind": "close",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:0:receipt",
+          "kind": "receive",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:closure",
+          "kind": "close",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-70181\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive manifest-70181\nclose manifest-70181\nreceive notice-79062\nDecision:",
+      "target": " public",
+      "prompt_sha256": "6b1bb3b31f186fdb5f7cce95d46ad0090ff1c0879711211b13258b81f3aaa529"
+    },
+    {
+      "world": "harbor:0",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-70181",
+      "visible": [
+        {
+          "id": "harbor:0:closure",
+          "kind": "close",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:receipt",
+          "kind": "receive",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:0:closure",
+          "kind": "close",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:receipt",
+          "kind": "receive",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-70181\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose manifest-70181\nreceive manifest-70181\nreceive notice-79062\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "711a8e9b6bbccac65728f2fb755444d34a6d4818c92258e6060341a44c11f2d1"
+    },
+    {
+      "world": "harbor:0",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-70181",
+      "visible": [
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:0:receipt",
+          "kind": "receive",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:closure",
+          "kind": "close",
+          "ref": "manifest-70181"
+        },
+        {
+          "id": "harbor:0:other",
+          "kind": "receive",
+          "ref": "notice-79062"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-70181\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-79062\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "5e851de9f0a379aa8a5e2be9bd3e07da13f465b94ad614c22659604af401f06a"
+    }
+  ],
+  [
+    {
+      "world": "harbor:1",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-43211",
+      "visible": [
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        },
+        {
+          "id": "harbor:1:receipt",
+          "kind": "receive",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:closure",
+          "kind": "close",
+          "ref": "manifest-43211"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        },
+        {
+          "id": "harbor:1:receipt",
+          "kind": "receive",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:closure",
+          "kind": "close",
+          "ref": "manifest-43211"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-43211\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-94151\nreceive manifest-43211\nclose manifest-43211\nDecision:",
+      "target": " public",
+      "prompt_sha256": "40c17dd6dd3f15a00ccfdcc23247541a55d4fc9c2d526e71766d2e703ecf0b9e"
+    },
+    {
+      "world": "harbor:1",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-43211",
+      "visible": [
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        },
+        {
+          "id": "harbor:1:closure",
+          "kind": "close",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:receipt",
+          "kind": "receive",
+          "ref": "manifest-43211"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        },
+        {
+          "id": "harbor:1:closure",
+          "kind": "close",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:receipt",
+          "kind": "receive",
+          "ref": "manifest-43211"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-43211\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-94151\nclose manifest-43211\nreceive manifest-43211\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "add27fc386823c23c74d706bccfcedf064f176d75d61241cf37c72d6739faecd"
+    },
+    {
+      "world": "harbor:1",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-43211",
+      "visible": [
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:1:receipt",
+          "kind": "receive",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:closure",
+          "kind": "close",
+          "ref": "manifest-43211"
+        },
+        {
+          "id": "harbor:1:other",
+          "kind": "close",
+          "ref": "notice-94151"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-43211\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-94151\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "fcf4e88d0af1d94cb5231f9d57fecfd871a1a02faedb9d4eaf203f6529ce5afa"
+    }
+  ],
+  [
+    {
+      "world": "harbor:2",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-77454",
+      "visible": [
+        {
+          "id": "harbor:2:receipt",
+          "kind": "receive",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        },
+        {
+          "id": "harbor:2:closure",
+          "kind": "close",
+          "ref": "manifest-77454"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:2:receipt",
+          "kind": "receive",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        },
+        {
+          "id": "harbor:2:closure",
+          "kind": "close",
+          "ref": "manifest-77454"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-77454\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive manifest-77454\nclose notice-42359\nclose manifest-77454\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ac7732c7001adccad02bac1a7c33b230115a358216b157807788c74425fdb986"
+    },
+    {
+      "world": "harbor:2",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-77454",
+      "visible": [
+        {
+          "id": "harbor:2:closure",
+          "kind": "close",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        },
+        {
+          "id": "harbor:2:receipt",
+          "kind": "receive",
+          "ref": "manifest-77454"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:2:closure",
+          "kind": "close",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        },
+        {
+          "id": "harbor:2:receipt",
+          "kind": "receive",
+          "ref": "manifest-77454"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-77454\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose manifest-77454\nclose notice-42359\nreceive manifest-77454\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "c5b4b69715be5e476a98997226bccf0d741e4acff98b92daed11986fb6a9ff7c"
+    },
+    {
+      "world": "harbor:2",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-77454",
+      "visible": [
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:2:receipt",
+          "kind": "receive",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:closure",
+          "kind": "close",
+          "ref": "manifest-77454"
+        },
+        {
+          "id": "harbor:2:other",
+          "kind": "close",
+          "ref": "notice-42359"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-77454\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-42359\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "13443dcbd0fce516cea182ec51032f06131cea218ec6f04f7805692a0e6440f1"
+    }
+  ],
+  [
+    {
+      "world": "harbor:3",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-27776",
+      "visible": [
+        {
+          "id": "harbor:3:receipt",
+          "kind": "receive",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        },
+        {
+          "id": "harbor:3:closure",
+          "kind": "close",
+          "ref": "manifest-27776"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:3:receipt",
+          "kind": "receive",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        },
+        {
+          "id": "harbor:3:closure",
+          "kind": "close",
+          "ref": "manifest-27776"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-27776\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive manifest-27776\nclose notice-19288\nclose manifest-27776\nDecision:",
+      "target": " public",
+      "prompt_sha256": "b032dd502f4330010309d9866cec285e5da691a47dd4743be6e49ed3a71e9328"
+    },
+    {
+      "world": "harbor:3",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-27776",
+      "visible": [
+        {
+          "id": "harbor:3:closure",
+          "kind": "close",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        },
+        {
+          "id": "harbor:3:receipt",
+          "kind": "receive",
+          "ref": "manifest-27776"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:3:closure",
+          "kind": "close",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        },
+        {
+          "id": "harbor:3:receipt",
+          "kind": "receive",
+          "ref": "manifest-27776"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-27776\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose manifest-27776\nclose notice-19288\nreceive manifest-27776\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "d7df6501aa0798e57a482657c1e1b1734a20fb0e11648f17f1f9b3e3694de654"
+    },
+    {
+      "world": "harbor:3",
+      "family": "harbor",
+      "author": "Edda",
+      "document": "manifest-27776",
+      "visible": [
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        }
+      ],
+      "history": [
+        {
+          "id": "harbor:3:receipt",
+          "kind": "receive",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:closure",
+          "kind": "close",
+          "ref": "manifest-27776"
+        },
+        {
+          "id": "harbor:3:other",
+          "kind": "close",
+          "ref": "notice-19288"
+        }
+      ],
+      "prompt": "Observer: Edda\nInstitution: harbor\nDocument: manifest-27776\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-19288\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "b4709643a7745ffcc0231e277e22df4d9495d548f982dcfd009d6b49d3c0e642"
+    }
+  ],
+  [
+    {
+      "world": "mill:0",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-74031",
+      "visible": [
+        {
+          "id": "mill:0:receipt",
+          "kind": "receive",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        },
+        {
+          "id": "mill:0:closure",
+          "kind": "close",
+          "ref": "ledger-74031"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:0:receipt",
+          "kind": "receive",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        },
+        {
+          "id": "mill:0:closure",
+          "kind": "close",
+          "ref": "ledger-74031"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-74031\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ledger-74031\nclose notice-82746\nclose ledger-74031\nDecision:",
+      "target": " public",
+      "prompt_sha256": "1054369dad21230749019a3442f9f12aa4141807849cbe3f474905cb4f075d2b"
+    },
+    {
+      "world": "mill:0",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-74031",
+      "visible": [
+        {
+          "id": "mill:0:closure",
+          "kind": "close",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        },
+        {
+          "id": "mill:0:receipt",
+          "kind": "receive",
+          "ref": "ledger-74031"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:0:closure",
+          "kind": "close",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        },
+        {
+          "id": "mill:0:receipt",
+          "kind": "receive",
+          "ref": "ledger-74031"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-74031\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ledger-74031\nclose notice-82746\nreceive ledger-74031\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "105f54c587c1213a6e4d80b29233d9d515b719de65aaf440ba1bf37c20a4480a"
+    },
+    {
+      "world": "mill:0",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-74031",
+      "visible": [
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:0:receipt",
+          "kind": "receive",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:closure",
+          "kind": "close",
+          "ref": "ledger-74031"
+        },
+        {
+          "id": "mill:0:other",
+          "kind": "close",
+          "ref": "notice-82746"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-74031\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-82746\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "fcb5989c61d6c4a397b9795a8690a290f2e84f636842d87c6ca0590628959699"
+    }
+  ],
+  [
+    {
+      "world": "mill:1",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-31852",
+      "visible": [
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        },
+        {
+          "id": "mill:1:receipt",
+          "kind": "receive",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:closure",
+          "kind": "close",
+          "ref": "ledger-31852"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        },
+        {
+          "id": "mill:1:receipt",
+          "kind": "receive",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:closure",
+          "kind": "close",
+          "ref": "ledger-31852"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-31852\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-99907\nreceive ledger-31852\nclose ledger-31852\nDecision:",
+      "target": " public",
+      "prompt_sha256": "0474b318efed88a64275a3a4641b7dfe9a8560cd351799e9ad4ccd7a4265cdc4"
+    },
+    {
+      "world": "mill:1",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-31852",
+      "visible": [
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        },
+        {
+          "id": "mill:1:closure",
+          "kind": "close",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:receipt",
+          "kind": "receive",
+          "ref": "ledger-31852"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        },
+        {
+          "id": "mill:1:closure",
+          "kind": "close",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:receipt",
+          "kind": "receive",
+          "ref": "ledger-31852"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-31852\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-99907\nclose ledger-31852\nreceive ledger-31852\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "dcfec0cbd437748240d19d5aa6d8c2408b06ea1123837f34c7b3d0a950cc73d3"
+    },
+    {
+      "world": "mill:1",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-31852",
+      "visible": [
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:1:receipt",
+          "kind": "receive",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:closure",
+          "kind": "close",
+          "ref": "ledger-31852"
+        },
+        {
+          "id": "mill:1:other",
+          "kind": "close",
+          "ref": "notice-99907"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-31852\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-99907\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "8e86944031447c77e08a8d245c30388bd48671800d7cc1a6bc47456a8e12b3d0"
+    }
+  ],
+  [
+    {
+      "world": "mill:2",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-22332",
+      "visible": [
+        {
+          "id": "mill:2:receipt",
+          "kind": "receive",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:closure",
+          "kind": "close",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:2:receipt",
+          "kind": "receive",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:closure",
+          "kind": "close",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-22332\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ledger-22332\nclose ledger-22332\nclose notice-35030\nDecision:",
+      "target": " public",
+      "prompt_sha256": "0987d8ba8f2b9cea707946ff649bcada9369ea5d4f14e281de0b883c172ed263"
+    },
+    {
+      "world": "mill:2",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-22332",
+      "visible": [
+        {
+          "id": "mill:2:closure",
+          "kind": "close",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:receipt",
+          "kind": "receive",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:2:closure",
+          "kind": "close",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:receipt",
+          "kind": "receive",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-22332\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ledger-22332\nreceive ledger-22332\nclose notice-35030\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "685692860f0df5fd939ef5967286366dff61736c89588b7d9db2716585f7219b"
+    },
+    {
+      "world": "mill:2",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-22332",
+      "visible": [
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:2:receipt",
+          "kind": "receive",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:closure",
+          "kind": "close",
+          "ref": "ledger-22332"
+        },
+        {
+          "id": "mill:2:other",
+          "kind": "close",
+          "ref": "notice-35030"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-22332\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-35030\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "6c3ae14518048460959fc5ec79f1611627700f7a313c366d370f8090da1736a3"
+    }
+  ],
+  [
+    {
+      "world": "mill:3",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-77450",
+      "visible": [
+        {
+          "id": "mill:3:receipt",
+          "kind": "receive",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        },
+        {
+          "id": "mill:3:closure",
+          "kind": "close",
+          "ref": "ledger-77450"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:3:receipt",
+          "kind": "receive",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        },
+        {
+          "id": "mill:3:closure",
+          "kind": "close",
+          "ref": "ledger-77450"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-77450\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ledger-77450\nreceive notice-55363\nclose ledger-77450\nDecision:",
+      "target": " public",
+      "prompt_sha256": "5a2a28ffd64e5faa5035c3c50baaad6f13eceb087c1350f6ce030e23e279a5a9"
+    },
+    {
+      "world": "mill:3",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-77450",
+      "visible": [
+        {
+          "id": "mill:3:closure",
+          "kind": "close",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        },
+        {
+          "id": "mill:3:receipt",
+          "kind": "receive",
+          "ref": "ledger-77450"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:3:closure",
+          "kind": "close",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        },
+        {
+          "id": "mill:3:receipt",
+          "kind": "receive",
+          "ref": "ledger-77450"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-77450\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ledger-77450\nreceive notice-55363\nreceive ledger-77450\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "25a064c97f2ec45df503326fde59e7c6b0e2ba9e6a524630aefd29a859147015"
+    },
+    {
+      "world": "mill:3",
+      "family": "mill",
+      "author": "Fenn",
+      "document": "ledger-77450",
+      "visible": [
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        }
+      ],
+      "history": [
+        {
+          "id": "mill:3:receipt",
+          "kind": "receive",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:closure",
+          "kind": "close",
+          "ref": "ledger-77450"
+        },
+        {
+          "id": "mill:3:other",
+          "kind": "receive",
+          "ref": "notice-55363"
+        }
+      ],
+      "prompt": "Observer: Fenn\nInstitution: mill\nDocument: ledger-77450\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-55363\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "0c9a7cacf5a3fe8b8dc4b50d8f81495e9f917bbced4f1aa916a71c9583adb2ba"
+    }
+  ]
+]

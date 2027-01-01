@@ -1,0 +1,12 @@
+{
+  "original_paired_12": false,
+  "original_unknown_15": false,
+  "original_margin_4": false,
+  "permuted_paired_12": false,
+  "permuted_unknown_15": false,
+  "permuted_margin_4": true,
+  "changed_predictions_at_most_4": true,
+  "validation_retention_0.01": true,
+  "test_retention_0.01": true,
+  "all_passed": false
+}

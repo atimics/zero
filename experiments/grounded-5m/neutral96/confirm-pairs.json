@@ -1,0 +1,4066 @@
+[
+  [
+    {
+      "world": "neutral-v1:tollhouse:0",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-d17e8cd9",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:0:d3-0",
+          "kind": "close",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:a",
+          "kind": "receive",
+          "ref": "entry-d17e8cd9"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:b",
+          "kind": "close",
+          "ref": "entry-d17e8cd9"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:0:d3-0",
+          "kind": "close",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-0",
+          "kind": "close",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-1",
+          "kind": "receive",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-1",
+          "kind": "close",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-0",
+          "kind": "close",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:a",
+          "kind": "receive",
+          "ref": "entry-d17e8cd9"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:b",
+          "kind": "close",
+          "ref": "entry-d17e8cd9"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-d17e8cd9\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-962ce477\nreceive entry-962ce477\nreceive entry-d17e8cd9\nclose entry-d17e8cd9\nDecision:",
+      "target": " public",
+      "prompt_sha256": "67968fa539481bdb183b3af89ec86d8c93b660d465be507b4546538ca559a062",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:0",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-d17e8cd9",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:0:d3-0",
+          "kind": "close",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:b",
+          "kind": "close",
+          "ref": "entry-d17e8cd9"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:a",
+          "kind": "receive",
+          "ref": "entry-d17e8cd9"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:0:d3-0",
+          "kind": "close",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-0",
+          "kind": "close",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-1",
+          "kind": "receive",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-1",
+          "kind": "close",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-0",
+          "kind": "close",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:b",
+          "kind": "close",
+          "ref": "entry-d17e8cd9"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:a",
+          "kind": "receive",
+          "ref": "entry-d17e8cd9"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-d17e8cd9\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-962ce477\nreceive entry-962ce477\nclose entry-d17e8cd9\nreceive entry-d17e8cd9\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "413082defb89b11ed21f4a0f21a398760a762b75173f51a70343e1edb8eb5978",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:0",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-d17e8cd9",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:0:d0-0",
+          "kind": "close",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-1",
+          "kind": "receive",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-1",
+          "kind": "close",
+          "ref": "entry-bcd34195"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:0:d3-0",
+          "kind": "close",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-0",
+          "kind": "close",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-962ce477"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d0-1",
+          "kind": "receive",
+          "ref": "entry-99250f51"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d2-1",
+          "kind": "close",
+          "ref": "entry-bcd34195"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-0",
+          "kind": "close",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-a9cc35bd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:a",
+          "kind": "receive",
+          "ref": "entry-d17e8cd9"
+        },
+        {
+          "id": "neutral-v1:tollhouse:0:b",
+          "kind": "close",
+          "ref": "entry-d17e8cd9"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-d17e8cd9\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-99250f51\nreceive entry-99250f51\nreceive entry-bcd34195\nclose entry-bcd34195\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "6430a7cd93ef1b108bb0bfd4a2bdf33f7e45d418287e0738976e3cccb6c9d5eb",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:1",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-98d84d37",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:1:d0-0",
+          "kind": "close",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-1",
+          "kind": "receive",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:b",
+          "kind": "close",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:1:d3-0",
+          "kind": "receive",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d3-1",
+          "kind": "close",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-0",
+          "kind": "close",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-0",
+          "kind": "close",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-0",
+          "kind": "close",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-1",
+          "kind": "receive",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:b",
+          "kind": "close",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-98d84d37\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-aa23441b\nreceive entry-98d84d37\nreceive entry-adf6835f\nclose entry-98d84d37\nDecision:",
+      "target": " public",
+      "prompt_sha256": "e24b81f79478a7ce35ae173238ebd230dd513e4008692a72ac5e3a7c3e009e7f",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:1",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-98d84d37",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:1:d0-0",
+          "kind": "close",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:b",
+          "kind": "close",
+          "ref": "entry-98d84d37"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-1",
+          "kind": "receive",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:1:d3-0",
+          "kind": "receive",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d3-1",
+          "kind": "close",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-0",
+          "kind": "close",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-0",
+          "kind": "close",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-0",
+          "kind": "close",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:b",
+          "kind": "close",
+          "ref": "entry-98d84d37"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-1",
+          "kind": "receive",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-98d84d37\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-aa23441b\nclose entry-98d84d37\nreceive entry-adf6835f\nreceive entry-98d84d37\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "bfe06dbaa992eff217f3bfb7828ad2c02d84b3df177dc2098bd9050c20f9ea39",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:1",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-98d84d37",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:1:d3-0",
+          "kind": "receive",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d3-1",
+          "kind": "close",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:1:d3-0",
+          "kind": "receive",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d3-1",
+          "kind": "close",
+          "ref": "entry-dad18e52"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-0",
+          "kind": "close",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-0",
+          "kind": "close",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-329d2596"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-0",
+          "kind": "close",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-aa23441b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:a",
+          "kind": "receive",
+          "ref": "entry-98d84d37"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:d1-1",
+          "kind": "receive",
+          "ref": "entry-adf6835f"
+        },
+        {
+          "id": "neutral-v1:tollhouse:1:b",
+          "kind": "close",
+          "ref": "entry-98d84d37"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-98d84d37\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-dad18e52\nclose entry-dad18e52\nreceive entry-329d2596\nreceive entry-98d84d37\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "f41f1632fae4c15187287505ee18c2256a44be31721f5f6122effbcefcde07ee",
+      "view": "only-receive"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:2",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-bd634e7c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:a",
+          "kind": "receive",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:b",
+          "kind": "close",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:2:d3-0",
+          "kind": "receive",
+          "ref": "entry-d897e245"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-0",
+          "kind": "close",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-0",
+          "kind": "receive",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-1",
+          "kind": "close",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-0",
+          "kind": "receive",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:a",
+          "kind": "receive",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-1",
+          "kind": "close",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:b",
+          "kind": "close",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-bd634e7c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-93f2e36d\nreceive entry-bd634e7c\nclose entry-bd634e7c\nclose entry-d897e245\nDecision:",
+      "target": " public",
+      "prompt_sha256": "5eafe293f38b64c76b5f391c5652732db046c60fc8fa60a365c712d72bb332e8",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:2",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-bd634e7c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:b",
+          "kind": "close",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:a",
+          "kind": "receive",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:2:d3-0",
+          "kind": "receive",
+          "ref": "entry-d897e245"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-0",
+          "kind": "close",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-0",
+          "kind": "receive",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-1",
+          "kind": "close",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-0",
+          "kind": "receive",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:b",
+          "kind": "close",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-1",
+          "kind": "close",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:a",
+          "kind": "receive",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-bd634e7c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-93f2e36d\nclose entry-bd634e7c\nreceive entry-bd634e7c\nclose entry-d897e245\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "660c2327270212152771b0a6dbd1023c067d6ff2f8bcdc905447f4fbc7b32f43",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:2",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-bd634e7c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:2:d3-0",
+          "kind": "receive",
+          "ref": "entry-d897e245"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-0",
+          "kind": "close",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-1",
+          "kind": "close",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:2:d3-0",
+          "kind": "receive",
+          "ref": "entry-d897e245"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-0",
+          "kind": "close",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-93f2e36d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-0",
+          "kind": "receive",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d2-1",
+          "kind": "close",
+          "ref": "entry-ae0f7aed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-0",
+          "kind": "receive",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:a",
+          "kind": "receive",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d0-1",
+          "kind": "close",
+          "ref": "entry-7addfe1c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:b",
+          "kind": "close",
+          "ref": "entry-bd634e7c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:2:d3-1",
+          "kind": "close",
+          "ref": "entry-d897e245"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-bd634e7c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-d897e245\nclose entry-93f2e36d\nclose entry-7addfe1c\nclose entry-d897e245\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "a730008ed95ba96d9d650df01df6f5ab05bdbd28be047c17fcd2a63292152ac5",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:3",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-5b7ab493",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-0",
+          "kind": "receive",
+          "ref": "entry-8bc83738"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:a",
+          "kind": "receive",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d3-1",
+          "kind": "close",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-1",
+          "kind": "close",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-0",
+          "kind": "receive",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-0",
+          "kind": "receive",
+          "ref": "entry-8bc83738"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-1",
+          "kind": "close",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:a",
+          "kind": "receive",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-1",
+          "kind": "close",
+          "ref": "entry-8bc83738"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-5b7ab493\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-97bd3ffc\nreceive entry-8bc83738\nreceive entry-5b7ab493\nclose entry-5b7ab493\nDecision:",
+      "target": " public",
+      "prompt_sha256": "6466becbbe06f79e572c91ef3d32f28f9298541f7bf0f6c0bd0914160fbcc550",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:3",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-5b7ab493",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-0",
+          "kind": "receive",
+          "ref": "entry-8bc83738"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:a",
+          "kind": "receive",
+          "ref": "entry-5b7ab493"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d3-1",
+          "kind": "close",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-1",
+          "kind": "close",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-0",
+          "kind": "receive",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-0",
+          "kind": "receive",
+          "ref": "entry-8bc83738"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-1",
+          "kind": "close",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:a",
+          "kind": "receive",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-1",
+          "kind": "close",
+          "ref": "entry-8bc83738"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-5b7ab493\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-97bd3ffc\nreceive entry-8bc83738\nclose entry-5b7ab493\nreceive entry-5b7ab493\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "3f216d0e3f647152540ceed0a7fa9f8355cbb524c877f269b9e6a4e826fb2fc1",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:3",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-5b7ab493",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-0",
+          "kind": "receive",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-1",
+          "kind": "close",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:3:d3-0",
+          "kind": "receive",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d3-1",
+          "kind": "close",
+          "ref": "entry-97bd3ffc"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d0-1",
+          "kind": "close",
+          "ref": "entry-46bd9aab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-0",
+          "kind": "receive",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-0",
+          "kind": "receive",
+          "ref": "entry-8bc83738"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d2-1",
+          "kind": "close",
+          "ref": "entry-0cc201cd"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:a",
+          "kind": "receive",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:b",
+          "kind": "close",
+          "ref": "entry-5b7ab493"
+        },
+        {
+          "id": "neutral-v1:tollhouse:3:d1-1",
+          "kind": "close",
+          "ref": "entry-8bc83738"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-5b7ab493\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-97bd3ffc\nreceive entry-0cc201cd\nclose entry-0cc201cd\nclose entry-5b7ab493\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "1199cc339aede7c952a7d85de20d659c5b305e51dd373eacdfa8f1af7fb4b47e",
+      "view": "only-close"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:4",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-00388e13",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:4:a",
+          "kind": "receive",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:b",
+          "kind": "close",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d1-1",
+          "kind": "close",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-0",
+          "kind": "receive",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:a",
+          "kind": "receive",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:b",
+          "kind": "close",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-1",
+          "kind": "close",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-0",
+          "kind": "close",
+          "ref": "entry-7d7403ab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-7d7403ab"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-00388e13\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-00388e13\nclose entry-00388e13\nclose entry-e3710a50\nreceive entry-e3710a50\nDecision:",
+      "target": " public",
+      "prompt_sha256": "2dfe8d4860821487f19ca3850c83277a022a49df27781bb915c4b7e3dcbd66d5",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:4",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-00388e13",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:4:b",
+          "kind": "close",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:a",
+          "kind": "receive",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d1-1",
+          "kind": "close",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-0",
+          "kind": "receive",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:b",
+          "kind": "close",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:a",
+          "kind": "receive",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-1",
+          "kind": "close",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-0",
+          "kind": "close",
+          "ref": "entry-7d7403ab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-7d7403ab"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-00388e13\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-00388e13\nreceive entry-00388e13\nclose entry-e3710a50\nreceive entry-e3710a50\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "7ab2dd46c56f32912cb71417152c7da6aa61cae0655ef1475232d2b6e3a3d764",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:4",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-00388e13",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d1-1",
+          "kind": "close",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d1-1",
+          "kind": "close",
+          "ref": "entry-755066c4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-0",
+          "kind": "receive",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:a",
+          "kind": "receive",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:b",
+          "kind": "close",
+          "ref": "entry-00388e13"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-0",
+          "kind": "close",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d0-1",
+          "kind": "close",
+          "ref": "entry-c0e9f71c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d3-1",
+          "kind": "receive",
+          "ref": "entry-e3710a50"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-0",
+          "kind": "close",
+          "ref": "entry-7d7403ab"
+        },
+        {
+          "id": "neutral-v1:tollhouse:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-7d7403ab"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-00388e13\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-755066c4\nclose entry-755066c4\nclose entry-e3710a50\nreceive entry-e3710a50\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "5fd7f8d1b1070629513089808084f4073c9b8fff6f5b796805b366faa63d21b4",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:5",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-b723692c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:b",
+          "kind": "close",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-0",
+          "kind": "receive",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:b",
+          "kind": "close",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-0",
+          "kind": "close",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-1",
+          "kind": "close",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-0",
+          "kind": "receive",
+          "ref": "entry-37a0e066"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-1",
+          "kind": "close",
+          "ref": "entry-37a0e066"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-b723692c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-b723692c\nclose entry-b723692c\nclose entry-ebb16601\nreceive entry-16ab4c3d\nDecision:",
+      "target": " public",
+      "prompt_sha256": "2a6f2517e9ba939977ca9ac49dc2673b87a869caeb69a1abb730da51a30b1fe8",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:5",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-b723692c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:5:b",
+          "kind": "close",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:5:b",
+          "kind": "close",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-0",
+          "kind": "receive",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-0",
+          "kind": "close",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-1",
+          "kind": "close",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-0",
+          "kind": "receive",
+          "ref": "entry-37a0e066"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-1",
+          "kind": "close",
+          "ref": "entry-37a0e066"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-b723692c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-b723692c\nreceive entry-b723692c\nclose entry-ebb16601\nreceive entry-16ab4c3d\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "114981087954fa97f424f68eb9276e10dff22e96fae4646f06596b7375ece489",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:5",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-b723692c",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-0",
+          "kind": "close",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:5:a",
+          "kind": "receive",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-0",
+          "kind": "receive",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:b",
+          "kind": "close",
+          "ref": "entry-b723692c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-0",
+          "kind": "close",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d2-1",
+          "kind": "close",
+          "ref": "entry-ebb16601"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d0-1",
+          "kind": "close",
+          "ref": "entry-9a8647ac"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d1-1",
+          "kind": "receive",
+          "ref": "entry-16ab4c3d"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-0",
+          "kind": "receive",
+          "ref": "entry-37a0e066"
+        },
+        {
+          "id": "neutral-v1:tollhouse:5:d3-1",
+          "kind": "close",
+          "ref": "entry-37a0e066"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-b723692c\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-b723692c\nclose entry-16ab4c3d\nclose entry-ebb16601\nreceive entry-16ab4c3d\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "d88de8f544e083e8fefa1c025d4a5d71dc005eff65d99ed54cc3305129fdc755",
+      "view": "only-receive"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:6",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-2504fea3",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:a",
+          "kind": "receive",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:b",
+          "kind": "close",
+          "ref": "entry-2504fea3"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:6:d3-0",
+          "kind": "receive",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-0",
+          "kind": "close",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-0",
+          "kind": "receive",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:a",
+          "kind": "receive",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:b",
+          "kind": "close",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-1",
+          "kind": "close",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-0",
+          "kind": "receive",
+          "ref": "entry-d7cb6587"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-1",
+          "kind": "close",
+          "ref": "entry-d7cb6587"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-2504fea3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-067f4427\nclose entry-8ff6d013\nreceive entry-2504fea3\nclose entry-2504fea3\nDecision:",
+      "target": " public",
+      "prompt_sha256": "0caa4f9a7fb8d0199e86bf443e49e5a973843c0274ab3c8ee87890b1e9bf0fd0",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:6",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-2504fea3",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:b",
+          "kind": "close",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:a",
+          "kind": "receive",
+          "ref": "entry-2504fea3"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:6:d3-0",
+          "kind": "receive",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-0",
+          "kind": "close",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-0",
+          "kind": "receive",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:b",
+          "kind": "close",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:a",
+          "kind": "receive",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-1",
+          "kind": "close",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-0",
+          "kind": "receive",
+          "ref": "entry-d7cb6587"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-1",
+          "kind": "close",
+          "ref": "entry-d7cb6587"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-2504fea3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-067f4427\nclose entry-8ff6d013\nclose entry-2504fea3\nreceive entry-2504fea3\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "a5b53a8a44f6050cbe00cc48270d1df0f81cb31339de2e95ab5e9a2df856cd48",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:6",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-2504fea3",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:6:d3-0",
+          "kind": "receive",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-0",
+          "kind": "close",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-0",
+          "kind": "receive",
+          "ref": "entry-e88bca5c"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:6:d3-0",
+          "kind": "receive",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-0",
+          "kind": "close",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-067f4427"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d3-1",
+          "kind": "close",
+          "ref": "entry-8ff6d013"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-0",
+          "kind": "receive",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:a",
+          "kind": "receive",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:b",
+          "kind": "close",
+          "ref": "entry-2504fea3"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d2-1",
+          "kind": "close",
+          "ref": "entry-e88bca5c"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-0",
+          "kind": "receive",
+          "ref": "entry-d7cb6587"
+        },
+        {
+          "id": "neutral-v1:tollhouse:6:d0-1",
+          "kind": "close",
+          "ref": "entry-d7cb6587"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-2504fea3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-8ff6d013\nclose entry-067f4427\nclose entry-8ff6d013\nreceive entry-e88bca5c\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "63b3425a47f7d93fe38c012d66bf14cad11a15de16c3414333891ceee1bc54f1",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:tollhouse:7",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-6ba4a9ed",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:7:a",
+          "kind": "receive",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:7:a",
+          "kind": "receive",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-0",
+          "kind": "close",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-0",
+          "kind": "close",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-1",
+          "kind": "receive",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-1",
+          "kind": "close",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-1",
+          "kind": "receive",
+          "ref": "entry-09334127"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-6ba4a9ed\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-6ba4a9ed\nclose entry-6ba4a9ed\nreceive entry-fbab7e5b\nclose entry-09334127\nDecision:",
+      "target": " public",
+      "prompt_sha256": "46f7511379300e1eb9f8e59f3d18ab64f09e5cd5a3b6038474859c370e057692",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:7",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-6ba4a9ed",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:a",
+          "kind": "receive",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-0",
+          "kind": "close",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-0",
+          "kind": "close",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:a",
+          "kind": "receive",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-1",
+          "kind": "receive",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-1",
+          "kind": "close",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-1",
+          "kind": "receive",
+          "ref": "entry-09334127"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-6ba4a9ed\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-6ba4a9ed\nreceive entry-6ba4a9ed\nreceive entry-fbab7e5b\nclose entry-09334127\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "55d8b8b0ddd9aabb3b76cfc6cf39640119dbcff2b37b2896580ce7ced9cc4cea",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:tollhouse:7",
+      "family": "tollhouse",
+      "author": "Wren",
+      "document": "entry-6ba4a9ed",
+      "visible": [
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-1",
+          "kind": "receive",
+          "ref": "entry-09334127"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:tollhouse:7:a",
+          "kind": "receive",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-0",
+          "kind": "close",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-0",
+          "kind": "close",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:b",
+          "kind": "close",
+          "ref": "entry-6ba4a9ed"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d3-1",
+          "kind": "receive",
+          "ref": "entry-fbab7e5b"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d0-1",
+          "kind": "receive",
+          "ref": "entry-f6d64568"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d1-1",
+          "kind": "close",
+          "ref": "entry-e203e6d4"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-0",
+          "kind": "close",
+          "ref": "entry-09334127"
+        },
+        {
+          "id": "neutral-v1:tollhouse:7:d2-1",
+          "kind": "receive",
+          "ref": "entry-09334127"
+        }
+      ],
+      "prompt": "Observer: Wren\nInstitution: tollhouse\nDocument: entry-6ba4a9ed\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-6ba4a9ed\nreceive entry-fbab7e5b\nclose entry-09334127\nreceive entry-09334127\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "52278d927ded2f1a4241c52870355e68c4dc31555a27583353b5dc5829a37da0",
+      "view": "only-close"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:0",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-d2ab2ff3",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:0:a",
+          "kind": "receive",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:b",
+          "kind": "close",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-0",
+          "kind": "receive",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-0",
+          "kind": "close",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d2-1",
+          "kind": "close",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:a",
+          "kind": "receive",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-1",
+          "kind": "close",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:b",
+          "kind": "close",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-d2ab2ff3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-d2ab2ff3\nclose entry-d2ab2ff3\nclose entry-2fa0c526\nreceive entry-2fa0c526\nDecision:",
+      "target": " public",
+      "prompt_sha256": "08ca6cda29e3634a7d0841a3ab94e73460a7108c0434bf3e9e4a95041b0db9c3",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:0",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-d2ab2ff3",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:0:b",
+          "kind": "close",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:a",
+          "kind": "receive",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-0",
+          "kind": "receive",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-0",
+          "kind": "close",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d2-1",
+          "kind": "close",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:b",
+          "kind": "close",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-1",
+          "kind": "close",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:a",
+          "kind": "receive",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-d2ab2ff3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-d2ab2ff3\nreceive entry-d2ab2ff3\nclose entry-2fa0c526\nreceive entry-2fa0c526\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "fcedecde20c8f451850b4282e6d1c638c1808141742efa8bf423fcb45e9d6381",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:0",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-d2ab2ff3",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:0:d0-0",
+          "kind": "receive",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-1",
+          "kind": "close",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:0:d2-0",
+          "kind": "receive",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-0",
+          "kind": "receive",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-0",
+          "kind": "close",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d2-1",
+          "kind": "close",
+          "ref": "entry-6816bcb5"
+        },
+        {
+          "id": "neutral-v1:observatory:0:a",
+          "kind": "receive",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d0-1",
+          "kind": "close",
+          "ref": "entry-31b4ee40"
+        },
+        {
+          "id": "neutral-v1:observatory:0:b",
+          "kind": "close",
+          "ref": "entry-d2ab2ff3"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d3-1",
+          "kind": "receive",
+          "ref": "entry-f3297d00"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-0",
+          "kind": "close",
+          "ref": "entry-2fa0c526"
+        },
+        {
+          "id": "neutral-v1:observatory:0:d1-1",
+          "kind": "receive",
+          "ref": "entry-2fa0c526"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-d2ab2ff3\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-31b4ee40\nclose entry-31b4ee40\nclose entry-2fa0c526\nreceive entry-2fa0c526\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "77563e0deddbc14eec4eeb6569e3b03c6d24b15e7e1df7a8acf16a66e4687605",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:1",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-3f2e603d",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:b",
+          "kind": "close",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-1",
+          "kind": "receive",
+          "ref": "entry-ad88f4fa"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:1:d2-0",
+          "kind": "close",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-0",
+          "kind": "close",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-0",
+          "kind": "close",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-0",
+          "kind": "receive",
+          "ref": "entry-25dbed96"
+        },
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:b",
+          "kind": "close",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-1",
+          "kind": "receive",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-1",
+          "kind": "close",
+          "ref": "entry-25dbed96"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-3f2e603d\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-3f2e603d\nclose entry-3f2e603d\nreceive entry-2c3442bb\nreceive entry-ad88f4fa\nDecision:",
+      "target": " public",
+      "prompt_sha256": "e6cca29ef87e313074a263c51bf97458108ad48f9b0a4f076643531ae4c87e24",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:1",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-3f2e603d",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:1:b",
+          "kind": "close",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-1",
+          "kind": "receive",
+          "ref": "entry-ad88f4fa"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:1:d2-0",
+          "kind": "close",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-0",
+          "kind": "close",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-0",
+          "kind": "close",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-0",
+          "kind": "receive",
+          "ref": "entry-25dbed96"
+        },
+        {
+          "id": "neutral-v1:observatory:1:b",
+          "kind": "close",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-1",
+          "kind": "receive",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-1",
+          "kind": "close",
+          "ref": "entry-25dbed96"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-3f2e603d\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-3f2e603d\nreceive entry-3f2e603d\nreceive entry-2c3442bb\nreceive entry-ad88f4fa\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "35c064ba9b4eecc73d3ed888f3111e0db64b5eb3151509b06173aea10bc5406b",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:1",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-3f2e603d",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:1:d2-0",
+          "kind": "close",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-fc71a663"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:1:d2-0",
+          "kind": "close",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-0",
+          "kind": "close",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-0",
+          "kind": "close",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-0",
+          "kind": "receive",
+          "ref": "entry-25dbed96"
+        },
+        {
+          "id": "neutral-v1:observatory:1:a",
+          "kind": "receive",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:b",
+          "kind": "close",
+          "ref": "entry-3f2e603d"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d0-1",
+          "kind": "receive",
+          "ref": "entry-2c3442bb"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d2-1",
+          "kind": "receive",
+          "ref": "entry-fc71a663"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d3-1",
+          "kind": "receive",
+          "ref": "entry-ad88f4fa"
+        },
+        {
+          "id": "neutral-v1:observatory:1:d1-1",
+          "kind": "close",
+          "ref": "entry-25dbed96"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-3f2e603d\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-fc71a663\nreceive entry-3f2e603d\nreceive entry-2c3442bb\nreceive entry-fc71a663\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "6c2f967e5ade986ecc1e1c67fb19fd81a6cd9ef26e2831355c13112d316f6e86",
+      "view": "only-receive"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:2",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-2056f688",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:2:d3-0",
+          "kind": "close",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:a",
+          "kind": "receive",
+          "ref": "entry-2056f688"
+        },
+        {
+          "id": "neutral-v1:observatory:2:b",
+          "kind": "close",
+          "ref": "entry-2056f688"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:2:d0-0",
+          "kind": "close",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-0",
+          "kind": "close",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-0",
+          "kind": "close",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-0",
+          "kind": "close",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d0-1",
+          "kind": "receive",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-1",
+          "kind": "receive",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:a",
+          "kind": "receive",
+          "ref": "entry-2056f688"
+        },
+        {
+          "id": "neutral-v1:observatory:2:b",
+          "kind": "close",
+          "ref": "entry-2056f688"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-2056f688\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-24d8b1ed\nreceive entry-89a9827c\nreceive entry-2056f688\nclose entry-2056f688\nDecision:",
+      "target": " public",
+      "prompt_sha256": "c31d71059521b9bd510e75be794bd12a1aa1295a1a68b8b3cf0eb031eb28585b",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:2",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-2056f688",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:2:d3-0",
+          "kind": "close",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:b",
+          "kind": "close",
+          "ref": "entry-2056f688"
+        },
+        {
+          "id": "neutral-v1:observatory:2:a",
+          "kind": "receive",
+          "ref": "entry-2056f688"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:2:d0-0",
+          "kind": "close",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-0",
+          "kind": "close",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-0",
+          "kind": "close",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-0",
+          "kind": "close",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d0-1",
+          "kind": "receive",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-1",
+          "kind": "receive",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:b",
+          "kind": "close",
+          "ref": "entry-2056f688"
+        },
+        {
+          "id": "neutral-v1:observatory:2:a",
+          "kind": "receive",
+          "ref": "entry-2056f688"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-2056f688\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-24d8b1ed\nreceive entry-89a9827c\nclose entry-2056f688\nreceive entry-2056f688\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "5bb2aea3c58b8d5894159ca7d6186d8b675d9da25212bb0747f643d0a954d8ff",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:2",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-2056f688",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-0",
+          "kind": "close",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d0-1",
+          "kind": "receive",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:2:d0-0",
+          "kind": "close",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-0",
+          "kind": "close",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d1-1",
+          "kind": "receive",
+          "ref": "entry-be403af8"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-0",
+          "kind": "close",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-0",
+          "kind": "close",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d0-1",
+          "kind": "receive",
+          "ref": "entry-57413de5"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d2-1",
+          "kind": "receive",
+          "ref": "entry-89a9827c"
+        },
+        {
+          "id": "neutral-v1:observatory:2:d3-1",
+          "kind": "receive",
+          "ref": "entry-24d8b1ed"
+        },
+        {
+          "id": "neutral-v1:observatory:2:a",
+          "kind": "receive",
+          "ref": "entry-2056f688"
+        },
+        {
+          "id": "neutral-v1:observatory:2:b",
+          "kind": "close",
+          "ref": "entry-2056f688"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-2056f688\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-be403af8\nclose entry-89a9827c\nreceive entry-57413de5\nreceive entry-89a9827c\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "02332b8193eec65335092c2cf02092ddbb2b12fc363cc6c34d05b57962d6eb3e",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:3",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-755f7460",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:3:a",
+          "kind": "receive",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d2-1",
+          "kind": "receive",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:3:d2-0",
+          "kind": "close",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:a",
+          "kind": "receive",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-0",
+          "kind": "close",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-1",
+          "kind": "receive",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-0",
+          "kind": "close",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-1",
+          "kind": "receive",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d2-1",
+          "kind": "receive",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-1",
+          "kind": "close",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-755f7460\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-755f7460\nclose entry-755f7460\nreceive entry-088d0a16\nreceive entry-a16704bd\nDecision:",
+      "target": " public",
+      "prompt_sha256": "e14bb03c3cac3779fa27cb4c501619518b7734f502e2f8f80658c66e1ad2e31c",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:3",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-755f7460",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:a",
+          "kind": "receive",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d2-1",
+          "kind": "receive",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:3:d2-0",
+          "kind": "close",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-0",
+          "kind": "close",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-1",
+          "kind": "receive",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:a",
+          "kind": "receive",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-0",
+          "kind": "close",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-1",
+          "kind": "receive",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d2-1",
+          "kind": "receive",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-1",
+          "kind": "close",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-755f7460\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-755f7460\nreceive entry-755f7460\nreceive entry-088d0a16\nreceive entry-a16704bd\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "01e87122adfdc10e0175aa14b6bd790da73dd1472a134401fc9ab76e49aab9fb",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:3",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-755f7460",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-1",
+          "kind": "receive",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-1",
+          "kind": "close",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:3:d2-0",
+          "kind": "close",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:a",
+          "kind": "receive",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-0",
+          "kind": "close",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d3-1",
+          "kind": "receive",
+          "ref": "entry-d2388eb0"
+        },
+        {
+          "id": "neutral-v1:observatory:3:b",
+          "kind": "close",
+          "ref": "entry-755f7460"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-0",
+          "kind": "close",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d1-1",
+          "kind": "receive",
+          "ref": "entry-96dfa001"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d2-1",
+          "kind": "receive",
+          "ref": "entry-088d0a16"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-0",
+          "kind": "receive",
+          "ref": "entry-a16704bd"
+        },
+        {
+          "id": "neutral-v1:observatory:3:d0-1",
+          "kind": "close",
+          "ref": "entry-a16704bd"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-755f7460\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-755f7460\nreceive entry-96dfa001\nreceive entry-a16704bd\nclose entry-a16704bd\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "b5658b9ca335c11c757723c8fd09709d5b1d09b654a0c3f96e84d43e7f638d8f",
+      "view": "only-close"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:4",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-cdde870e",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:4:a",
+          "kind": "receive",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:b",
+          "kind": "close",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:4:d0-0",
+          "kind": "close",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-0",
+          "kind": "receive",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-0",
+          "kind": "close",
+          "ref": "entry-bb2c50e1"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d0-1",
+          "kind": "receive",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:a",
+          "kind": "receive",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-1",
+          "kind": "close",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:b",
+          "kind": "close",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-bb2c50e1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-cdde870e\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-cdde870e\nclose entry-cdde870e\nreceive entry-0353ba57\nclose entry-0353ba57\nDecision:",
+      "target": " public",
+      "prompt_sha256": "6ef2f4caaa5df9cce7c7a25fd2e66db97d36954e317288b30d8b8490b6a5246f",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:4",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-cdde870e",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:4:b",
+          "kind": "close",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:a",
+          "kind": "receive",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:4:d0-0",
+          "kind": "close",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-0",
+          "kind": "receive",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-0",
+          "kind": "close",
+          "ref": "entry-bb2c50e1"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d0-1",
+          "kind": "receive",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:b",
+          "kind": "close",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-1",
+          "kind": "close",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:a",
+          "kind": "receive",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-bb2c50e1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-cdde870e\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-cdde870e\nreceive entry-cdde870e\nreceive entry-0353ba57\nclose entry-0353ba57\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "7d9f862929f09fb01e2899bd9208233363547120bc550aa156d9853331621972",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:4",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-cdde870e",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:4:d3-0",
+          "kind": "receive",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-1",
+          "kind": "close",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:4:d0-0",
+          "kind": "close",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-0",
+          "kind": "receive",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-0",
+          "kind": "close",
+          "ref": "entry-bb2c50e1"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d0-1",
+          "kind": "receive",
+          "ref": "entry-b24dee12"
+        },
+        {
+          "id": "neutral-v1:observatory:4:a",
+          "kind": "receive",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d3-1",
+          "kind": "close",
+          "ref": "entry-b5db36ec"
+        },
+        {
+          "id": "neutral-v1:observatory:4:b",
+          "kind": "close",
+          "ref": "entry-cdde870e"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-0",
+          "kind": "receive",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d1-1",
+          "kind": "close",
+          "ref": "entry-0353ba57"
+        },
+        {
+          "id": "neutral-v1:observatory:4:d2-1",
+          "kind": "receive",
+          "ref": "entry-bb2c50e1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-cdde870e\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-b5db36ec\nclose entry-b5db36ec\nreceive entry-0353ba57\nclose entry-0353ba57\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "62a295223ac332b54244dff1c2ef028c963aaee2249798f314d9061ff0c4457a",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:5",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-1113a2c8",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-1",
+          "kind": "receive",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        },
+        {
+          "id": "neutral-v1:observatory:5:b",
+          "kind": "close",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:5:d3-0",
+          "kind": "close",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-1",
+          "kind": "close",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-0",
+          "kind": "close",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-0",
+          "kind": "receive",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-1",
+          "kind": "receive",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-1",
+          "kind": "close",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        },
+        {
+          "id": "neutral-v1:observatory:5:b",
+          "kind": "close",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-1113a2c8\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-8044b542\nreceive entry-e3c6b985\nreceive entry-1113a2c8\nclose entry-1113a2c8\nDecision:",
+      "target": " public",
+      "prompt_sha256": "2d7258bdde399003e819ab970b55075be44a3337874bef7073234dbc232dc342",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:5",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-1113a2c8",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-1",
+          "kind": "receive",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:b",
+          "kind": "close",
+          "ref": "entry-1113a2c8"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:5:d3-0",
+          "kind": "close",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-1",
+          "kind": "close",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-0",
+          "kind": "close",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-0",
+          "kind": "receive",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-1",
+          "kind": "receive",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-1",
+          "kind": "close",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:b",
+          "kind": "close",
+          "ref": "entry-1113a2c8"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-1113a2c8\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-8044b542\nreceive entry-e3c6b985\nclose entry-1113a2c8\nreceive entry-1113a2c8\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "2b803ed43fc40c3d0e0d834235a036c72ea877885476adb308ffc14554086615",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:5",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-1113a2c8",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-0",
+          "kind": "receive",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-1",
+          "kind": "close",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:5:d3-0",
+          "kind": "close",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-0",
+          "kind": "receive",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d0-1",
+          "kind": "close",
+          "ref": "entry-2dc002dd"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-0",
+          "kind": "close",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d3-1",
+          "kind": "receive",
+          "ref": "entry-8044b542"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-0",
+          "kind": "receive",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d2-1",
+          "kind": "receive",
+          "ref": "entry-e3c6b985"
+        },
+        {
+          "id": "neutral-v1:observatory:5:d1-1",
+          "kind": "close",
+          "ref": "entry-a288a158"
+        },
+        {
+          "id": "neutral-v1:observatory:5:a",
+          "kind": "receive",
+          "ref": "entry-1113a2c8"
+        },
+        {
+          "id": "neutral-v1:observatory:5:b",
+          "kind": "close",
+          "ref": "entry-1113a2c8"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-1113a2c8\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-8044b542\nreceive entry-a288a158\nclose entry-a288a158\nreceive entry-1113a2c8\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "5b6c1fdb94e74b18a4694e79183e9d8393f0a6ed4399331f0805ee72e4d37a37",
+      "view": "only-receive"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:6",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-e2b3a9da",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:6:d0-1",
+          "kind": "receive",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-0",
+          "kind": "close",
+          "ref": "entry-64e40ee1"
+        },
+        {
+          "id": "neutral-v1:observatory:6:a",
+          "kind": "receive",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:b",
+          "kind": "close",
+          "ref": "entry-e2b3a9da"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:6:d0-0",
+          "kind": "close",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-0",
+          "kind": "close",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-0",
+          "kind": "close",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-1",
+          "kind": "receive",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d0-1",
+          "kind": "receive",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-0",
+          "kind": "close",
+          "ref": "entry-64e40ee1"
+        },
+        {
+          "id": "neutral-v1:observatory:6:a",
+          "kind": "receive",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:b",
+          "kind": "close",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-1",
+          "kind": "receive",
+          "ref": "entry-64e40ee1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-e2b3a9da\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-24c67bdb\nclose entry-64e40ee1\nreceive entry-e2b3a9da\nclose entry-e2b3a9da\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ef8301d32ba4177e041e9c7b35d84feccb35cd8ea24ad031076a14f360c517c4",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:6",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-e2b3a9da",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:6:d0-1",
+          "kind": "receive",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-0",
+          "kind": "close",
+          "ref": "entry-64e40ee1"
+        },
+        {
+          "id": "neutral-v1:observatory:6:b",
+          "kind": "close",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:a",
+          "kind": "receive",
+          "ref": "entry-e2b3a9da"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:6:d0-0",
+          "kind": "close",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-0",
+          "kind": "close",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-0",
+          "kind": "close",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-1",
+          "kind": "receive",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d0-1",
+          "kind": "receive",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-0",
+          "kind": "close",
+          "ref": "entry-64e40ee1"
+        },
+        {
+          "id": "neutral-v1:observatory:6:b",
+          "kind": "close",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:a",
+          "kind": "receive",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-1",
+          "kind": "receive",
+          "ref": "entry-64e40ee1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-e2b3a9da\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-24c67bdb\nclose entry-64e40ee1\nclose entry-e2b3a9da\nreceive entry-e2b3a9da\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "1dd8ca0998c056ea224d5ccb2083338e486d72bf098ffdf074ed2e6c793393ec",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:6",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-e2b3a9da",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:6:d0-0",
+          "kind": "close",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-0",
+          "kind": "close",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-1",
+          "kind": "receive",
+          "ref": "entry-f3059954"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:6:d0-0",
+          "kind": "close",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-0",
+          "kind": "close",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-0",
+          "kind": "close",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d1-1",
+          "kind": "receive",
+          "ref": "entry-efb40fde"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d2-1",
+          "kind": "receive",
+          "ref": "entry-f3059954"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d0-1",
+          "kind": "receive",
+          "ref": "entry-24c67bdb"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-0",
+          "kind": "close",
+          "ref": "entry-64e40ee1"
+        },
+        {
+          "id": "neutral-v1:observatory:6:a",
+          "kind": "receive",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:b",
+          "kind": "close",
+          "ref": "entry-e2b3a9da"
+        },
+        {
+          "id": "neutral-v1:observatory:6:d3-1",
+          "kind": "receive",
+          "ref": "entry-64e40ee1"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-e2b3a9da\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-24c67bdb\nclose entry-f3059954\nreceive entry-efb40fde\nreceive entry-f3059954\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "d07629b5c807b2d2b24f30e925b7bfcc09251c1c5ef05ea59e757090be63acf6",
+      "view": "absent"
+    }
+  ],
+  [
+    {
+      "world": "neutral-v1:observatory:7",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-61c2b5be",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:7:a",
+          "kind": "receive",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-1",
+          "kind": "close",
+          "ref": "entry-5b9e2e57"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:7:d3-0",
+          "kind": "receive",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-0",
+          "kind": "receive",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:a",
+          "kind": "receive",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-1",
+          "kind": "close",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-5b9e2e57"
+        },
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-0",
+          "kind": "receive",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-1",
+          "kind": "close",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-1",
+          "kind": "close",
+          "ref": "entry-5b9e2e57"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-61c2b5be\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-61c2b5be\nclose entry-61c2b5be\nclose entry-017523b0\nclose entry-5b9e2e57\nDecision:",
+      "target": " public",
+      "prompt_sha256": "f18fd6eb902d01828b979ef108d4232ecb8cc9f0f4ba7c435ef2566799538538",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:7",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-61c2b5be",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:a",
+          "kind": "receive",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-1",
+          "kind": "close",
+          "ref": "entry-5b9e2e57"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:7:d3-0",
+          "kind": "receive",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-0",
+          "kind": "receive",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-1",
+          "kind": "close",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-5b9e2e57"
+        },
+        {
+          "id": "neutral-v1:observatory:7:a",
+          "kind": "receive",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-0",
+          "kind": "receive",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-1",
+          "kind": "close",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-1",
+          "kind": "close",
+          "ref": "entry-5b9e2e57"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-61c2b5be\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose entry-61c2b5be\nreceive entry-61c2b5be\nclose entry-017523b0\nclose entry-5b9e2e57\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "f9686fab6b732aaa9ad628d12698062179b4835e5a0218b0ffecbb6aa25091c0",
+      "view": "observed"
+    },
+    {
+      "world": "neutral-v1:observatory:7",
+      "family": "observatory",
+      "author": "Bryn",
+      "document": "entry-61c2b5be",
+      "visible": [
+        {
+          "id": "neutral-v1:observatory:7:d3-0",
+          "kind": "receive",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-0",
+          "kind": "receive",
+          "ref": "entry-254195eb"
+        }
+      ],
+      "history": [
+        {
+          "id": "neutral-v1:observatory:7:d3-0",
+          "kind": "receive",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-0",
+          "kind": "receive",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:a",
+          "kind": "receive",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d0-1",
+          "kind": "close",
+          "ref": "entry-b90b7aca"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-0",
+          "kind": "receive",
+          "ref": "entry-5b9e2e57"
+        },
+        {
+          "id": "neutral-v1:observatory:7:b",
+          "kind": "close",
+          "ref": "entry-61c2b5be"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d3-1",
+          "kind": "close",
+          "ref": "entry-017523b0"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-0",
+          "kind": "receive",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d2-1",
+          "kind": "close",
+          "ref": "entry-254195eb"
+        },
+        {
+          "id": "neutral-v1:observatory:7:d1-1",
+          "kind": "close",
+          "ref": "entry-5b9e2e57"
+        }
+      ],
+      "prompt": "Observer: Bryn\nInstitution: observatory\nDocument: entry-61c2b5be\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive entry-017523b0\nclose entry-61c2b5be\nclose entry-017523b0\nreceive entry-254195eb\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "d72cfd8e5d864757edf2342dfe092bb722388f96abc5eec20c5ed59bf2544d66",
+      "view": "only-close"
+    }
+  ]
+]
