@@ -1,6 +1,25 @@
-# ZERO: small language-model experiments
+# ZERO
 
-[Open The Living Library](https://atimics.github.io/zero/) · [Household memory](experiments/library/README.md) · [Conversational model](experiments/say/README.md) · [Discretion and silence](experiments/dwell/README.md) · [Listeners](experiments/listen/README.md) · [A memory of mornings](experiments/interior/README.md) · [The second place](experiments/page/README.md) · [What returns](experiments/attention/README.md) · [Two lives](experiments/consequence/KEPT.md) · [Society](experiments/society/README.md) · [Dragon](experiments/river/README.md) · [Hatchling](experiments/hatch/README.md) · [Tongues](experiments/tongues/README.md)
+Train a small language model in C, run it in a browser, then measure what
+it learned. [Open The Living Library](https://atimics.github.io/zero/) to
+explore the experiments. [Try the classic model](https://atimics.github.io/zero/classic.html)
+to generate text locally with a 4.85 million parameter transformer.
+
+## Follow a model from training to inference
+
+1. **Check the math.** Run `make check` to compare gradients from the
+   [C backward pass](literary_lm.c) with finite differences.
+2. **Check the export.** Run `node tests/test_web_model.mjs` with the bundled
+   model. The [runtime test](tests/test_web_model.mjs) loads the WebAssembly
+   binary and checks the parameter count, context length and checkpoint.
+3. **Check a speedup.** The [CPU decoding benchmark](experiments/inference-decoding/cache-benchmark.json)
+   records timings alongside output checks. For the PyTorch `5m-256` model,
+   cached decoding produced identical token IDs on all six sample prompts.
+   [Inspect the benchmark code](scripts/benchmark_cached_inference.py).
+
+## Explore the experiments
+
+[Household memory](experiments/library/README.md) · [Conversational model](experiments/say/README.md) · [Discretion and silence](experiments/dwell/README.md) · [Listeners](experiments/listen/README.md) · [A memory of mornings](experiments/interior/README.md) · [The second place](experiments/page/README.md) · [What returns](experiments/attention/README.md) · [Two lives](experiments/consequence/KEPT.md) · [Society](experiments/society/README.md) · [Dragon](experiments/river/README.md) · [Hatchling](experiments/hatch/README.md) · [Tongues](experiments/tongues/README.md)
 
 Explore the [Gutenberg subword model card](docs/subword/MODEL_CARD.md) and
 [comparison demo](docs/subword/index.html). Run `python scripts/serve_subword_demo.py`
