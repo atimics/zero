@@ -1,0 +1,8 @@
+{
+  "samples": 32,
+  "distinctPromptSeedPairs": 22,
+  "exactGeneratedTokens": 4096,
+  "pairedChangedObservations": 8,
+  "pairedChangedPrompts": 6,
+  "pairedChangedGenerations": 6
+}
