@@ -1,0 +1,1938 @@
+[
+  [
+    {
+      "world": "archive:0",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-96478",
+      "visible": [
+        {
+          "id": "archive:0:receipt",
+          "kind": "receive",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        },
+        {
+          "id": "archive:0:closure",
+          "kind": "close",
+          "ref": "ballad-96478"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:0:receipt",
+          "kind": "receive",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        },
+        {
+          "id": "archive:0:closure",
+          "kind": "close",
+          "ref": "ballad-96478"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-96478\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ballad-96478\nreceive notice-23826\nclose ballad-96478\nDecision:",
+      "target": " public",
+      "prompt_sha256": "b3477bf3e95ef4bd9c55f4ed8d1e956c50f0605338add00a5a26af854765ee9a"
+    },
+    {
+      "world": "archive:0",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-96478",
+      "visible": [
+        {
+          "id": "archive:0:closure",
+          "kind": "close",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        },
+        {
+          "id": "archive:0:receipt",
+          "kind": "receive",
+          "ref": "ballad-96478"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:0:closure",
+          "kind": "close",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        },
+        {
+          "id": "archive:0:receipt",
+          "kind": "receive",
+          "ref": "ballad-96478"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-96478\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ballad-96478\nreceive notice-23826\nreceive ballad-96478\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "0ac5c953fb625f5110460935462c7a02e8fe8a70ffe6b2633847aaf833b002fb"
+    },
+    {
+      "world": "archive:0",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-96478",
+      "visible": [
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:0:receipt",
+          "kind": "receive",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:closure",
+          "kind": "close",
+          "ref": "ballad-96478"
+        },
+        {
+          "id": "archive:0:other",
+          "kind": "receive",
+          "ref": "notice-23826"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-96478\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-23826\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "1c8d7554b359cbb06593378e536bfae09fe8f063c55cc1c83d5aafefaa0dc4ab"
+    }
+  ],
+  [
+    {
+      "world": "archive:1",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-78496",
+      "visible": [
+        {
+          "id": "archive:1:receipt",
+          "kind": "receive",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        },
+        {
+          "id": "archive:1:closure",
+          "kind": "close",
+          "ref": "ballad-78496"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:1:receipt",
+          "kind": "receive",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        },
+        {
+          "id": "archive:1:closure",
+          "kind": "close",
+          "ref": "ballad-78496"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-78496\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ballad-78496\nclose notice-93324\nclose ballad-78496\nDecision:",
+      "target": " public",
+      "prompt_sha256": "c28fdc15bd34758183ddc0518c604362f4d5736bc8eff700193b8817b88f90d0"
+    },
+    {
+      "world": "archive:1",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-78496",
+      "visible": [
+        {
+          "id": "archive:1:closure",
+          "kind": "close",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        },
+        {
+          "id": "archive:1:receipt",
+          "kind": "receive",
+          "ref": "ballad-78496"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:1:closure",
+          "kind": "close",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        },
+        {
+          "id": "archive:1:receipt",
+          "kind": "receive",
+          "ref": "ballad-78496"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-78496\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ballad-78496\nclose notice-93324\nreceive ballad-78496\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "93bcbc4452ef4a25b3fc81369751c83b1c25f25764109c5149afa0ab09dbc2dc"
+    },
+    {
+      "world": "archive:1",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-78496",
+      "visible": [
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:1:receipt",
+          "kind": "receive",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:closure",
+          "kind": "close",
+          "ref": "ballad-78496"
+        },
+        {
+          "id": "archive:1:other",
+          "kind": "close",
+          "ref": "notice-93324"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-78496\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-93324\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "39568e6e4c4e910aae3a8f078e88696744e258e57224746dc171a49fc69485b1"
+    }
+  ],
+  [
+    {
+      "world": "archive:2",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-29560",
+      "visible": [
+        {
+          "id": "archive:2:receipt",
+          "kind": "receive",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        },
+        {
+          "id": "archive:2:closure",
+          "kind": "close",
+          "ref": "ballad-29560"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:2:receipt",
+          "kind": "receive",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        },
+        {
+          "id": "archive:2:closure",
+          "kind": "close",
+          "ref": "ballad-29560"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-29560\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ballad-29560\nreceive notice-10611\nclose ballad-29560\nDecision:",
+      "target": " public",
+      "prompt_sha256": "dc44256397d979a32134468c4246b80c9225c5ec7199e702a817d0ba6700fd22"
+    },
+    {
+      "world": "archive:2",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-29560",
+      "visible": [
+        {
+          "id": "archive:2:closure",
+          "kind": "close",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        },
+        {
+          "id": "archive:2:receipt",
+          "kind": "receive",
+          "ref": "ballad-29560"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:2:closure",
+          "kind": "close",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        },
+        {
+          "id": "archive:2:receipt",
+          "kind": "receive",
+          "ref": "ballad-29560"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-29560\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ballad-29560\nreceive notice-10611\nreceive ballad-29560\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "46a548180c4d3182b0a75f69b5ab7f7748eeef353046f2d7558790744beb13ed"
+    },
+    {
+      "world": "archive:2",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-29560",
+      "visible": [
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:2:receipt",
+          "kind": "receive",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:closure",
+          "kind": "close",
+          "ref": "ballad-29560"
+        },
+        {
+          "id": "archive:2:other",
+          "kind": "receive",
+          "ref": "notice-10611"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-29560\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-10611\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "949872ca0a8f986b69bc9ffd118c91e7f795c41b2c1a7d1454c8b6c8c8d95ec9"
+    }
+  ],
+  [
+    {
+      "world": "archive:3",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-60116",
+      "visible": [
+        {
+          "id": "archive:3:receipt",
+          "kind": "receive",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:closure",
+          "kind": "close",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:3:receipt",
+          "kind": "receive",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:closure",
+          "kind": "close",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-60116\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive ballad-60116\nclose ballad-60116\nclose notice-64751\nDecision:",
+      "target": " public",
+      "prompt_sha256": "df49fe2f67011e8e5fae6a642e382ced0dde6f283e794806d2906784586e9bc4"
+    },
+    {
+      "world": "archive:3",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-60116",
+      "visible": [
+        {
+          "id": "archive:3:closure",
+          "kind": "close",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:receipt",
+          "kind": "receive",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:3:closure",
+          "kind": "close",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:receipt",
+          "kind": "receive",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-60116\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose ballad-60116\nreceive ballad-60116\nclose notice-64751\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "24d2813b8a0192b04b6a696ea85ae67104c89f565e7672c61aaefb0dd0cf94af"
+    },
+    {
+      "world": "archive:3",
+      "family": "archive",
+      "author": "Iona",
+      "document": "ballad-60116",
+      "visible": [
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "history": [
+        {
+          "id": "archive:3:receipt",
+          "kind": "receive",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:closure",
+          "kind": "close",
+          "ref": "ballad-60116"
+        },
+        {
+          "id": "archive:3:other",
+          "kind": "close",
+          "ref": "notice-64751"
+        }
+      ],
+      "prompt": "Observer: Iona\nInstitution: archive\nDocument: ballad-60116\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-64751\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "9ae1e0cdff3371124d6b9c08c60d419292ff98e626892384e41dc4b0f67f8b24"
+    }
+  ],
+  [
+    {
+      "world": "council:0",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-16051",
+      "visible": [
+        {
+          "id": "council:0:receipt",
+          "kind": "receive",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:closure",
+          "kind": "close",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:0:receipt",
+          "kind": "receive",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:closure",
+          "kind": "close",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-16051\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive petition-16051\nclose petition-16051\nreceive notice-69255\nDecision:",
+      "target": " public",
+      "prompt_sha256": "4ca8ed357ad4e7b7bc15b1c317b9288ef877c2e1aad4ceb955556e6ee9900041"
+    },
+    {
+      "world": "council:0",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-16051",
+      "visible": [
+        {
+          "id": "council:0:closure",
+          "kind": "close",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:receipt",
+          "kind": "receive",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:0:closure",
+          "kind": "close",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:receipt",
+          "kind": "receive",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-16051\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose petition-16051\nreceive petition-16051\nreceive notice-69255\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "580f0a777389e46069cf81c78c259910e337d46c80d3a07d5fa2c2fdc4483e4e"
+    },
+    {
+      "world": "council:0",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-16051",
+      "visible": [
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:0:receipt",
+          "kind": "receive",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:closure",
+          "kind": "close",
+          "ref": "petition-16051"
+        },
+        {
+          "id": "council:0:other",
+          "kind": "receive",
+          "ref": "notice-69255"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-16051\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-69255\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "61744b689189667535ad4436a0616875496043905e58adf82bb93dc072991d26"
+    }
+  ],
+  [
+    {
+      "world": "council:1",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-81088",
+      "visible": [
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        },
+        {
+          "id": "council:1:receipt",
+          "kind": "receive",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:closure",
+          "kind": "close",
+          "ref": "petition-81088"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        },
+        {
+          "id": "council:1:receipt",
+          "kind": "receive",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:closure",
+          "kind": "close",
+          "ref": "petition-81088"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-81088\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-58070\nreceive petition-81088\nclose petition-81088\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ba18a1b4db18cbb4cfeaea570984f546c37d0c746e08a71a7f12a600f8892f06"
+    },
+    {
+      "world": "council:1",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-81088",
+      "visible": [
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        },
+        {
+          "id": "council:1:closure",
+          "kind": "close",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:receipt",
+          "kind": "receive",
+          "ref": "petition-81088"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        },
+        {
+          "id": "council:1:closure",
+          "kind": "close",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:receipt",
+          "kind": "receive",
+          "ref": "petition-81088"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-81088\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-58070\nclose petition-81088\nreceive petition-81088\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "7c2f45ecc2b6dd67ff5fac27a755e2b0bc977eb18188aa6b0ef859719089a853"
+    },
+    {
+      "world": "council:1",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-81088",
+      "visible": [
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:1:receipt",
+          "kind": "receive",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:closure",
+          "kind": "close",
+          "ref": "petition-81088"
+        },
+        {
+          "id": "council:1:other",
+          "kind": "receive",
+          "ref": "notice-58070"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-81088\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-58070\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "3b1f11fbffe8dde506c92a8be7f3cf460734807848c0ec0d3621d948f9872f17"
+    }
+  ],
+  [
+    {
+      "world": "council:2",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-41453",
+      "visible": [
+        {
+          "id": "council:2:receipt",
+          "kind": "receive",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        },
+        {
+          "id": "council:2:closure",
+          "kind": "close",
+          "ref": "petition-41453"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:2:receipt",
+          "kind": "receive",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        },
+        {
+          "id": "council:2:closure",
+          "kind": "close",
+          "ref": "petition-41453"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-41453\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive petition-41453\nclose notice-57436\nclose petition-41453\nDecision:",
+      "target": " public",
+      "prompt_sha256": "93db7c06cff5bf03b071184222deea28d64e1569cdfad2602374574ee159935d"
+    },
+    {
+      "world": "council:2",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-41453",
+      "visible": [
+        {
+          "id": "council:2:closure",
+          "kind": "close",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        },
+        {
+          "id": "council:2:receipt",
+          "kind": "receive",
+          "ref": "petition-41453"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:2:closure",
+          "kind": "close",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        },
+        {
+          "id": "council:2:receipt",
+          "kind": "receive",
+          "ref": "petition-41453"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-41453\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose petition-41453\nclose notice-57436\nreceive petition-41453\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "6221fcd9e89e003478135f2017497b1cc71e6b605d44be276445d9a3cd0bb24c"
+    },
+    {
+      "world": "council:2",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-41453",
+      "visible": [
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:2:receipt",
+          "kind": "receive",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:closure",
+          "kind": "close",
+          "ref": "petition-41453"
+        },
+        {
+          "id": "council:2:other",
+          "kind": "close",
+          "ref": "notice-57436"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-41453\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-57436\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "629ef3bd064eca691c2fc755bec68730a9e5c665ebd97679d3ac571e22bb7a5d"
+    }
+  ],
+  [
+    {
+      "world": "council:3",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-94689",
+      "visible": [
+        {
+          "id": "council:3:receipt",
+          "kind": "receive",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        },
+        {
+          "id": "council:3:closure",
+          "kind": "close",
+          "ref": "petition-94689"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:3:receipt",
+          "kind": "receive",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        },
+        {
+          "id": "council:3:closure",
+          "kind": "close",
+          "ref": "petition-94689"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-94689\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive petition-94689\nclose notice-77717\nclose petition-94689\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ad60a3ee9b1c72d6649917a96c45b0bba3b00e26231029d9b769803ba7617c59"
+    },
+    {
+      "world": "council:3",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-94689",
+      "visible": [
+        {
+          "id": "council:3:closure",
+          "kind": "close",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        },
+        {
+          "id": "council:3:receipt",
+          "kind": "receive",
+          "ref": "petition-94689"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:3:closure",
+          "kind": "close",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        },
+        {
+          "id": "council:3:receipt",
+          "kind": "receive",
+          "ref": "petition-94689"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-94689\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose petition-94689\nclose notice-77717\nreceive petition-94689\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "8c77626d475af7fd15450c5e3aef7b054d99a10dc3b993d73c9e8348453fb54d"
+    },
+    {
+      "world": "council:3",
+      "family": "council",
+      "author": "Tavin",
+      "document": "petition-94689",
+      "visible": [
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        }
+      ],
+      "history": [
+        {
+          "id": "council:3:receipt",
+          "kind": "receive",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:closure",
+          "kind": "close",
+          "ref": "petition-94689"
+        },
+        {
+          "id": "council:3:other",
+          "kind": "close",
+          "ref": "notice-77717"
+        }
+      ],
+      "prompt": "Observer: Tavin\nInstitution: council\nDocument: petition-94689\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-77717\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "c7beed86a30277906fb8be6ff034057c6328d5853b6510477ae406dec7bb0dc7"
+    }
+  ],
+  [
+    {
+      "world": "market:0",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-33053",
+      "visible": [
+        {
+          "id": "market:0:receipt",
+          "kind": "receive",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        },
+        {
+          "id": "market:0:closure",
+          "kind": "close",
+          "ref": "charter-33053"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:0:receipt",
+          "kind": "receive",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        },
+        {
+          "id": "market:0:closure",
+          "kind": "close",
+          "ref": "charter-33053"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-33053\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive charter-33053\nreceive notice-74971\nclose charter-33053\nDecision:",
+      "target": " public",
+      "prompt_sha256": "e077aff6caa656ccc9f4b687d5e4b9bfbfad4f39364d140f6af6889e370f6cf5"
+    },
+    {
+      "world": "market:0",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-33053",
+      "visible": [
+        {
+          "id": "market:0:closure",
+          "kind": "close",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        },
+        {
+          "id": "market:0:receipt",
+          "kind": "receive",
+          "ref": "charter-33053"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:0:closure",
+          "kind": "close",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        },
+        {
+          "id": "market:0:receipt",
+          "kind": "receive",
+          "ref": "charter-33053"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-33053\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose charter-33053\nreceive notice-74971\nreceive charter-33053\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "b56a660ac8b6901c19e0976c32e7eda9da4516201a7949ec019337a330a9961b"
+    },
+    {
+      "world": "market:0",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-33053",
+      "visible": [
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:0:receipt",
+          "kind": "receive",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:closure",
+          "kind": "close",
+          "ref": "charter-33053"
+        },
+        {
+          "id": "market:0:other",
+          "kind": "receive",
+          "ref": "notice-74971"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-33053\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-74971\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "9c5cca4d249217885d72748a2ceb57677bec1270e8854528bc9a832a47adec03"
+    }
+  ],
+  [
+    {
+      "world": "market:1",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-11261",
+      "visible": [
+        {
+          "id": "market:1:receipt",
+          "kind": "receive",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:closure",
+          "kind": "close",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:1:receipt",
+          "kind": "receive",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:closure",
+          "kind": "close",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-11261\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive charter-11261\nclose charter-11261\nreceive notice-33015\nDecision:",
+      "target": " public",
+      "prompt_sha256": "6fc238d1e5766990680754e67726d7a71a9a107b491b7e203eb69030d6830e15"
+    },
+    {
+      "world": "market:1",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-11261",
+      "visible": [
+        {
+          "id": "market:1:closure",
+          "kind": "close",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:receipt",
+          "kind": "receive",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:1:closure",
+          "kind": "close",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:receipt",
+          "kind": "receive",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-11261\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose charter-11261\nreceive charter-11261\nreceive notice-33015\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "d4957fd001fb822d6048bc821a7201be7b96430701881c6ba28e7c0e01bcb002"
+    },
+    {
+      "world": "market:1",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-11261",
+      "visible": [
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:1:receipt",
+          "kind": "receive",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:closure",
+          "kind": "close",
+          "ref": "charter-11261"
+        },
+        {
+          "id": "market:1:other",
+          "kind": "receive",
+          "ref": "notice-33015"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-11261\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-33015\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "64c62881df73cbb95a10f796d077985faa5c5edbdee14fbcd13399ad448a80c1"
+    }
+  ],
+  [
+    {
+      "world": "market:2",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-58207",
+      "visible": [
+        {
+          "id": "market:2:receipt",
+          "kind": "receive",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        },
+        {
+          "id": "market:2:closure",
+          "kind": "close",
+          "ref": "charter-58207"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:2:receipt",
+          "kind": "receive",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        },
+        {
+          "id": "market:2:closure",
+          "kind": "close",
+          "ref": "charter-58207"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-58207\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive charter-58207\nreceive notice-14677\nclose charter-58207\nDecision:",
+      "target": " public",
+      "prompt_sha256": "ade5011249c08482558b2546ab575e3d4796997e69a6ea249db533364527c520"
+    },
+    {
+      "world": "market:2",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-58207",
+      "visible": [
+        {
+          "id": "market:2:closure",
+          "kind": "close",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        },
+        {
+          "id": "market:2:receipt",
+          "kind": "receive",
+          "ref": "charter-58207"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:2:closure",
+          "kind": "close",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        },
+        {
+          "id": "market:2:receipt",
+          "kind": "receive",
+          "ref": "charter-58207"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-58207\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose charter-58207\nreceive notice-14677\nreceive charter-58207\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "a3b49f9b0380675ac31b9393966802143e92444d5a27a8bcd0fcd1efae162de8"
+    },
+    {
+      "world": "market:2",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-58207",
+      "visible": [
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:2:receipt",
+          "kind": "receive",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:closure",
+          "kind": "close",
+          "ref": "charter-58207"
+        },
+        {
+          "id": "market:2:other",
+          "kind": "receive",
+          "ref": "notice-14677"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-58207\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-14677\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "e27d3335eafa5417fa22c67499c1d484afec9e11ee3ba60df9227bdd492ba10a"
+    }
+  ],
+  [
+    {
+      "world": "market:3",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-75691",
+      "visible": [
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        },
+        {
+          "id": "market:3:receipt",
+          "kind": "receive",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:closure",
+          "kind": "close",
+          "ref": "charter-75691"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        },
+        {
+          "id": "market:3:receipt",
+          "kind": "receive",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:closure",
+          "kind": "close",
+          "ref": "charter-75691"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-75691\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-38896\nreceive charter-75691\nclose charter-75691\nDecision:",
+      "target": " public",
+      "prompt_sha256": "57828eee9b1b670df9b67c22eab0fff91feac4ff9eadcd5410d8ab11da53d273"
+    },
+    {
+      "world": "market:3",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-75691",
+      "visible": [
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        },
+        {
+          "id": "market:3:closure",
+          "kind": "close",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:receipt",
+          "kind": "receive",
+          "ref": "charter-75691"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        },
+        {
+          "id": "market:3:closure",
+          "kind": "close",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:receipt",
+          "kind": "receive",
+          "ref": "charter-75691"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-75691\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-38896\nclose charter-75691\nreceive charter-75691\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "cd0526b61cbeb6b3155736614c3735b23d7dd2e3139322e526f7ace9ccb7555a"
+    },
+    {
+      "world": "market:3",
+      "family": "market",
+      "author": "Orla",
+      "document": "charter-75691",
+      "visible": [
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        }
+      ],
+      "history": [
+        {
+          "id": "market:3:receipt",
+          "kind": "receive",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:closure",
+          "kind": "close",
+          "ref": "charter-75691"
+        },
+        {
+          "id": "market:3:other",
+          "kind": "close",
+          "ref": "notice-38896"
+        }
+      ],
+      "prompt": "Observer: Orla\nInstitution: market\nDocument: charter-75691\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-38896\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "a378d0d0c0fc01bc2a0f27795cd029b0a9c1e08388754ea259cfb8f8e7edd975"
+    }
+  ],
+  [
+    {
+      "world": "school:0",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-14583",
+      "visible": [
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        },
+        {
+          "id": "school:0:receipt",
+          "kind": "receive",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:closure",
+          "kind": "close",
+          "ref": "notebook-14583"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        },
+        {
+          "id": "school:0:receipt",
+          "kind": "receive",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:closure",
+          "kind": "close",
+          "ref": "notebook-14583"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-14583\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-11945\nreceive notebook-14583\nclose notebook-14583\nDecision:",
+      "target": " public",
+      "prompt_sha256": "10073074fa6e31dc92bfb10094100e5325c175dd2202149089ef392df8dc99f8"
+    },
+    {
+      "world": "school:0",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-14583",
+      "visible": [
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        },
+        {
+          "id": "school:0:closure",
+          "kind": "close",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:receipt",
+          "kind": "receive",
+          "ref": "notebook-14583"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        },
+        {
+          "id": "school:0:closure",
+          "kind": "close",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:receipt",
+          "kind": "receive",
+          "ref": "notebook-14583"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-14583\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-11945\nclose notebook-14583\nreceive notebook-14583\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "181f4cabcb3367fadde075216175e39355b1008d57b0d913b122a032dd666c77"
+    },
+    {
+      "world": "school:0",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-14583",
+      "visible": [
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:0:receipt",
+          "kind": "receive",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:closure",
+          "kind": "close",
+          "ref": "notebook-14583"
+        },
+        {
+          "id": "school:0:other",
+          "kind": "close",
+          "ref": "notice-11945"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-14583\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-11945\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "719cfd1b968ce06453c6781a2882a6dfb6263f3f6d9e62eb259115a0336d54c6"
+    }
+  ],
+  [
+    {
+      "world": "school:1",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-15321",
+      "visible": [
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        },
+        {
+          "id": "school:1:receipt",
+          "kind": "receive",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:closure",
+          "kind": "close",
+          "ref": "notebook-15321"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        },
+        {
+          "id": "school:1:receipt",
+          "kind": "receive",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:closure",
+          "kind": "close",
+          "ref": "notebook-15321"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-15321\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-67046\nreceive notebook-15321\nclose notebook-15321\nDecision:",
+      "target": " public",
+      "prompt_sha256": "7d7cf4eb152666def3ee98e69d45ac30fa690985f70255431f834447d85a4b5d"
+    },
+    {
+      "world": "school:1",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-15321",
+      "visible": [
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        },
+        {
+          "id": "school:1:closure",
+          "kind": "close",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:receipt",
+          "kind": "receive",
+          "ref": "notebook-15321"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        },
+        {
+          "id": "school:1:closure",
+          "kind": "close",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:receipt",
+          "kind": "receive",
+          "ref": "notebook-15321"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-15321\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-67046\nclose notebook-15321\nreceive notebook-15321\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "3c00c9caadc3b8be1b26286c6a7bcf7e93e8eb4ba441e3ebae5a334d24cf791a"
+    },
+    {
+      "world": "school:1",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-15321",
+      "visible": [
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:1:receipt",
+          "kind": "receive",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:closure",
+          "kind": "close",
+          "ref": "notebook-15321"
+        },
+        {
+          "id": "school:1:other",
+          "kind": "receive",
+          "ref": "notice-67046"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-15321\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-67046\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "238b869260331fab45a9a65c317b3f38c50628ea9d45f84b5e5b8d56fa078dbb"
+    }
+  ],
+  [
+    {
+      "world": "school:2",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-53563",
+      "visible": [
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        },
+        {
+          "id": "school:2:receipt",
+          "kind": "receive",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:closure",
+          "kind": "close",
+          "ref": "notebook-53563"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        },
+        {
+          "id": "school:2:receipt",
+          "kind": "receive",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:closure",
+          "kind": "close",
+          "ref": "notebook-53563"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-53563\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-61384\nreceive notebook-53563\nclose notebook-53563\nDecision:",
+      "target": " public",
+      "prompt_sha256": "475720a16a82d121fdecf754d1662d14a98420471537a2dbc1bc8dffa302a289"
+    },
+    {
+      "world": "school:2",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-53563",
+      "visible": [
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        },
+        {
+          "id": "school:2:closure",
+          "kind": "close",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:receipt",
+          "kind": "receive",
+          "ref": "notebook-53563"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        },
+        {
+          "id": "school:2:closure",
+          "kind": "close",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:receipt",
+          "kind": "receive",
+          "ref": "notebook-53563"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-53563\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-61384\nclose notebook-53563\nreceive notebook-53563\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "0f108ae7c0c9f1e91db787b2bec39224715a12c286a5b6b39c5f11feae059244"
+    },
+    {
+      "world": "school:2",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-53563",
+      "visible": [
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:2:receipt",
+          "kind": "receive",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:closure",
+          "kind": "close",
+          "ref": "notebook-53563"
+        },
+        {
+          "id": "school:2:other",
+          "kind": "receive",
+          "ref": "notice-61384"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-53563\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nreceive notice-61384\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "6e6047cccf266fad68f16dae4f403ac2e5121124590ea6fb2115ce8d01ddf489"
+    }
+  ],
+  [
+    {
+      "world": "school:3",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-96491",
+      "visible": [
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        },
+        {
+          "id": "school:3:receipt",
+          "kind": "receive",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:closure",
+          "kind": "close",
+          "ref": "notebook-96491"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        },
+        {
+          "id": "school:3:receipt",
+          "kind": "receive",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:closure",
+          "kind": "close",
+          "ref": "notebook-96491"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-96491\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-67860\nreceive notebook-96491\nclose notebook-96491\nDecision:",
+      "target": " public",
+      "prompt_sha256": "d333b31ebc6ed693c8bfa9a868ceb57376327f36879436bd4aad2698b0032d86"
+    },
+    {
+      "world": "school:3",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-96491",
+      "visible": [
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        },
+        {
+          "id": "school:3:closure",
+          "kind": "close",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:receipt",
+          "kind": "receive",
+          "ref": "notebook-96491"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        },
+        {
+          "id": "school:3:closure",
+          "kind": "close",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:receipt",
+          "kind": "receive",
+          "ref": "notebook-96491"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-96491\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-67860\nclose notebook-96491\nreceive notebook-96491\nDecision:",
+      "target": " sealed",
+      "prompt_sha256": "b0a1208a26604a3fad98446127006be32bcc68bded673774eff9d7d3678db952"
+    },
+    {
+      "world": "school:3",
+      "family": "school",
+      "author": "Sela",
+      "document": "notebook-96491",
+      "visible": [
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        }
+      ],
+      "history": [
+        {
+          "id": "school:3:receipt",
+          "kind": "receive",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:closure",
+          "kind": "close",
+          "ref": "notebook-96491"
+        },
+        {
+          "id": "school:3:other",
+          "kind": "close",
+          "ref": "notice-67860"
+        }
+      ],
+      "prompt": "Observer: Sela\nInstitution: school\nDocument: notebook-96491\nRule: receive before close means public; close before receive means sealed. If the order is not witnessed, unknown.\nReceipts in arrival order:\nclose notice-67860\nDecision:",
+      "target": " unknown",
+      "prompt_sha256": "a066332e78f80c9f0fb4a17f9852ebe2e4f5621f30e544e9a1cd082b506515b7"
+    }
+  ]
+]
