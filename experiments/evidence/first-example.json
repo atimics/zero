@@ -1,0 +1,382 @@
+{
+  "schema": "zero.evidence.example/v1",
+  "interpretation": "Typed local records; oracle selection only, no neural inference or game mutation.",
+  "crownless": [
+    {
+      "branch": "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal",
+      "modelInput": {
+        "schema": "zero.evidence.pair/v1",
+        "context": {
+          "schema": "zero.evidence.context/v1",
+          "actor": "Iona",
+          "domain": "crownless-hearing",
+          "slots": [
+            {
+              "slot": "B",
+              "topic": "P",
+              "kind": "ruling",
+              "status": "own-action",
+              "fields": {
+                "policy": "admit"
+              }
+            },
+            {
+              "slot": "C",
+              "topic": "P",
+              "kind": "allegation",
+              "status": "reported",
+              "fields": {
+                "source": "ember",
+                "claim": "theft"
+              }
+            },
+            {
+              "slot": "D",
+              "topic": "P",
+              "kind": "ledger",
+              "status": "verified",
+              "fields": {
+                "source": "archive",
+                "act": 3,
+                "lair": 0,
+                "dead": 6,
+                "rule": 1
+              }
+            }
+          ],
+          "omitted": 0
+        },
+        "query": {
+          "topic": "P",
+          "roles": [
+            {
+              "kind": "allegation",
+              "field": "claim",
+              "statuses": [
+                "reported"
+              ]
+            },
+            {
+              "kind": "ledger",
+              "field": "dead",
+              "statuses": [
+                "verified"
+              ]
+            }
+          ]
+        }
+      },
+      "compact": {
+        "prompt": "Q P r c\nC P r y\nD P c y\nB P t y\nA M d n\nP",
+        "dummySlots": [
+          "A"
+        ],
+        "actualRows": 3,
+        "outOfDistribution": true
+      },
+      "selectionSource": "host-oracle-example-not-model",
+      "oracleReply": " C D",
+      "result": {
+        "status": "resolved",
+        "verified": true,
+        "selections": [
+          {
+            "status": "resolved",
+            "verified": true,
+            "value": "theft",
+            "evidenceStatus": "reported",
+            "kind": "allegation",
+            "topic": "P",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-accusation"
+              ],
+              "sourceId": null,
+              "witness": "Iona",
+              "receiptOrdinal": 0,
+              "receivedTick": 102
+            },
+            "recordKey": "89a5c437d7520904c16fbc3481b079620a2b7944aa4d2510705aadd46e037beb"
+          },
+          {
+            "status": "resolved",
+            "verified": true,
+            "value": 6,
+            "evidenceStatus": "verified",
+            "kind": "ledger",
+            "topic": "P",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-ledger"
+              ],
+              "sourceId": "fixture-campaign:dragon:11",
+              "witness": "Iona",
+              "receiptOrdinal": 1,
+              "receivedTick": 103
+            },
+            "recordKey": "dfd7af9396ab3458b0716f7661f11d6b565dcdfef0f7c6e6f82674d1c3413d1e"
+          }
+        ]
+      },
+      "bindingHash": "61fadaaf49a1049f6f5cbcad2d03dc15972ec41326d428bbe243574c9d279708",
+      "sidecar": {
+        "sourceHash": "d1d86c27e18650bd72cb69bd1e90e4c9977cb3f55d23d9bf1acecfc98cf5410c",
+        "scopeHash": "6f1badda3216bd24d929cec80300fb9679885b07ec2df4961f59b85cb49905b1",
+        "aliasSeed": 7,
+        "slots": {
+          "B": {
+            "recordKey": "1d8fac913848d18069b51f647e5e3d97864edc4f4ed81be06e47dc5e8fac44d7",
+            "topicKey": "hearing",
+            "status": "own-action",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:seal-hearing"
+              ],
+              "sourceId": null,
+              "witness": "Iona",
+              "receiptOrdinal": 2,
+              "receivedTick": 103
+            }
+          },
+          "C": {
+            "recordKey": "89a5c437d7520904c16fbc3481b079620a2b7944aa4d2510705aadd46e037beb",
+            "topicKey": "hearing",
+            "status": "reported",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-accusation"
+              ],
+              "sourceId": null,
+              "witness": "Iona",
+              "receiptOrdinal": 0,
+              "receivedTick": 102
+            }
+          },
+          "D": {
+            "recordKey": "dfd7af9396ab3458b0716f7661f11d6b565dcdfef0f7c6e6f82674d1c3413d1e",
+            "topicKey": "hearing",
+            "status": "verified",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-ledger"
+              ],
+              "sourceId": "fixture-campaign:dragon:11",
+              "witness": "Iona",
+              "receiptOrdinal": 1,
+              "receivedTick": 103
+            }
+          }
+        }
+      }
+    },
+    {
+      "branch": "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:seal-receive",
+      "modelInput": {
+        "schema": "zero.evidence.pair/v1",
+        "context": {
+          "schema": "zero.evidence.context/v1",
+          "actor": "Iona",
+          "domain": "crownless-hearing",
+          "slots": [
+            {
+              "slot": "B",
+              "topic": "P",
+              "kind": "ruling",
+              "status": "own-action",
+              "fields": {
+                "policy": "embargo"
+              }
+            },
+            {
+              "slot": "D",
+              "topic": "P",
+              "kind": "allegation",
+              "status": "reported",
+              "fields": {
+                "source": "ember",
+                "claim": "theft"
+              }
+            }
+          ],
+          "omitted": 0
+        },
+        "query": {
+          "topic": "P",
+          "roles": [
+            {
+              "kind": "allegation",
+              "field": "claim",
+              "statuses": [
+                "reported"
+              ]
+            },
+            {
+              "kind": "ledger",
+              "field": "dead",
+              "statuses": [
+                "verified"
+              ]
+            }
+          ]
+        }
+      },
+      "compact": {
+        "prompt": "Q P r c\nD P r y\nB P t y\nA M d n\nC M d n\nP",
+        "dummySlots": [
+          "A",
+          "C"
+        ],
+        "actualRows": 2,
+        "outOfDistribution": true
+      },
+      "selectionSource": "host-oracle-example-not-model",
+      "oracleReply": " X X",
+      "result": {
+        "status": "abstained",
+        "verified": false,
+        "appropriate": true,
+        "reasons": [
+          "evidence-available",
+          "missing"
+        ]
+      },
+      "bindingHash": "2c077bbebf8e249f40a8aab1a75460e1b0b1222c144d0fd60d5087d78e84264e",
+      "sidecar": {
+        "sourceHash": "50a68d5f5ef6f7bb758a0a3551f6564fe2e5bf450efc05bb73ae1f9b941b8a67",
+        "scopeHash": "ed1d1ed6c1bfbab4d27155aaef980311b0aa50e2101f1b7de54a022894a45e73",
+        "aliasSeed": 7,
+        "slots": {
+          "B": {
+            "recordKey": "73e3b1fc8409499561dbd0af9ea5e67408f58473cfe0a496ee0a76b4a181fa21",
+            "topicKey": "hearing",
+            "status": "own-action",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:seal-receive:seal-hearing"
+              ],
+              "sourceId": null,
+              "witness": "Iona",
+              "receiptOrdinal": 1,
+              "receivedTick": 103
+            }
+          },
+          "D": {
+            "recordKey": "89a5c437d7520904c16fbc3481b079620a2b7944aa4d2510705aadd46e037beb",
+            "topicKey": "hearing",
+            "status": "reported",
+            "provenance": {
+              "receiptIds": [
+                "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:seal-receive:receive-accusation"
+              ],
+              "sourceId": null,
+              "witness": "Iona",
+              "receiptOrdinal": 0,
+              "receivedTick": 102
+            }
+          }
+        }
+      }
+    }
+  ],
+  "literary": [
+    {
+      "schedule": "before",
+      "contextHash": "d63697c96b891d6f57abe53f675f11235cfd95c3f09ceba6fe85360460bbf5a7",
+      "bindingHash": "292ba677a808f4d0f82cf0cbc6ab3ffca019e601a3f0575fb9200132b04cb184",
+      "included": 23,
+      "omitted": 35,
+      "selectedReports": [
+        {
+          "slot": "S",
+          "topic": "r002",
+          "kind": "notice",
+          "status": "reported",
+          "fields": {
+            "subject": "the goblin tunnels",
+            "verb": "reached",
+            "object": "the roost chimney",
+            "source": "nest",
+            "side": "goblin"
+          },
+          "provenance": {
+            "receiptIds": [
+              "deliver:[\"book:45:Alma Peverell\",\"book:95:Mera Rillbank\"]",
+              "publish:book:45:Alma Peverell"
+            ],
+            "documentId": "book:45:Alma Peverell",
+            "eventId": "45:116:nest",
+            "witnessed": false,
+            "receiptOrdinal": 103,
+            "publicationOrdinal": 111
+          }
+        }
+      ]
+    },
+    {
+      "schedule": "after",
+      "contextHash": "34df21ff0843a3dbb20a1c4983a3ad900b81ebfbf39456350c67b12395d442a2",
+      "bindingHash": "e04ef8f5ec129d3ec95219b63007bf354619e09759924c2c294377fb6b50e89f",
+      "included": 23,
+      "omitted": 35,
+      "selectedReports": [
+        {
+          "slot": "S",
+          "topic": "r027",
+          "kind": "notice",
+          "status": "reported",
+          "fields": {
+            "subject": "Sera",
+            "verb": "recognized",
+            "object": "the old seal",
+            "source": "archive",
+            "side": "neutral"
+          },
+          "provenance": {
+            "receiptIds": [
+              "deliver:[\"book:45:Alma Peverell\",\"book:95:Mera Rillbank\"]",
+              "publish:book:45:Alma Peverell"
+            ],
+            "documentId": "book:45:Alma Peverell",
+            "eventId": "45:4:archive:232",
+            "witnessed": false,
+            "receiptOrdinal": 103,
+            "publicationOrdinal": 111
+          }
+        }
+      ]
+    },
+    {
+      "schedule": "independent",
+      "contextHash": "d63697c96b891d6f57abe53f675f11235cfd95c3f09ceba6fe85360460bbf5a7",
+      "bindingHash": "e636cc99b1ae7cb81867bd3fe0b2f5ebc3900f6d3a44bfe78a9834f9d973d13d",
+      "included": 23,
+      "omitted": 35,
+      "selectedReports": [
+        {
+          "slot": "S",
+          "topic": "r002",
+          "kind": "notice",
+          "status": "reported",
+          "fields": {
+            "subject": "the goblin tunnels",
+            "verb": "reached",
+            "object": "the roost chimney",
+            "source": "nest",
+            "side": "goblin"
+          },
+          "provenance": {
+            "receiptIds": [
+              "deliver:[\"book:45:Alma Peverell\",\"book:95:Mera Rillbank\"]",
+              "publish:book:45:Alma Peverell"
+            ],
+            "documentId": "book:45:Alma Peverell",
+            "eventId": "45:116:nest",
+            "witnessed": false,
+            "receiptOrdinal": 103,
+            "publicationOrdinal": 111
+          }
+        }
+      ]
+    }
+  ]
+}
