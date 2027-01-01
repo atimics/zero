@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/grounded_5m.py'
       - 'tests/test_grounded_5m.py'
+      - 'tests/test_neutral_grounded_5m.py'
       - 'experiments/grounded-5m/**'
       - '.github/workflows/grounded-5m.yml'
   workflow_dispatch:
@@ -17,5 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -B -m unittest discover -s tests -p test_grounded_5m.py
+      - run: python -B -m unittest discover -s tests -p 'test_*grounded_5m.py'
       - run: python -B experiments/grounded-5m/verify.py experiments/grounded-5m/pilot32 experiments/grounded-5m/contrastive96
+      - run: python -B experiments/grounded-5m/verify_neutral.py experiments/grounded-5m/neutral96
+      - run: python -B experiments/grounded-5m/curves.py experiments/grounded-5m/pilot32 experiments/grounded-5m/contrastive96 experiments/grounded-5m/neutral96 | cmp - experiments/grounded-5m/learning-curves.svg

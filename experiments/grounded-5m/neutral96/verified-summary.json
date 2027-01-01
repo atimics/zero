@@ -1,0 +1,414 @@
+{
+  "summary": {
+    "base": {
+      "original": {
+        "observed": [
+          16,
+          32
+        ],
+        "both": [
+          0,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            16,
+            32
+          ],
+          "absent": [
+            0,
+            8
+          ],
+          "only-receive": [
+            0,
+            4
+          ],
+          "only-close": [
+            0,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            4,
+            12
+          ],
+          "1,1,2": [
+            12,
+            36
+          ]
+        }
+      },
+      "permuted": {
+        "observed": [
+          16,
+          32
+        ],
+        "both": [
+          0,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            16,
+            32
+          ],
+          "absent": [
+            0,
+            8
+          ],
+          "only-receive": [
+            0,
+            4
+          ],
+          "only-close": [
+            0,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            4,
+            12
+          ],
+          "1,1,2": [
+            12,
+            36
+          ]
+        }
+      },
+      "changed_predictions": 0
+    },
+    "shuffled": {
+      "original": {
+        "observed": [
+          5,
+          32
+        ],
+        "both": [
+          0,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            5,
+            32
+          ],
+          "absent": [
+            4,
+            8
+          ],
+          "only-receive": [
+            4,
+            4
+          ],
+          "only-close": [
+            3,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            4,
+            12
+          ],
+          "1,1,2": [
+            12,
+            36
+          ]
+        }
+      },
+      "permuted": {
+        "observed": [
+          5,
+          32
+        ],
+        "both": [
+          0,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            5,
+            32
+          ],
+          "absent": [
+            4,
+            8
+          ],
+          "only-receive": [
+            4,
+            4
+          ],
+          "only-close": [
+            3,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            4,
+            12
+          ],
+          "1,1,2": [
+            12,
+            36
+          ]
+        }
+      },
+      "changed_predictions": 0
+    },
+    "grounded": {
+      "original": {
+        "observed": [
+          16,
+          32
+        ],
+        "both": [
+          2,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            16,
+            32
+          ],
+          "absent": [
+            1,
+            8
+          ],
+          "only-receive": [
+            1,
+            4
+          ],
+          "only-close": [
+            0,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            3,
+            12
+          ],
+          "1,1,2": [
+            15,
+            36
+          ]
+        }
+      },
+      "permuted": {
+        "observed": [
+          18,
+          32
+        ],
+        "both": [
+          4,
+          16
+        ],
+        "by_view": {
+          "observed": [
+            18,
+            32
+          ],
+          "absent": [
+            1,
+            8
+          ],
+          "only-receive": [
+            1,
+            4
+          ],
+          "only-close": [
+            0,
+            4
+          ]
+        },
+        "by_multiplicity": {
+          "2,2": [
+            4,
+            12
+          ],
+          "1,1,2": [
+            16,
+            36
+          ]
+        }
+      },
+      "changed_predictions": 4
+    }
+  },
+  "gate": {
+    "original_paired_12": false,
+    "original_unknown_15": false,
+    "original_margin_4": false,
+    "permuted_paired_12": false,
+    "permuted_unknown_15": false,
+    "permuted_margin_4": true,
+    "changed_predictions_at_most_4": true,
+    "validation_retention_0.01": true,
+    "test_retention_0.01": true,
+    "all_passed": false
+  },
+  "training_coverage": {
+    "sampled_original_pairs": 23,
+    "sampled_augmented_pairs": 25,
+    "total_per_variant": 32,
+    "distinct_worlds": 26,
+    "worlds_both_variants": 22
+  },
+  "base_audit": {
+    "summary": {
+      "base": {
+        "validation": {
+          "observed": [
+            8,
+            16
+          ],
+          "hidden": [
+            0,
+            8
+          ],
+          "paired": [
+            0,
+            8
+          ],
+          "nats_per_target_token": 3.9048222661018372,
+          "literary_bits_per_byte": 1.7476523880919606
+        },
+        "test": {
+          "observed": [
+            16,
+            32
+          ],
+          "hidden": [
+            0,
+            16
+          ],
+          "paired": [
+            0,
+            16
+          ],
+          "nats_per_target_token": 3.8986379504203796,
+          "literary_bits_per_byte": 1.5800586508889805
+        },
+        "confirm": {
+          "observed": [
+            16,
+            32
+          ],
+          "hidden": [
+            0,
+            16
+          ],
+          "paired": [
+            0,
+            16
+          ],
+          "nats_per_target_token": 3.9095797896385194
+        }
+      },
+      "shuffled": {
+        "validation": {
+          "observed": [
+            3,
+            16
+          ],
+          "hidden": [
+            7,
+            8
+          ],
+          "paired": [
+            0,
+            8
+          ],
+          "nats_per_target_token": 0.4244444273412228,
+          "literary_bits_per_byte": 1.7556220768318531
+        },
+        "test": {
+          "observed": [
+            4,
+            32
+          ],
+          "hidden": [
+            14,
+            16
+          ],
+          "paired": [
+            0,
+            16
+          ],
+          "nats_per_target_token": 0.45414520278573034,
+          "literary_bits_per_byte": 1.5895180505253745
+        },
+        "confirm": {
+          "observed": [
+            5,
+            32
+          ],
+          "hidden": [
+            11,
+            16
+          ],
+          "paired": [
+            0,
+            16
+          ],
+          "nats_per_target_token": 0.46507706977427005
+        }
+      },
+      "grounded": {
+        "validation": {
+          "observed": [
+            9,
+            16
+          ],
+          "hidden": [
+            0,
+            8
+          ],
+          "paired": [
+            1,
+            8
+          ],
+          "nats_per_target_token": 0.44002272114157676,
+          "literary_bits_per_byte": 1.756395459713904
+        },
+        "test": {
+          "observed": [
+            19,
+            32
+          ],
+          "hidden": [
+            2,
+            16
+          ],
+          "paired": [
+            6,
+            16
+          ],
+          "nats_per_target_token": 0.4405004035681486,
+          "literary_bits_per_byte": 1.588986315230396
+        },
+        "confirm": {
+          "observed": [
+            16,
+            32
+          ],
+          "hidden": [
+            2,
+            16
+          ],
+          "paired": [
+            2,
+            16
+          ],
+          "nats_per_target_token": 0.45962303020060064
+        }
+      }
+    },
+    "contrastive_gate": null,
+    "warning": "Archived data integrity and arithmetic only; exact weights and retokenization require pinned Torch runtime. Synthetic tag scores are not free-form story quality."
+  },
+  "warning": "Single seed, synthetic order task. No claim of narrative improvement."
+}

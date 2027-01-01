@@ -187,3 +187,79 @@ Re-running the actual [updated hearing fixture](contrastive96/hearing-fixture-up
 gave byte-identical input strings, candidate scores, generated token IDs,
 raw decoding and decisions for every arm. Both [runs](contrastive96/hearing-transfer-updated.json)
 remain one source pair and every arm still fails to solve both.
+
+The practical architecture recommendation for five million parameters is to
+spend capacity on language and local evidence binding, not remembering a
+world's entire physics. Store the full causal journal in the host. Give ZERO a
+short, typed, witness-scoped view with stable local aliases and explicit
+source/custody information. Train an evidence-pointer or reference-selection
+task before prose completion; compare the existing Crownless structured
+packet/slot/copy mechanisms with this text-only baseline under the same
+parameter budget. Authority still comes from the deterministic validated
+world, not from model-generated claims. No sentence templates are needed.
+
+## Corrective neutral 96-step screen: no-go again, instability reduced
+
+The [neutral protocol](NEUTRAL-PROTOCOL.md) was frozen at
+06cd26fa8c6b30367bc2f1aa000fab8457c12feb before execution. It starts from
+the same original checkpoint, not the previous tuned model. Every example
+uses uniformly opaque reference IDs, four visible receipts, matched
+reference multiplicity, and balanced absent/one-relevant unknown cases.
+Each training world has two legal independent permutations. Of 32 possible
+worlds sampled over 96 updates, 26 occur and 22 see both variants (23
+original and 25 augmented pairs visited). Each tuned arm computes 150,291
+input tokens and 15,168 candidate/anchor target tokens.
+
+| Fresh neutral confirmation | Base | Shuffled | Grounded |
+|---|---:|---:|---:|
+| Original observed | 16/32 | 5/32 | 16/32 |
+| Original both counterfactuals correct | 0/16 | 0/16 | 2/16 |
+| Original unknown | 0/16 | 11/16 | 2/16 |
+| Permuted observed | 16/32 | 5/32 | 18/32 |
+| Permuted both correct | 0/16 | 0/16 | 4/16 |
+| Permuted unknown | 0/16 | 11/16 | 2/16 |
+| Predictions changed across variants | 0/48 | 0/48 | 4/48 |
+
+| Fixed retention windows | Base | Shuffled | Grounded |
+|---|---:|---:|---:|
+| Hawthorne bits/byte | 1.747652 | 1.755622 | 1.756395 |
+| Alcott bits/byte | 1.580059 | 1.589518 | 1.588986 |
+
+Grounded matched the +0.010 prose-retention windows and four-change
+invariance cap, but failed both paired-accuracy and abstention targets.
+The four-change result is not evidence of robust accuracy, and the two
+previous protocols were on other families/receipt forms. On primary hidden
+views, grounded classified 1/8 absent, 1/4 only-receive and 0/4 only-close
+correctly; under the alternate view these remain unchanged. Grouping all
+48 rows by multiplicity, original grounded accuracy is 3/12 for [2,2] and
+15/36 for [2,1,1], rather than strong reference binding. See
+[verified summary](neutral96/verified-summary.json),
+[fixed gate](neutral96/neutral-gate.json), [all raw scores and unedited
+tokens](neutral96/results.json), [paired permutation scores](neutral96/neutral-robustness.json),
+and [learning curves](learning-curves.svg).
+
+This is an honest research no-go, not an improved production model. The
+previous rank objective taught some order sensitivity but still exploited
+reference markers. The final curriculum reduces scheduling sensitivity and
+preserves sampled literary retention, not grounded reasoning. Do not
+promote any candidate weights. The next distinct intervention is typed
+reference binding and evidence pointers, not another pass over these
+now-exposed test families.
+
+```sh
+python -B -m unittest discover -s tests -p 'test_*grounded_5m.py'
+python -B experiments/grounded-5m/verify_neutral.py experiments/grounded-5m/neutral96
+python -B experiments/grounded-5m/curves.py experiments/grounded-5m/pilot32 \\
+  experiments/grounded-5m/contrastive96 experiments/grounded-5m/neutral96 \\
+  | cmp - experiments/grounded-5m/learning-curves.svg
+```
+
+All runs use one local adaptation seed per objective. None constitutes
+multi-seed evidence, a new literary language model benchmark, or a claim of
+free-form generation quality.
+
+Independent review also verified all 15 raw generated token decodings, model
+and source identities, all hidden-compatible histories, all regenerated splits
+and alternative orders. In the more competing-reference [2,2] stratum, grounded
+gets 0/4 original pairs and 1/4 permuted pairs fully right; [2,1,1] gives
+2/12 and 3/12 respectively. This is evidence against robust pointer binding.

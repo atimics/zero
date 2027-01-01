@@ -17,7 +17,7 @@ def read(directory,name):
     return json.loads((directory/name).read_text())
 
 
-def verify(directory):
+def verify(directory, archived_contrastive=True):
     meta=read(directory,"metadata.json")
     results=read(directory,"results.json")
     schedule=read(directory,"schedule.json")
@@ -102,7 +102,7 @@ def verify(directory):
                 metrics["literary_bits_per_byte"]=literary["bits_per_byte"]
             summary[arm][split]=metrics
     gate=None
-    if meta["settings"].get("objective")=="contrastive":
+    if meta["settings"].get("objective")=="contrastive" and archived_contrastive:
         assert _settings(meta["settings"])=={"steps":96,"threads":2,"worlds":8,"lr":3e-5,"seed":31,"sample_tokens":32,"objective":"contrastive"}
         confirmed=summary["grounded"]["confirm"]
         shuffled=summary["shuffled"]["confirm"]
@@ -152,6 +152,12 @@ def verify(directory):
                 assert row["branch"] not in row["prompt"]
                 assert min(row["scores"],key=row["scores"].get)==row["prediction"]
             assert evidence["both_correct"]==all(r["target"]==r["prediction"] for r in evidence["rows"])
+        updated=read(directory,"hearing-transfer-updated.json")
+        assert hashlib.sha256((directory/"hearing-fixture-updated.json").read_bytes()).hexdigest()==updated["fixture_sha256"]
+        for arm in transfer["results"]:
+            for a,b in zip(transfer["results"][arm]["rows"],updated["results"][arm]["rows"]):
+                for key in ("prompt","scores","target","prediction","promptTokenIds","generationTokenIds","rawContinuation","fullDecoded"):
+                    assert a[key]==b[key]
     return {"summary":summary,"contrastive_gate":gate,
             "warning":"Archived data integrity and arithmetic only; exact weights and retokenization require pinned Torch runtime. Synthetic tag scores are not free-form story quality."}
 
