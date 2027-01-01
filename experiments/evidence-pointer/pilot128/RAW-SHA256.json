@@ -1,0 +1,17 @@
+{
+  "adapter-example.json": "576fc27878b22f07b1507ca60df9d9961b80dd062e02a4109cca860e304405df",
+  "confirm-permute.json": "91e6c653424f0febd605f9a9535ae2b08c4ee883b5820bf103af2fb384bcef66",
+  "confirm-rename.json": "c44785078de89248298f0b34907f7bacfcbf9385c46c55d0f1669d5e6f987dde",
+  "confirm.json": "859d2f891aa624c26c32382405f5bfd8f8a8876f60f43c334be32467f5457a90",
+  "external-binding-audit.json": "1142465dc8fff45f0eb7fe3b75c9362bff07d5e86c8323dbefd411e00f9098b0",
+  "external-candidates.json": "3b9b86c80d94ca406ecec04ba4a5f7ff905b26332c0e60867c97512897747de6",
+  "external-hearing.json": "fb137801d70ce6ab1592be7e1734e3eb3ccce2c3702bc6d125a7e5d2010819ba",
+  "gate.json": "86c2923d53ad66862e3b7abcab3e0029c0f1baa469f62d71486df82d421b6db6",
+  "metadata.json": "187de88370f60df544720e52c43c6afa1d53a201eb142e35edde343aefaa477a",
+  "results.json": "858dfc04e063116d3801114a546edd57edf2598cba5affebd5c263393a697fa5",
+  "schedule.json": "cbd22ef8ca1e364841fcb4280f713085e508253c0cc5239374bbabb0cfc0cf8d",
+  "test.json": "6b35905fae1db91f733d8d50f6ff8641d90680f0a3e720ebc37e3bcb5e457b5d",
+  "train.json": "9bea298fed2f90409566940ecdee58f6aa02258d333459bd15a241d46f4454b8",
+  "validation.json": "8f3a4d9852a768c996dfa2ebf2acece898679c9be0b4b5caf1c4dd15b24f20d6",
+  "verified-summary.json": "bb5882ecc4c1a65f4dc0ebc50a2b92f9b675634a9190faf63af4ee0ed755e487"
+}
