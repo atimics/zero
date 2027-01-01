@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "schema": "zero.evidence.witness-record/v1",
+      "authority": "deterministic-local",
+      "status": "resolved",
+      "narrative": {
+        "actor": "Iona",
+        "domain": "crownless-hearing",
+        "topic": "P",
+        "roles": [
+          {
+            "kind": "allegation",
+            "field": "claim",
+            "status": "available",
+            "value": "theft",
+            "evidenceStatuses": [
+              "reported"
+            ]
+          },
+          {
+            "kind": "ledger",
+            "field": "dead",
+            "status": "available",
+            "value": 6,
+            "evidenceStatuses": [
+              "verified"
+            ]
+          }
+        ]
+      },
+      "proofs": [
+        {
+          "role": 0,
+          "status": "resolved",
+          "verified": true,
+          "value": "theft",
+          "evidenceStatus": "reported",
+          "kind": "allegation",
+          "topic": "P",
+          "provenance": {
+            "receiptIds": [
+              "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-accusation"
+            ],
+            "sourceId": null,
+            "witness": "Iona",
+            "receiptOrdinal": 0,
+            "receivedTick": 102
+          },
+          "recordKey": "89a5c437d7520904c16fbc3481b079620a2b7944aa4d2510705aadd46e037beb"
+        },
+        {
+          "role": 1,
+          "status": "resolved",
+          "verified": true,
+          "value": 6,
+          "evidenceStatus": "verified",
+          "kind": "ledger",
+          "topic": "P",
+          "provenance": {
+            "receiptIds": [
+              "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:receive-seal:receive-ledger"
+            ],
+            "sourceId": "fixture-campaign:dragon:11",
+            "witness": "Iona",
+            "receiptOrdinal": 1,
+            "receivedTick": 103
+          },
+          "recordKey": "dfd7af9396ab3458b0716f7661f11d6b565dcdfef0f7c6e6f82674d1c3413d1e"
+        }
+      ],
+      "bindingHash": "61fadaaf49a1049f6f5cbcad2d03dc15972ec41326d428bbe243574c9d279708"
+    },
+    {
+      "schema": "zero.evidence.witness-record/v1",
+      "authority": "deterministic-local",
+      "status": "unknown",
+      "narrative": {
+        "actor": "Iona",
+        "domain": "crownless-hearing",
+        "topic": "P",
+        "roles": [
+          {
+            "kind": "allegation",
+            "field": "claim",
+            "status": "available",
+            "value": "theft",
+            "evidenceStatuses": [
+              "reported"
+            ]
+          },
+          {
+            "kind": "ledger",
+            "field": "dead",
+            "status": "unknown",
+            "reason": "missing"
+          }
+        ]
+      },
+      "proofs": [
+        {
+          "role": 0,
+          "status": "resolved",
+          "verified": true,
+          "value": "theft",
+          "evidenceStatus": "reported",
+          "kind": "allegation",
+          "topic": "P",
+          "provenance": {
+            "receiptIds": [
+              "fixture-campaign:dragon:11:212:9cb984a67296f594:103:103:seal-receive:receive-accusation"
+            ],
+            "sourceId": null,
+            "witness": "Iona",
+            "receiptOrdinal": 0,
+            "receivedTick": 102
+          },
+          "recordKey": "89a5c437d7520904c16fbc3481b079620a2b7944aa4d2510705aadd46e037beb"
+        }
+      ],
+      "bindingHash": "2c077bbebf8e249f40a8aab1a75460e1b0b1222c144d0fd60d5087d78e84264e"
+    }
+  ]
+}
