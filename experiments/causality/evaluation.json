@@ -1,0 +1,1624 @@
+{
+  "scope": "128 fresh schedule seeds; same biographies; not independent authors",
+  "worlds": 128,
+  "available": 61,
+  "observationDivergence": 61,
+  "textDivergence": 12,
+  "changedManuscripts": 12,
+  "meraChanged": 0,
+  "independentConvergence": 128,
+  "rows": [
+    {
+      "seed": 1000,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1001,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1002,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1003,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1004,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1005,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Rose Rillbank",
+        "book:70:Vesper Peverell",
+        "book:70:Willem Gannet",
+        "book:95:Corin Gannet",
+        "book:95:Etta Peverell",
+        "book:95:Maud Longreckon",
+        "book:95:Mera Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1006,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1007,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1008,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1009,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1010,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1011,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1012,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1013,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Vesper Peverell",
+        "book:95:Corin Gannet"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1014,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Rose Rillbank",
+        "book:70:Tobin Longreckon",
+        "book:70:Willem Gannet",
+        "book:95:Corin Gannet",
+        "book:95:Etta Peverell",
+        "book:95:Maud Longreckon",
+        "book:95:Mera Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1015,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1016,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1017,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1018,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1019,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1020,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1021,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1022,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1023,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1024,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1025,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1026,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1027,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1028,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1029,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1030,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1031,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1032,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1033,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1034,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1035,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1036,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Tobin Longreckon",
+        "book:70:Vesper Peverell",
+        "book:95:Mera Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1037,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1038,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1039,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1040,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1041,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1042,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1043,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1044,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1045,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1046,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1047,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1048,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1049,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1050,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1051,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1052,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1053,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1054,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1055,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1056,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1057,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1058,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1059,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1060,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1061,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1062,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1063,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1064,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1065,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1066,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1067,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1068,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1069,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1070,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Tobin Longreckon",
+        "book:70:Willem Gannet",
+        "book:95:Etta Peverell"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1071,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1072,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1073,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1074,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1075,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1076,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1077,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1078,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1079,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1080,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1081,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1082,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1083,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1084,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1085,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1086,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1087,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1088,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1089,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Rose Rillbank",
+        "book:70:Vesper Peverell",
+        "book:70:Willem Gannet",
+        "book:95:Corin Gannet",
+        "book:95:Etta Peverell",
+        "book:95:Mera Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1090,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1091,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1092,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1093,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Rose Rillbank",
+        "book:70:Vesper Peverell",
+        "book:70:Willem Gannet",
+        "book:95:Corin Gannet",
+        "book:95:Mera Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1094,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1095,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1096,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1097,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1098,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1099,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1100,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1101,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1102,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1103,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1104,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1105,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell",
+        "book:70:Rose Rillbank"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1106,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1107,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1108,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1109,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1110,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1111,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1112,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1113,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1114,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1115,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1116,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1117,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1118,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1119,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1120,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1121,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1122,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1123,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1124,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [
+        "book:45:Alma Peverell"
+      ],
+      "changedCompositor": [
+        "book:45:Alma Peverell"
+      ],
+      "independentConverges": true
+    },
+    {
+      "seed": 1125,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1126,
+      "sourceCopyAvailable": true,
+      "matchingCopy": true,
+      "beforeObserved": true,
+      "afterObserved": false,
+      "changedObservations": [
+        "book:45:Alma Peverell"
+      ],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    },
+    {
+      "seed": 1127,
+      "sourceCopyAvailable": false,
+      "matchingCopy": true,
+      "beforeObserved": false,
+      "afterObserved": false,
+      "changedObservations": [],
+      "changedTexts": [],
+      "changedCompositor": [],
+      "independentConverges": true
+    }
+  ]
+}
