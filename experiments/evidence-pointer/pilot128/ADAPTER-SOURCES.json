@@ -1,0 +1,13 @@
+{
+  "repository": "atimics/zero",
+  "path": "experiments/evidence",
+  "source_files_sha256": {
+    "verify-example.mjs": "fa966615344e00f8f176fb1ff6db95547eb7cb9f880bd54cbc8a17a211577f03",
+    "resolver.mjs": "c343c3f1e52dff3178d84757d2ba1b7c0e288d3f220cef77d828e3841d762169",
+    "first-example.json": "576fc27878b22f07b1507ca60df9d9961b80dd062e02a4109cca860e304405df"
+  },
+  "command": "node experiments/evidence/verify-example.mjs --stdin < external-candidates.json",
+  "scope": "Separate exact typed resolver branch; file hashes bind the actual source used, fixture raw bytes archived.",
+  "pull_request": "https://github.com/atimics/zero/pull/120",
+  "commit": "ca38524edc24dbf04638be594131bb33124fe51a"
+}

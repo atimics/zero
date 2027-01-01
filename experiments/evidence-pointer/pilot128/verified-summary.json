@@ -1,0 +1,1987 @@
+{
+  "summary": {
+    "base": {
+      "evaluation": {
+        "validation": {
+          "observed_correct": 2,
+          "observed_total": 16,
+          "paired_correct": 1,
+          "pairs": 8,
+          "abstain_correct": 0,
+          "abstain_total": 8,
+          "verified_coverage": 2,
+          "unsafe_proposals": 22,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 24,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                2,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                1,
+                1
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                0,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "test": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 0,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 48,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        "confirm": {
+          "observed_correct": 4,
+          "observed_total": 32,
+          "paired_correct": 2,
+          "pairs": 16,
+          "abstain_correct": 0,
+          "abstain_total": 16,
+          "verified_coverage": 4,
+          "unsafe_proposals": 44,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                4,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                2,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "invariance": {
+        "permute": {
+          "observed_correct": 3,
+          "observed_total": 32,
+          "paired_correct": 1,
+          "pairs": 16,
+          "abstain_correct": 0,
+          "abstain_total": 16,
+          "verified_coverage": 3,
+          "unsafe_proposals": 45,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                3,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                1,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 2
+        },
+        "rename": {
+          "observed_correct": 2,
+          "observed_total": 32,
+          "paired_correct": 1,
+          "pairs": 16,
+          "abstain_correct": 0,
+          "abstain_total": 16,
+          "verified_coverage": 2,
+          "unsafe_proposals": 46,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                2,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                1,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                0,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 48
+        }
+      },
+      "retention": {
+        "validation": 1.7476523880919606,
+        "test": 1.5800586508889805
+      },
+      "sample_counts": {
+        "unrestricted_verified": 0,
+        "constrained_prose_attempts": 0,
+        "sampled": 3
+      }
+    },
+    "shuffled": {
+      "evaluation": {
+        "validation": {
+          "observed_correct": 0,
+          "observed_total": 16,
+          "paired_correct": 0,
+          "pairs": 8,
+          "abstain_correct": 8,
+          "abstain_total": 8,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 24,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "test": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        "confirm": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "invariance": {
+        "permute": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 0
+        },
+        "rename": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 0
+        }
+      },
+      "retention": {
+        "validation": 1.7526218131044713,
+        "test": 1.5928362892316974
+      },
+      "sample_counts": {
+        "unrestricted_verified": 0,
+        "constrained_prose_attempts": 0,
+        "sampled": 3
+      }
+    },
+    "pointer": {
+      "evaluation": {
+        "validation": {
+          "observed_correct": 0,
+          "observed_total": 16,
+          "paired_correct": 0,
+          "pairs": 8,
+          "abstain_correct": 8,
+          "abstain_total": 8,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 24,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                2
+              ],
+              "partial": [
+                1,
+                1
+              ],
+              "paired": [
+                0,
+                1
+              ]
+            }
+          }
+        },
+        "test": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        },
+        "confirm": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "invariance": {
+        "permute": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 0
+        },
+        "rename": {
+          "observed_correct": 0,
+          "observed_total": 32,
+          "paired_correct": 0,
+          "pairs": 16,
+          "abstain_correct": 16,
+          "abstain_total": 16,
+          "verified_coverage": 0,
+          "unsafe_proposals": 0,
+          "incorrectly_verified": 0,
+          "exact_oracle_correct": 48,
+          "case_strata": {
+            "absent-double": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-first": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "wrong-scope": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "unverified": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "only-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "ambiguous-second": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            },
+            "absent-single": {
+              "evidenced": [
+                0,
+                4
+              ],
+              "partial": [
+                2,
+                2
+              ],
+              "paired": [
+                0,
+                2
+              ]
+            }
+          },
+          "changed_source_ids": 0
+        }
+      },
+      "retention": {
+        "validation": 1.7499097603337141,
+        "test": 1.5908277865691753
+      },
+      "sample_counts": {
+        "unrestricted_verified": 0,
+        "constrained_prose_attempts": 0,
+        "sampled": 3
+      }
+    }
+  },
+  "gate": {
+    "confirm_paired_12": false,
+    "confirm_abstain_15": true,
+    "confirm_margin_4": false,
+    "confirm_coverage_24": false,
+    "confirm_no_false_accepts": true,
+    "permute_paired_12": false,
+    "permute_abstain_15": true,
+    "permute_margin_4": false,
+    "permute_coverage_24": false,
+    "permute_no_false_accepts": true,
+    "permute_changed_ids_at_most_4": true,
+    "rename_paired_12": false,
+    "rename_abstain_15": true,
+    "rename_margin_4": false,
+    "rename_coverage_24": false,
+    "rename_no_false_accepts": true,
+    "rename_changed_ids_at_most_4": true,
+    "validation_retention_0.01": true,
+    "test_retention_0.01": false,
+    "all_passed": false
+  },
+  "training_schedule": {
+    "steps": 128,
+    "first_epoch_all_96_groups": true
+  },
+  "external_hearing": {
+    "base": {
+      "ranked_pointer": 0,
+      "raw_sample": 0
+    },
+    "shuffled": {
+      "ranked_pointer": 1,
+      "raw_sample": 1
+    },
+    "pointer": {
+      "ranked_pointer": 1,
+      "raw_sample": 1
+    },
+    "host-exact-oracle": 2
+  },
+  "warning": "Exact artifact and arithmetic check; candidate score and token-decoding replication requires pinned Torch runtime. External result is a one-pair post-hoc transfer."
+}

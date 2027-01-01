@@ -1,0 +1,22 @@
+{
+  "confirm_paired_12": false,
+  "confirm_abstain_15": true,
+  "confirm_margin_4": false,
+  "confirm_coverage_24": false,
+  "confirm_no_false_accepts": true,
+  "permute_paired_12": false,
+  "permute_abstain_15": true,
+  "permute_margin_4": false,
+  "permute_coverage_24": false,
+  "permute_no_false_accepts": true,
+  "permute_changed_ids_at_most_4": true,
+  "rename_paired_12": false,
+  "rename_abstain_15": true,
+  "rename_margin_4": false,
+  "rename_coverage_24": false,
+  "rename_no_false_accepts": true,
+  "rename_changed_ids_at_most_4": true,
+  "validation_retention_0.01": true,
+  "test_retention_0.01": false,
+  "all_passed": false
+}

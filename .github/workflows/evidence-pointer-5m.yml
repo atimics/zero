@@ -1,0 +1,21 @@
+name: Evidence pointer 5M contract
+on:
+  pull_request:
+    paths:
+      - 'scripts/evidence_pointer.py'
+      - 'tests/test_evidence_pointer.py'
+      - 'experiments/evidence-pointer/**'
+      - '.github/workflows/evidence-pointer-5m.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -B -m unittest discover -s tests -p test_evidence_pointer.py
+      - run: python -B experiments/evidence-pointer/verify.py experiments/evidence-pointer/pilot128

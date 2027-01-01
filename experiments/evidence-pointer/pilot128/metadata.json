@@ -1,0 +1,74 @@
+{
+  "schema": "zero.evidence-pointer-5m/v1",
+  "runner_sha256": "67ebd05fd725ee9fdc12dc0b5998b722cbbe06ab9840c69d1ffdb90cb78bcbb5",
+  "shared_source_sha256": "96426ec3867091a486d50195c9f2ccc21089e985c3c3ff751e9fb971d411f6dd",
+  "base_sha256": "f0d0a7f49cd6b2c8936124c50292959642cf58ab90b32ea90da84080a1c5b8b5",
+  "tokenizer_sha256": "90cdcc504c5311586cbe1f9c27b402e11c57ba5475521536f28beb6762939d43",
+  "source_lock_sha256": "86b4694d7cb1a3f7e8a8cce4e57d7adfc5a42c937ce232e9101d63be8d9d9495",
+  "config": {
+    "vocab": 2048,
+    "context": 1024,
+    "dim": 256,
+    "heads": 8,
+    "layers": 6,
+    "ff": 960
+  },
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "tokenizers": "0.22.0",
+    "numpy": "2.3.5"
+  },
+  "settings": {
+    "steps": 128,
+    "worlds": 8,
+    "threads": 2,
+    "seed": 47,
+    "lr": 3e-05
+  },
+  "books": {
+    "98": {
+      "split": "train",
+      "author": "Dickens, Charles, 1812-1870",
+      "title": "A Tale of Two Cities",
+      "url": "https://gutenberg.pglaf.org/cache/epub/98/pg98.txt",
+      "raw_sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "clean_sha256": "9854cf8e9e54218c289dae6c013324c1ac0dc87918a16b1277cbc2b2bc21fed9",
+      "tokens": 239819
+    },
+    "77": {
+      "split": "validation",
+      "author": "Hawthorne, Nathaniel, 1804-1864",
+      "title": "The House of the Seven Gables",
+      "url": "https://gutenberg.pglaf.org/cache/epub/77/pg77.txt",
+      "raw_sha256": "0d09eef49bec474dc4253b3035f298425280ec82d3e70b43befa443dd5e9819a",
+      "clean_sha256": "af953faea3e1a46832fbdad5b9d8384d6d5508c444cdbf6839a11410d30a3e20",
+      "tokens": 195945
+    },
+    "163": {
+      "split": "test",
+      "author": "Alcott, Louisa May, 1832-1888",
+      "title": "Flower Fables",
+      "url": "https://gutenberg.pglaf.org/cache/epub/163/pg163.txt",
+      "raw_sha256": "42efc969e2c988e8e17066f8d85558796bb25f955e48ae7735a3a09d5ef0e959",
+      "clean_sha256": "6120f49591a70ca379bf1dac60873374d56a5c6bcb068337e51ccab498859725",
+      "tokens": 58500
+    }
+  },
+  "candidate_token_ids": {
+    "A": 379,
+    "B": 400,
+    "C": 420,
+    "D": 476,
+    "X": 1832
+  },
+  "split_hashes": {
+    "train": "034fa246359b34d896996b558136eabea7fca4bb5b8ac3565ecf2ac8fa1e644f",
+    "validation": "9fbc15de01be8a57e83b6a52d1ebca01c92a3d516b41b02bd58302a22520b1a8",
+    "test": "9c6a89683820816bff1a20510e046c1de2ac51e899e4f5fef0890507713f2dce",
+    "confirm": "e4c79db0176a12758fcad5993b758075191a38602717f43bc5aa6c9310611704"
+  },
+  "variant_hashes": {
+    "permute": "92d3254aaa178431aaa9d722894c67da26e66ba5faf028f5878f5e5691df9a04",
+    "rename": "abf8b193cfb757b1c2f39a0c8de1cfa6b58ebd2b2bae3ef0e80972716c1a826f"
+  }
+}
